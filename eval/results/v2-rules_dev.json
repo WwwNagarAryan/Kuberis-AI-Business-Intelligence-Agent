@@ -1,0 +1,2588 @@
+{
+ "n": 90,
+ "questions": [
+  {
+   "answerable": true,
+   "dataset": "filtered_sales.csv",
+   "error": null,
+   "id": "q001",
+   "kind": "total",
+   "latency_ms": 305.164,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [],
+    "group_by": [],
+    "measure": "revenue"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      2915833.404
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "filtered_sales.csv",
+   "error": null,
+   "id": "q003",
+   "kind": "group_top",
+   "latency_ms": 7.93,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [],
+    "group_by": [
+     "Category"
+    ],
+    "limit": 1,
+    "measure": "revenue",
+    "order": "desc"
+   },
+   "prediction": {
+    "columns": [
+     "Category",
+     "value"
+    ],
+    "rows": [
+     [
+      "Sports",
+      702369.1774999999
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "filtered_sales.csv",
+   "error": null,
+   "id": "q008",
+   "kind": "filter",
+   "latency_ms": 5.775,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [
+     {
+      "column": "Category",
+      "op": "=",
+      "value": "Electronics"
+     }
+    ],
+    "group_by": [],
+    "measure": "revenue"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      605179.703
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "filtered_sales.csv",
+   "error": null,
+   "id": "q010",
+   "kind": "time_range",
+   "latency_ms": 5.632,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [
+     {
+      "column": "Month",
+      "op": "=",
+      "value": "Jun"
+     }
+    ],
+    "group_by": [],
+    "measure": "revenue"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      234610.90749999994
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "filtered_sales.csv",
+   "error": null,
+   "id": "q011",
+   "kind": "time_range",
+   "latency_ms": 8.674,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [
+     {
+      "column": "Month",
+      "op": "=",
+      "value": "Jul"
+     }
+    ],
+    "group_by": [
+     "Region"
+    ],
+    "limit": 1,
+    "measure": "revenue",
+    "order": "desc"
+   },
+   "prediction": {
+    "columns": [
+     "Region",
+     "value"
+    ],
+    "rows": [
+     [
+      "West",
+      95999.4455
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "filtered_sales.csv",
+   "error": null,
+   "id": "q012",
+   "kind": "time_range",
+   "latency_ms": 7.156,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [
+     {
+      "column": "Date",
+      "op": "between",
+      "value": [
+       "2023-01-01",
+       "2023-03-31"
+      ]
+     }
+    ],
+    "group_by": [],
+    "measure": "revenue"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      676319.6485
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "filtered_sales.csv",
+   "error": null,
+   "id": "q014",
+   "kind": "ratio",
+   "latency_ms": 4.837,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [],
+    "group_by": [],
+    "measure": "discount"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      10.33
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "filtered_sales.csv",
+   "error": null,
+   "id": "q015",
+   "kind": "ratio",
+   "latency_ms": 0.075,
+   "outcome": "refused",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "'share of' needs a calculation the plan form can't express yet"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "filtered_sales.csv",
+   "error": null,
+   "id": "q021",
+   "kind": "trap",
+   "latency_ms": 0.272,
+   "outcome": "correct_refusal",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "this file has no 'sales' to group by"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "filtered_sales.csv",
+   "error": null,
+   "id": "q022",
+   "kind": "trap",
+   "latency_ms": 0.215,
+   "outcome": "correct_refusal",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "this file has no 'city' to group by"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q024",
+   "kind": "total",
+   "latency_ms": 75.322,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [
+     {
+      "column": "Month",
+      "op": "between",
+      "value": [
+       "2024-01-01",
+       "2024-12-31"
+      ]
+     }
+    ],
+    "group_by": [],
+    "measure": "new_customers"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      950
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q027",
+   "kind": "group_top",
+   "latency_ms": 7.25,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [],
+    "group_by": [
+     "Country"
+    ],
+    "limit": 2,
+    "measure": "mrr",
+    "order": "desc"
+   },
+   "prediction": {
+    "columns": [
+     "Country",
+     "value"
+    ],
+    "rows": [
+     [
+      "India",
+      333419.4
+     ],
+     [
+      "USA",
+      241685.7
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q028",
+   "kind": "group_top",
+   "latency_ms": 6.195,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [],
+    "group_by": [
+     "Plan"
+    ],
+    "measure": "mrr"
+   },
+   "prediction": {
+    "columns": [
+     "Plan",
+     "value"
+    ],
+    "rows": [
+     [
+      "Starter",
+      216654.31999999995
+     ],
+     [
+      "Pro",
+      377681.8499999999
+     ],
+     [
+      "Enterprise",
+      460882.94999999995
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q029",
+   "kind": "lowest",
+   "latency_ms": 5.68,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [],
+    "group_by": [
+     "Country"
+    ],
+    "limit": 1,
+    "measure": "mrr",
+    "order": "asc"
+   },
+   "prediction": {
+    "columns": [
+     "Country",
+     "value"
+    ],
+    "rows": [
+     [
+      "UK",
+      139054.25
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q032",
+   "kind": "time_range",
+   "latency_ms": 5.833,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [
+     {
+      "column": "Month",
+      "op": "between",
+      "value": [
+       "2024-12-01",
+       "2024-12-31"
+      ]
+     }
+    ],
+    "group_by": [],
+    "measure": "mrr"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      101598.85
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q035",
+   "kind": "trend",
+   "latency_ms": 6.46,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "line",
+    "filters": [],
+    "group_by": [],
+    "measure": "mrr",
+    "time_grain": "month"
+   },
+   "prediction": {
+    "columns": [
+     "period",
+     "value"
+    ],
+    "rows": [
+     [
+      "2024-01-01",
+      72129.07999999999
+     ],
+     [
+      "2024-02-01",
+      75928.78
+     ],
+     [
+      "2024-03-01",
+      81993.70000000001
+     ],
+     [
+      "2024-04-01",
+      82729.20000000001
+     ],
+     [
+      "2024-05-01",
+      83400.33
+     ],
+     [
+      "2024-06-01",
+      85968.62
+     ],
+     [
+      "2024-07-01",
+      91234.74999999999
+     ],
+     [
+      "2024-08-01",
+      92716.4
+     ],
+     [
+      "2024-09-01",
+      94024.12
+     ],
+     [
+      "2024-10-01",
+      96901.76
+     ],
+     [
+      "2024-11-01",
+      96593.53
+     ],
+     [
+      "2024-12-01",
+      101598.85
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q036",
+   "kind": "ratio",
+   "latency_ms": 0.254,
+   "outcome": "refused",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "a rate or share needs two measures, which the plan form can't combine yet"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q037",
+   "kind": "ratio",
+   "latency_ms": 0.143,
+   "outcome": "refused",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "no average of 'MRR' is defined; only its total"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q038",
+   "kind": "compare",
+   "latency_ms": 6.751,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [
+     {
+      "column": "Country",
+      "op": "in",
+      "value": [
+       "India",
+       "USA"
+      ]
+     }
+    ],
+    "group_by": [
+     "Country"
+    ],
+    "measure": "mrr"
+   },
+   "prediction": {
+    "columns": [
+     "Country",
+     "value"
+    ],
+    "rows": [
+     [
+      "USA",
+      241685.7
+     ],
+     [
+      "India",
+      333419.4
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q039",
+   "kind": "compare",
+   "latency_ms": 0.066,
+   "outcome": "refused",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "'how much more' needs a calculation the plan form can't express yet"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q040",
+   "kind": "trap",
+   "latency_ms": 0.216,
+   "outcome": "correct_refusal",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "no measure in this file matches the question"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q041",
+   "kind": "trap",
+   "latency_ms": 0.152,
+   "outcome": "correct_refusal",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "no measure in this file matches the question"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q043",
+   "kind": "trap",
+   "latency_ms": 0.131,
+   "outcome": "correct_refusal",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "this file has no 'city' to group by"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q045",
+   "kind": "total",
+   "latency_ms": 105.85,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [],
+    "group_by": [],
+    "measure": "order_count"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      600
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q047",
+   "kind": "group_top",
+   "latency_ms": 6.327,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [],
+    "group_by": [
+     "Branch City"
+    ],
+    "limit": 1,
+    "measure": "line_total",
+    "order": "desc"
+   },
+   "prediction": {
+    "columns": [
+     "Branch City",
+     "value"
+    ],
+    "rows": [
+     [
+      "Jaipur",
+      166350.0
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q049",
+   "kind": "group_top",
+   "latency_ms": 5.302,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [],
+    "group_by": [
+     "Category"
+    ],
+    "measure": "line_total"
+   },
+   "prediction": {
+    "columns": [
+     "Category",
+     "value"
+    ],
+    "rows": [
+     [
+      "Drink",
+      44110.0
+     ],
+     [
+      "Starter",
+      141300.0
+     ],
+     [
+      "Main",
+      237020.0
+     ],
+     [
+      "Dessert",
+      92540.0
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q050",
+   "kind": "lowest",
+   "latency_ms": 5.48,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [],
+    "group_by": [
+     "Item"
+    ],
+    "limit": 1,
+    "measure": "quantity",
+    "order": "asc"
+   },
+   "prediction": {
+    "columns": [
+     "Item",
+     "value"
+    ],
+    "rows": [
+     [
+      "Dal Makhani",
+      302
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q051",
+   "kind": "lowest",
+   "latency_ms": 5.502,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [],
+    "group_by": [
+     "Branch City"
+    ],
+    "limit": 1,
+    "measure": "line_total",
+    "order": "asc"
+   },
+   "prediction": {
+    "columns": [
+     "Branch City",
+     "value"
+    ],
+    "rows": [
+     [
+      "Pune",
+      82410.0
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q052",
+   "kind": "filter",
+   "latency_ms": 4.446,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [
+     {
+      "column": "Branch City",
+      "op": "=",
+      "value": "Jaipur"
+     }
+    ],
+    "group_by": [],
+    "measure": "line_total"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      166350.0
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q053",
+   "kind": "filter",
+   "latency_ms": 4.323,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [
+     {
+      "column": "Category",
+      "op": "=",
+      "value": "Dessert"
+     }
+    ],
+    "group_by": [],
+    "measure": "line_total"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      92540.0
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q054",
+   "kind": "time_range",
+   "latency_ms": 5.318,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [
+     {
+      "column": "Order Date",
+      "op": "between",
+      "value": [
+       "2025-03-01",
+       "2025-03-31"
+      ]
+     }
+    ],
+    "group_by": [],
+    "measure": "line_total"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      85350.0
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q055",
+   "kind": "time_range",
+   "latency_ms": 7.227,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [
+     {
+      "column": "Order Date",
+      "op": "between",
+      "value": [
+       "2025-02-01",
+       "2025-02-28"
+      ]
+     }
+    ],
+    "group_by": [
+     "Branch City"
+    ],
+    "limit": 1,
+    "measure": "line_total",
+    "order": "desc"
+   },
+   "prediction": {
+    "columns": [
+     "Branch City",
+     "value"
+    ],
+    "rows": [
+     [
+      "Mumbai",
+      27210.0
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q056",
+   "kind": "trend",
+   "latency_ms": 4.888,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "line",
+    "filters": [],
+    "group_by": [],
+    "measure": "line_total",
+    "time_grain": "month_of_year"
+   },
+   "prediction": {
+    "columns": [
+     "period",
+     "value"
+    ],
+    "rows": [
+     [
+      1,
+      74420.0
+     ],
+     [
+      2,
+      94740.0
+     ],
+     [
+      3,
+      85350.0
+     ],
+     [
+      4,
+      96460.0
+     ],
+     [
+      5,
+      69880.0
+     ],
+     [
+      6,
+      94120.0
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q057",
+   "kind": "ratio",
+   "latency_ms": 4.474,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [],
+    "group_by": [],
+    "measure": "line_total_per_order"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      858.2833333333333
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": false,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q062",
+   "kind": "trap",
+   "latency_ms": 0.194,
+   "outcome": "correct_refusal",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "no measure in this file matches the question"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q063",
+   "kind": "trap",
+   "latency_ms": 0.231,
+   "outcome": "correct_refusal",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "this file has nothing about 'delivery'"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q065",
+   "kind": "total",
+   "latency_ms": 83.897,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [],
+    "group_by": [],
+    "measure": "amount"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      171811.8700000001
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q067",
+   "kind": "group_top",
+   "latency_ms": 6.527,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [],
+    "group_by": [
+     "Department"
+    ],
+    "limit": 1,
+    "measure": "amount",
+    "order": "desc"
+   },
+   "prediction": {
+    "columns": [
+     "Department",
+     "value"
+    ],
+    "rows": [
+     [
+      "Marketing",
+      39243.46999999999
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q068",
+   "kind": "group_top",
+   "latency_ms": 5.382,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [],
+    "group_by": [
+     "Expense Category"
+    ],
+    "measure": "amount"
+   },
+   "prediction": {
+    "columns": [
+     "Expense Category",
+     "value"
+    ],
+    "rows": [
+     [
+      "Travel",
+      70696.82
+     ],
+     [
+      "Software",
+      52936.43000000002
+     ],
+     [
+      "Meals",
+      5822.24
+     ],
+     [
+      "Electricity",
+      30426.239999999998
+     ],
+     [
+      "Office",
+      11930.139999999996
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q069",
+   "kind": "group_top",
+   "latency_ms": 5.862,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [],
+    "group_by": [
+     "Vendor"
+    ],
+    "limit": 3,
+    "measure": "amount",
+    "order": "desc"
+   },
+   "prediction": {
+    "columns": [
+     "Vendor",
+     "value"
+    ],
+    "rows": [
+     [
+      "IndiGo",
+      40939.94000000001
+     ],
+     [
+      "JVVNL",
+      30426.239999999998
+     ],
+     [
+      "MakeMyTrip",
+      29756.88
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q070",
+   "kind": "lowest",
+   "latency_ms": 6.379,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [],
+    "group_by": [
+     "Department"
+    ],
+    "limit": 1,
+    "measure": "amount",
+    "order": "asc"
+   },
+   "prediction": {
+    "columns": [
+     "Department",
+     "value"
+    ],
+    "rows": [
+     [
+      "Finance",
+      28431.960000000003
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q072",
+   "kind": "filter",
+   "latency_ms": 4.867,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [
+     {
+      "column": "Expense Category",
+      "op": "=",
+      "value": "Electricity"
+     }
+    ],
+    "group_by": [],
+    "measure": "amount"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      30426.239999999998
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q073",
+   "kind": "filter",
+   "latency_ms": 0.128,
+   "outcome": "refused",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "no measure in this file matches the question"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q074",
+   "kind": "filter",
+   "latency_ms": 6.054,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [
+     {
+      "column": "Approved",
+      "op": "=",
+      "value": "No"
+     }
+    ],
+    "group_by": [],
+    "measure": "claim_count"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      58
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q077",
+   "kind": "trend",
+   "latency_ms": 5.184,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "line",
+    "filters": [],
+    "group_by": [],
+    "measure": "amount",
+    "time_grain": "quarter_of_year"
+   },
+   "prediction": {
+    "columns": [
+     "period",
+     "value"
+    ],
+    "rows": [
+     [
+      1,
+      42825.149999999994
+     ],
+     [
+      2,
+      41971.98999999999
+     ],
+     [
+      3,
+      40256.99000000001
+     ],
+     [
+      4,
+      46757.74
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q078",
+   "kind": "ratio",
+   "latency_ms": 0.104,
+   "outcome": "refused",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "no average of 'Amount' is defined; only its total"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q080",
+   "kind": "compare",
+   "latency_ms": 6.064,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [
+     {
+      "column": "Department",
+      "op": "in",
+      "value": [
+       "Marketing",
+       "Sales"
+      ]
+     }
+    ],
+    "group_by": [
+     "Department"
+    ],
+    "measure": "amount"
+   },
+   "prediction": {
+    "columns": [
+     "Department",
+     "value"
+    ],
+    "rows": [
+     [
+      "Sales",
+      33212.61000000001
+     ],
+     [
+      "Marketing",
+      39243.46999999999
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q081",
+   "kind": "compare",
+   "latency_ms": 0.05,
+   "outcome": "refused",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "'how much more' needs a calculation the plan form can't express yet"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q082",
+   "kind": "trap",
+   "latency_ms": 0.078,
+   "outcome": "correct_refusal",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "no measure in this file matches the question"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q083",
+   "kind": "trap",
+   "latency_ms": 0.159,
+   "outcome": "correct_refusal",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "this file has no 'region' to group by"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q084",
+   "kind": "trap",
+   "latency_ms": 0.054,
+   "outcome": "correct_refusal",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "no measure in this file matches the question"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q086",
+   "kind": "total",
+   "latency_ms": 95.63,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [],
+    "group_by": [],
+    "measure": "revenue"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      3090932.4100000006
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q087",
+   "kind": "total",
+   "latency_ms": 3.615,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [],
+    "group_by": [],
+    "measure": "units"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      2063
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q088",
+   "kind": "total",
+   "latency_ms": 4.809,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [],
+    "group_by": [],
+    "measure": "order_count"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      700
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q090",
+   "kind": "group_top",
+   "latency_ms": 5.609,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [],
+    "group_by": [
+     "Product"
+    ],
+    "limit": 3,
+    "measure": "units",
+    "order": "desc"
+   },
+   "prediction": {
+    "columns": [
+     "Product",
+     "value"
+    ],
+    "rows": [
+     [
+      "Running Shoes",
+      288
+     ],
+     [
+      "Water Bottle",
+      287
+     ],
+     [
+      "Desk Lamp",
+      273
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q092",
+   "kind": "group_top",
+   "latency_ms": 4.938,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [],
+    "group_by": [
+     "Region"
+    ],
+    "measure": "revenue"
+   },
+   "prediction": {
+    "columns": [
+     "Region",
+     "value"
+    ],
+    "rows": [
+     [
+      "West",
+      614804.2200000002
+     ],
+     [
+      "North",
+      681360.2900000002
+     ],
+     [
+      "South",
+      562274.5500000003
+     ],
+     [
+      "Central",
+      589895.1199999999
+     ],
+     [
+      "East",
+      642598.23
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q094",
+   "kind": "lowest",
+   "latency_ms": 5.037,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [],
+    "group_by": [
+     "Region"
+    ],
+    "limit": 1,
+    "measure": "units",
+    "order": "asc"
+   },
+   "prediction": {
+    "columns": [
+     "Region",
+     "value"
+    ],
+    "rows": [
+     [
+      "Central",
+      399
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q096",
+   "kind": "filter",
+   "latency_ms": 4.212,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [
+     {
+      "column": "Returned",
+      "op": "=",
+      "value": "Yes"
+     }
+    ],
+    "group_by": [],
+    "measure": "revenue"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      349974.62000000017
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q098",
+   "kind": "time_range",
+   "latency_ms": 5.573,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [
+     {
+      "column": "Order Date",
+      "op": "between",
+      "value": [
+       "2024-11-01",
+       "2024-11-30"
+      ]
+     }
+    ],
+    "group_by": [],
+    "measure": "revenue"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      260295.9199999999
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q099",
+   "kind": "time_range",
+   "latency_ms": 6.75,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [
+     {
+      "column": "Order Date",
+      "op": "between",
+      "value": [
+       "2024-10-01",
+       "2024-12-31"
+      ]
+     }
+    ],
+    "group_by": [
+     "Product"
+    ],
+    "limit": 1,
+    "measure": "revenue",
+    "order": "desc"
+   },
+   "prediction": {
+    "columns": [
+     "Product",
+     "value"
+    ],
+    "rows": [
+     [
+      "Running Shoes",
+      278749.67
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q101",
+   "kind": "ratio",
+   "latency_ms": 3.652,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [],
+    "group_by": [],
+    "measure": "profit_margin_pct"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      37.178142857142824
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q103",
+   "kind": "ratio",
+   "latency_ms": 0.053,
+   "outcome": "refused",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "no measure in this file matches the question"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q104",
+   "kind": "compare",
+   "latency_ms": 5.239,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [
+     {
+      "column": "Category",
+      "op": "in",
+      "value": [
+       "Home",
+       "Electronics"
+      ]
+     }
+    ],
+    "group_by": [
+     "Category"
+    ],
+    "measure": "revenue"
+   },
+   "prediction": {
+    "columns": [
+     "Category",
+     "value"
+    ],
+    "rows": [
+     [
+      "Electronics",
+      702173.2800000004
+     ],
+     [
+      "Home",
+      472338.5000000002
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": false,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q105",
+   "kind": "trap",
+   "latency_ms": 0.328,
+   "outcome": "correct_refusal",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "no measure in this file matches the question"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q107",
+   "kind": "trap",
+   "latency_ms": 0.108,
+   "outcome": "correct_refusal",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "no measure in this file matches the question"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q108",
+   "kind": "trap",
+   "latency_ms": 0.109,
+   "outcome": "correct_refusal",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "'Profit Margin %' is an average, so it has no total"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q109",
+   "kind": "total",
+   "latency_ms": 65.86,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [],
+    "group_by": [],
+    "measure": "electricity_cost"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      1198871.6799999995
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q110",
+   "kind": "total",
+   "latency_ms": 4.234,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [],
+    "group_by": [],
+    "measure": "customer_cost"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      1701210.25
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q111",
+   "kind": "total",
+   "latency_ms": 5.561,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [],
+    "group_by": [],
+    "measure": "customer_count"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      60
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q113",
+   "kind": "group_top",
+   "latency_ms": 11.649,
+   "outcome": "wrong",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [],
+    "group_by": [
+     "City"
+    ],
+    "limit": 1,
+    "measure": "electricity_cost",
+    "order": "desc"
+   },
+   "prediction": {
+    "columns": [
+     "City",
+     "value"
+    ],
+    "rows": [
+     [
+      "Jodhpur",
+      305797.01999999996
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q114",
+   "kind": "group_top",
+   "latency_ms": 0.174,
+   "outcome": "refused",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "no measure in this file matches the question"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q116",
+   "kind": "lowest",
+   "latency_ms": 0.105,
+   "outcome": "refused",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "no measure in this file matches the question"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q117",
+   "kind": "filter",
+   "latency_ms": 0.107,
+   "outcome": "refused",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "no measure in this file matches the question"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q118",
+   "kind": "filter",
+   "latency_ms": 5.072,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [
+     {
+      "column": "Plan Type",
+      "op": "=",
+      "value": "Commercial"
+     }
+    ],
+    "group_by": [],
+    "measure": "electricity_cost"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      622386.3799999999
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q120",
+   "kind": "time_range",
+   "latency_ms": 6.909,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [
+     {
+      "column": "City",
+      "op": "=",
+      "value": "Jaipur"
+     },
+     {
+      "column": "Statement Date",
+      "op": "between",
+      "value": [
+       "2025-04-01",
+       "2025-04-30"
+      ]
+     }
+    ],
+    "group_by": [],
+    "measure": "units_kwh"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      7907.400000000001
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q121",
+   "kind": "trend",
+   "latency_ms": 5.261,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "line",
+    "filters": [],
+    "group_by": [],
+    "measure": "units_kwh",
+    "time_grain": "month_of_year"
+   },
+   "prediction": {
+    "columns": [
+     "period",
+     "value"
+    ],
+    "rows": [
+     [
+      1,
+      31754.2
+     ],
+     [
+      2,
+      32178.399999999998
+     ],
+     [
+      3,
+      32823.8
+     ],
+     [
+      4,
+      32246.699999999993
+     ],
+     [
+      5,
+      32086.6
+     ],
+     [
+      6,
+      32276.700000000004
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": false,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q127",
+   "kind": "trap",
+   "latency_ms": 0.216,
+   "outcome": "correct_refusal",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "no measure in this file matches the question"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q129",
+   "kind": "trap",
+   "latency_ms": 0.11,
+   "outcome": "correct_refusal",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "no average of 'Customer Cost' is defined; only its total"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q131",
+   "kind": "total",
+   "latency_ms": 63.529,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [],
+    "group_by": [],
+    "measure": "revenue"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      68960053.41
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q132",
+   "kind": "group_top",
+   "latency_ms": 5.657,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [],
+    "group_by": [
+     "State"
+    ],
+    "limit": 1,
+    "measure": "profit",
+    "order": "desc"
+   },
+   "prediction": {
+    "columns": [
+     "State",
+     "value"
+    ],
+    "rows": [
+     [
+      "Maharashtra",
+      5404902.93
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q133",
+   "kind": "group_top",
+   "latency_ms": 5.597,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [],
+    "group_by": [
+     "State"
+    ],
+    "limit": 2,
+    "measure": "revenue",
+    "order": "desc"
+   },
+   "prediction": {
+    "columns": [
+     "State",
+     "value"
+    ],
+    "rows": [
+     [
+      "Maharashtra",
+      19488973.44
+     ],
+     [
+      "Karnataka",
+      15325159.57
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q135",
+   "kind": "lowest",
+   "latency_ms": 5.427,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [],
+    "group_by": [
+     "State"
+    ],
+    "limit": 1,
+    "measure": "revenue",
+    "order": "asc"
+   },
+   "prediction": {
+    "columns": [
+     "State",
+     "value"
+    ],
+    "rows": [
+     [
+      "Rajasthan",
+      8909765.59
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q136",
+   "kind": "lowest",
+   "latency_ms": 6.595,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "bar",
+    "filters": [
+     {
+      "column": "Quarter",
+      "op": "in",
+      "value": [
+       "2024-Q1",
+       "2024-Q2",
+       "2024-Q3",
+       "2024-Q4"
+      ]
+     }
+    ],
+    "group_by": [
+     "State"
+    ],
+    "limit": 1,
+    "measure": "profit",
+    "order": "asc"
+   },
+   "prediction": {
+    "columns": [
+     "State",
+     "value"
+    ],
+    "rows": [
+     [
+      "Rajasthan",
+      1370186.91
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q137",
+   "kind": "filter",
+   "latency_ms": 4.517,
+   "outcome": "correct",
+   "plan": {
+    "answerable": true,
+    "chart": "none",
+    "filters": [
+     {
+      "column": "State",
+      "op": "=",
+      "value": "Rajasthan"
+     }
+    ],
+    "group_by": [],
+    "measure": "revenue"
+   },
+   "prediction": {
+    "columns": [
+     "value"
+    ],
+    "rows": [
+     [
+      8909765.59
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q142",
+   "kind": "ratio",
+   "latency_ms": 0.197,
+   "outcome": "refused",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "a rate or share needs two measures, which the plan form can't combine yet"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q144",
+   "kind": "ratio",
+   "latency_ms": 0.014,
+   "outcome": "refused",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "'per employee' needs a calculation the plan form can't express yet"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q146",
+   "kind": "compare",
+   "latency_ms": 0.013,
+   "outcome": "refused",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "'grow from' needs a calculation the plan form can't express yet"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q147",
+   "kind": "trap",
+   "latency_ms": 0.203,
+   "outcome": "correct_refusal",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "this file has nothing about 'units'"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q148",
+   "kind": "trap",
+   "latency_ms": 0.105,
+   "outcome": "correct_refusal",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "no measure in this file matches the question"
+   },
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q150",
+   "kind": "trap",
+   "latency_ms": 0.215,
+   "outcome": "correct_refusal",
+   "plan": {
+    "answerable": false,
+    "filters": [],
+    "group_by": [],
+    "reason": "no data for 2022"
+   },
+   "prediction": null
+  }
+ ],
+ "split": "dev",
+ "summary": {
+  "counts": {
+   "correct": 57,
+   "correct_refusal": 18,
+   "refused": 14,
+   "wrong": 1
+  },
+  "execution_accuracy": {
+   "ci95": [
+    0.6843073658064066,
+    0.869479450178993
+   ],
+   "k": 57,
+   "n": 72,
+   "rate": 0.7916666666666666
+  },
+  "latency_ms": {
+   "p50": 4.987,
+   "p95": 75.322
+  },
+  "refusal_precision": {
+   "ci95": [
+    0.3932559113685198,
+    0.7183466888495963
+   ],
+   "k": 18,
+   "n": 32,
+   "rate": 0.5625
+  },
+  "refusal_recall": {
+   "ci95": [
+    0.8241207763533425,
+    1.0
+   ],
+   "k": 18,
+   "n": 18,
+   "rate": 1.0
+  },
+  "wrong_answer_rate": {
+   "ci95": [
+    0.0030500384460675004,
+    0.09140858093468013
+   ],
+   "k": 1,
+   "n": 58,
+   "rate": 0.017241379310344827
+  }
+ },
+ "system": "v2-rules"
+}

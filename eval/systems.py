@@ -50,3 +50,58 @@ def run_v1(question: str, dataset: str) -> dict | None:
 
 SYSTEMS = {"v1": run_v1}
 NOT_BUILT = {"v2-rules": "Set 5", "v2-llm": "Set 5"}
+
+
+# --- Kuberis v2 ------------------------------------------------------------------
+
+@lru_cache(maxsize=None)
+def _v2_session(dataset: str):
+    """Load a dataset the v2 way: typed loader, profile, and its metrics layer (as if confirmed)."""
+    from kuberis.data.loader import load
+    from kuberis.data.profile import profile
+    from kuberis.plan.runner import LockedRunner
+    from kuberis.semantic.model import MetricsLayer
+    from eval.common import DATASETS_DIR
+
+    with open(dataset_path(dataset), "rb") as f:
+        con, table, report = load(f.read(), os.path.basename(dataset))
+    prof = profile(con, table, report)
+    layer = MetricsLayer.load(os.path.join(DATASETS_DIR, "metrics", dataset.replace(".csv", ".metrics.yaml")))
+    types = {c.name: c.final_type for c in report.columns}
+    return LockedRunner(con), layer, prof, types
+
+
+def _run_plan(plan, dataset: str):
+    from kuberis.plan.compiler import compile_plan
+    from kuberis.plan.schema import PlanError
+
+    if not plan.answerable:
+        return None
+    runner, layer, _, types = _v2_session(dataset)
+    try:
+        return runner.run_compiled(compile_plan(plan, layer, types)).table()
+    except PlanError:
+        return None
+
+
+def run_v2_rules(question: str, dataset: str):
+    from kuberis.plan.rule_planner import RulePlanner
+
+    _, layer, prof, _ = _v2_session(dataset)
+    plan = RulePlanner(layer, prof).plan(question)
+    return _run_plan(plan, dataset), {"plan": plan.model_dump(exclude_none=True)}
+
+
+def run_v2_llm(question: str, dataset: str):
+    from kuberis.plan.llm_planner import plan_question
+
+    _, layer, prof, _ = _v2_session(dataset)
+    result = plan_question(question, layer, prof)
+    meta = {"plan": result.plan.model_dump(exclude_none=True), "tokens_in": result.tokens_in,
+            "tokens_out": result.tokens_out, "model_ms": result.latency_ms, "attempts": result.attempts}
+    return _run_plan(result.plan, dataset), meta
+
+
+SYSTEMS["v2-rules"] = run_v2_rules
+SYSTEMS["v2-llm"] = run_v2_llm
+NOT_BUILT.clear()

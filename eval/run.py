@@ -39,8 +39,11 @@ def run(system: str, questions: list[dict]) -> dict:
     per_question, latencies = [], []
     for q in questions:
         start = time.perf_counter()
+        meta: dict = {}
         try:
             prediction = fn(q["question"], q["dataset"])
+            if isinstance(prediction, tuple):
+                prediction, meta = prediction
             error = None
         except Exception as exc:  # noqa: BLE001 - a crash counts as a refusal, and is recorded
             prediction, error = None, f"{type(exc).__name__}: {exc}"
@@ -49,7 +52,7 @@ def run(system: str, questions: list[dict]) -> dict:
         per_question.append({
             "id": q["id"], "dataset": q["dataset"], "kind": q["kind"], "answerable": q["answerable"],
             "outcome": outcome(q, prediction), "prediction": prediction, "error": error,
-            "latency_ms": round(ms, 3),
+            "latency_ms": round(ms, 3), **meta,
         })
     summary = summarize([r["outcome"] for r in per_question], [q["answerable"] for q in questions])
     lat_sorted = sorted(latencies)
@@ -57,6 +60,12 @@ def run(system: str, questions: list[dict]) -> dict:
         "p50": round(statistics.median(lat_sorted), 3),
         "p95": round(lat_sorted[min(len(lat_sorted) - 1, int(0.95 * len(lat_sorted)))], 3),
     }
+    tokens_in = sum(r.get("tokens_in") or 0 for r in per_question)
+    tokens_out = sum(r.get("tokens_out") or 0 for r in per_question)
+    if tokens_in or tokens_out:
+        summary["tokens"] = {"prompt": tokens_in, "output": tokens_out,
+                             "prompt_per_question": round(tokens_in / len(questions), 1),
+                             "output_per_question": round(tokens_out / len(questions), 1)}
     return {"system": system, "n": len(questions), "summary": summary, "questions": per_question}
 
 
@@ -76,8 +85,10 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--out", help="Result file (default eval/results/<system>_<split>.json)")
     args = parser.parse_args(argv)
 
-    if args.system in NOT_BUILT:
+    if args.system in NOT_BUILT:  # nothing is left unbuilt after Set 5
         parser.error(f"{args.system} is not built yet (it arrives in {NOT_BUILT[args.system]}).")
+    if args.system == "v2-llm" and not os.environ.get("GROQ_API_KEY"):
+        parser.error("v2-llm calls Groq: set GROQ_API_KEY first (run it on your own machine).")
     if args.split == "heldout":
         if not args.final_heldout_run:
             parser.error("the held-out split is locked; it runs once, in Set 9, with --final-heldout-run.")
@@ -101,6 +112,10 @@ def main(argv: list[str] | None = None) -> int:
     print(f"  Refusal precision:  {fmt(s['refusal_precision'])}")
     print(f"  Counts: {s['counts']}")
     print(f"  Latency p50 {s['latency_ms']['p50']} ms, p95 {s['latency_ms']['p95']} ms")
+    if "tokens" in s:
+        t = s["tokens"]
+        print(f"  Tokens: {t['prompt']} prompt, {t['output']} output "
+              f"({t['prompt_per_question']} / {t['output_per_question']} per question)")
     print(f"  Wrote {os.path.relpath(out, ROOT)}")
     return 0
 
