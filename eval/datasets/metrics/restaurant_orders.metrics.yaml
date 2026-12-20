@@ -1,0 +1,84 @@
+grain: '''Order ID'' repeats (600 values in 1508 rows).'
+time_column: Order Date
+measures:
+- name: quantity
+  expr: SUM("Quantity")
+  column: Quantity
+  agg: sum
+  unit: count
+  synonyms:
+  - quantity
+- name: line_total
+  expr: SUM("Line Total")
+  column: Line Total
+  agg: sum
+  unit: currency
+  synonyms:
+  - line
+  - revenue
+  - sales
+  - total
+- name: order_count
+  expr: COUNT(DISTINCT "Order ID")
+  column: Order ID
+  agg: count_distinct
+  unit: count
+  synonyms:
+  - order
+  - orders
+- name: row_count
+  expr: COUNT(*)
+  column: null
+  agg: count
+  unit: count
+  synonyms:
+  - rows
+  - records
+- name: line_total_per_order
+  expr: SUM("Line Total") / COUNT(DISTINCT "Order ID")
+  column: Line Total
+  agg: ratio
+  unit: currency
+  synonyms:
+  - average order value
+  - avg order value
+  - aov
+dimensions:
+- name: order_date
+  column: Order Date
+  kind: date
+  values: null
+- name: branch_city
+  column: Branch City
+  kind: category
+  values:
+  - Jaipur
+  - Mumbai
+  - Delhi
+  - Pune
+- name: item
+  column: Item
+  kind: category
+  values:
+  - Gulab Jamun
+  - Paneer Tikka
+  - Veg Biryani
+  - Kulfi
+  - Masala Chai
+  - Butter Naan
+  - Lassi
+  - Veg Soup
+  - Dal Makhani
+- name: category
+  column: Category
+  kind: category
+  values:
+  - Main
+  - Dessert
+  - Starter
+  - Drink
+assumptions:
+- No revenue or sales column; 'Line Total' is treated as sales.
+- Average order value = total 'Line Total' / distinct 'Order ID', not the average
+  row.
+confirmed: false

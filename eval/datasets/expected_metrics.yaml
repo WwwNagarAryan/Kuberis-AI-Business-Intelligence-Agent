@@ -1,0 +1,33 @@
+# Expected metrics layer per evaluation dataset (Set 3), written by hand.
+# The rule draft must match: the time column, each measure's name and aggregation,
+# and the set of dimension columns. Assumption wording is not compared.
+filtered_sales.csv:
+  time_column: Date
+  measures: {units: sum, price: avg, discount: avg, revenue: sum, row_count: count}
+  dimensions: [Date, Category, Region, Month, MonthNum]
+saas_mrr.csv:
+  time_column: Month
+  measures: {mrr: sum, active_customers: sum, new_customers: sum, churned_customers: sum, row_count: count}
+  dimensions: [Month, Plan, Country]
+restaurant_orders.csv:
+  time_column: Order Date
+  measures: {quantity: sum, line_total: sum, order_count: count_distinct, row_count: count,
+             line_total_per_order: ratio}
+  dimensions: [Order Date, Branch City, Item, Category]
+company_expenses.csv:
+  time_column: Statement Date
+  measures: {amount: sum, claim_count: count_distinct, row_count: count}
+  dimensions: [Statement Date, Department, Expense Category, Vendor, Approved]
+ecommerce_sales.csv:
+  time_column: Order Date
+  measures: {units: sum, revenue: sum, profit_margin_pct: avg, order_count: count_distinct, row_count: count}
+  dimensions: [Order Date, Region, Product, Category, Sales Rep, Returned]
+utility_billing.csv:
+  time_column: Statement Date
+  measures: {units_kwh: sum, electricity_cost: sum, customer_cost: sum, customer_count: count_distinct,
+             row_count: count}
+  dimensions: [Statement Date, City, Plan Type, Customer ID]
+regional_finance.csv:
+  time_column: null
+  measures: {revenue: sum, cost: sum, profit: sum, headcount: sum, row_count: count}
+  dimensions: [Quarter, State]

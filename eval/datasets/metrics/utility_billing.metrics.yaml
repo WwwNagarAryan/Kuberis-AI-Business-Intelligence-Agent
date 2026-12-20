@@ -1,0 +1,69 @@
+grain: '''Customer ID'' repeats (60 values in 360 rows).'
+time_column: Statement Date
+measures:
+- name: units_kwh
+  expr: SUM("Units kWh")
+  column: Units kWh
+  agg: sum
+  unit: count
+  synonyms:
+  - kwh
+  - units
+- name: electricity_cost
+  expr: SUM("Electricity Cost")
+  column: Electricity Cost
+  agg: sum
+  unit: currency
+  synonyms:
+  - cost
+  - electricity
+- name: customer_cost
+  expr: SUM("Customer Cost")
+  column: Customer Cost
+  agg: sum
+  unit: currency
+  synonyms:
+  - cost
+  - customer
+- name: customer_count
+  expr: COUNT(DISTINCT "Customer ID")
+  column: Customer ID
+  agg: count_distinct
+  unit: count
+  synonyms:
+  - customer
+  - customers
+- name: row_count
+  expr: COUNT(*)
+  column: null
+  agg: count
+  unit: count
+  synonyms:
+  - rows
+  - records
+dimensions:
+- name: statement_date
+  column: Statement Date
+  kind: date
+  values: null
+- name: city
+  column: City
+  kind: category
+  values:
+  - Jaipur
+  - Jodhpur
+  - Kota
+  - Udaipur
+- name: plan_type
+  column: Plan Type
+  kind: category
+  values:
+  - Residential
+  - Commercial
+- name: customer_id
+  column: Customer ID
+  kind: key
+  values: null
+assumptions:
+- No revenue or sales column; say which money column, if any, means sales.
+confirmed: false
