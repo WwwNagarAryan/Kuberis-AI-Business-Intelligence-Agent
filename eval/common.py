@@ -1,14 +1,13 @@
 """Shared helpers for the evaluation: paths, dataset loading and gold queries."""
 from __future__ import annotations
 
-import datetime as _dt
-import decimal
 import json
-import math
 import os
 from typing import Any
 
 import pandas as pd
+
+from kuberis.values import json_safe  # noqa: F401 - re-exported for eval code
 
 EVAL_DIR = os.path.dirname(os.path.abspath(__file__))
 DATASETS_DIR = os.path.join(EVAL_DIR, "datasets")
@@ -18,27 +17,6 @@ RESULTS_DIR = os.path.join(EVAL_DIR, "results")
 
 def dataset_path(name: str) -> str:
     return os.path.join(DATASETS_DIR, name)
-
-
-def json_safe(value: Any) -> Any:
-    """Turn a query cell into a plain JSON value."""
-    if value is None:
-        return None
-    if isinstance(value, bool):
-        return value
-    if isinstance(value, (int,)):
-        return int(value)
-    if isinstance(value, decimal.Decimal):
-        return float(value)
-    if isinstance(value, float):
-        return None if math.isnan(value) or math.isinf(value) else value
-    if isinstance(value, (_dt.datetime, pd.Timestamp)):
-        return value.isoformat(sep=" ") if (value.hour or value.minute or value.second) else value.date().isoformat()
-    if isinstance(value, _dt.date):
-        return value.isoformat()
-    if hasattr(value, "item"):  # numpy scalar
-        return json_safe(value.item())
-    return str(value)
 
 
 def run_gold_sql(dataset: str, sql: str) -> dict:

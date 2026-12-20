@@ -80,3 +80,28 @@ How to check: `pytest tests/test_loader.py` (18 tests).
 **3. Checked against a hand-written answer key.** `eval/datasets/expected_metrics.yaml` says what the layer should be for each of the 7 evaluation datasets. The rule drafts match all 7. The drafted files are in `eval/datasets/metrics/`.
 
 How to check: `pytest tests/test_semantic.py` (11 tests).
+
+## Set 4: query plan, compiler, locked runner
+
+**1. Every question becomes a small, fixed form.** `kuberis/plan/schema.py` defines the QueryPlan: one measure, up to three things to group by, filters (=, !=, <, <=, >, >=, in, between), an optional time grain, sort order, a limit of 1 to 100, and a chart type. A question the form can't express is marked unanswerable with a reason. Before any SQL exists, every name in the plan is checked against the metrics layer; an unknown measure or column is refused. Two time grains were added to the spec's five: month_of_year and quarter_of_year, for "sales by month" within one year.
+
+**2. Kuberis writes the SQL, not the model.** `kuberis/plan/compiler.py` builds the query with sqlglot. Values from the question (a region name, a date) are never pasted into the SQL text; they are passed separately as parameters, so a value like `North' OR '1'='1` is just a region name that matches nothing. Date ranges cover whole days, so "up to March 31" includes every sale on March 31. Next to each query, the compiler builds a second one that counts the rows used and the empty cells skipped in the measure column, for the answer's grade in Set 6.
+
+**3. The database is locked before any question runs.** `kuberis/plan/runner.py` turns off file and network access, extension installs and loads, and spilling to disk. It caps memory at 512 MB and threads at 2, then locks the settings so nothing can turn them back on. On top of that, it accepts only a single SELECT and stops any query after 5 seconds.
+
+| Setting | What it blocks |
+|---|---|
+| enable_external_access = false | reading or writing files (`read_csv('/etc/passwd')`, `COPY ... TO`), attaching database files, URLs |
+| autoload_known_extensions = false | extensions loading themselves behind the scenes |
+| autoinstall_known_extensions = false | downloading extensions |
+| allow_community_extensions = false | third-party extensions |
+| memory_limit = '512MB' | one query using up the server's memory |
+| threads = 2 | one query using every CPU core |
+| max_temp_directory_size = '0B' | spilling a huge query to disk |
+| lock_configuration = true | changing any of the above later (`SET threads = 8` fails) |
+
+DuckDB's own security guide says these settings don't replace an operating-system sandbox, which is why the model still never writes SQL.
+
+**4. Checked on 30 hand-written plans.** `eval/questions/dev_plans.jsonl` holds plans for 30 dev questions. All 30 give the gold answer.
+
+How to check: `pytest tests/test_plan.py` (14 tests).
