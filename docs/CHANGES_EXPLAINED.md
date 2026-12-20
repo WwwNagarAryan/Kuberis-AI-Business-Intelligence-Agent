@@ -122,3 +122,23 @@ On the 16 audit questions, all 8 that v1 answered with the wrong number are now 
 **3. Both plug into the evaluation.** `python -m eval.run --system v2-rules --split dev` runs here for free. `--system v2-llm` needs your Groq key, so it runs on your laptop; without a key it stops with a clear message instead of making calls.
 
 How to check: `pytest tests/test_planner.py` (8 tests, the model ones with a fake client).
+
+## Set 6: checker and grades
+
+**1. The plan is checked against the question before it runs.** `kuberis/check/plan_check.py` sends a plan back when it ignores part of the question: a month or year in the question but in no filter, a known value like "North" or "Electronics" that isn't filtered on, or "lowest" with a highest-first sort (and the reverse). This is exactly v1's March mistake. The planner gets one second try with the reasons; then the question is refused.
+
+**2. Every number in the written answer is checked.** `kuberis/check/number_check.py` reads every number in the text, including "2.9M", "₹29.16 lakh", "1.37 crore", "333.4k", "43.7%" and "37.18 percent". It accepts one only if it matches, within its own rounding, a cell of the result table, a column total, a cell's share of its column, or the row count. Years, dates and the question's own numbers are skipped. When the model's words fail, it gets one retry with the wrong numbers listed; then the answer becomes a plain sentence built by code from the table. That makes v2's "the model never invents a number" a checked claim, not a promise. On 40 test texts (`tests/fixtures/answers.jsonl`), it accepts all 20 good ones and none of the 20 bad ones.
+
+**3. Every answer gets a grade.** `kuberis/check/grade.py`:
+- **Exact:** confirmed measures only, no rows left out, every number matches.
+- **With assumptions:** a choice was made that you should see, such as "'Line Total' is treated as sales". It is listed with the answer.
+- **Partial:** more than 5% of the rows the answer needed had an empty or unreadable value; the answer says how many were left out.
+- **Refused:** the question can't be expressed as a plan, or a check failed twice. Three example questions it can answer are offered instead.
+
+**4. The plan in plain words.** `kuberis/explain.py` writes each plan as a sentence ("Total revenue, by Region, where Month is Mar, highest first, first row only.") for the "How I got this" panel in Set 8. With a key, the model writes the answer from the question, those words and the result table only.
+
+**5. One pipeline.** `kuberis/pipeline.py` runs plan, check, compile, run, explain, check numbers, grade, and returns everything the API in Set 7 will send.
+
+On dev with no key (v2-rules): 57 of 72 right, 1 wrong answer in 58, and every number in all 58 answers matched its table. The model runs need your key.
+
+How to check: `pytest tests/test_check.py` (9 tests).

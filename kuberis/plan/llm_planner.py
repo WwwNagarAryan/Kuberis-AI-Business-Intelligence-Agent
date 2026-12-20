@@ -59,7 +59,8 @@ def _raw_text(raw: Any) -> str:
     return str(getattr(raw, "content", "") or "")
 
 
-def plan_question(question: str, layer: MetricsLayer, profile: dict[str, Any], llm=None) -> PlanResult:
+def plan_question(question: str, layer: MetricsLayer, profile: dict[str, Any], llm=None,
+                  feedback: list[str] | None = None) -> PlanResult:
     if llm is None:
         from config import get_llm  # needs GROQ_API_KEY
 
@@ -69,6 +70,10 @@ def plan_question(question: str, layer: MetricsLayer, profile: dict[str, Any], l
         ("system", system_prompt()),
         ("human", f"Table:\n{build_context(layer, profile)}\n\nQuestion: {question}"),
     ]
+    if feedback:
+        # A check rejected the first plan (Set 6): say why, once.
+        messages.append(("human", "A check rejected your earlier plan for this question: " + "; ".join(feedback)
+                         + ". Return a plan that covers the whole question, or answerable=false with a reason."))
     result = PlanResult(plan=QueryPlan(answerable=False, reason="the planner did not return a valid plan"))
     start = time.perf_counter()
     for attempt in range(1, MAX_ATTEMPTS + 1):

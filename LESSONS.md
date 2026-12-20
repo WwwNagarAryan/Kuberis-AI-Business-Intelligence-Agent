@@ -5,3 +5,5 @@ One line per correction, newest last.
 - Set 2: charset-normalizer alone reads short Latin-1 CSVs as cp1250 ("São" -> "Săo"); try UTF-8, then cp1252, then charset-normalizer.
 - Set 4: bound parameters are filled in SQL order; build the lower bound of a range before the upper one (a swapped pair returned empty results).
 - Set 4: a DuckDB cursor is its own connection; interrupt() must go to the cursor running the query, or the timeout never fires.
+- Set 6: the number checker first read dates (2024-01-01) and times as numbers; a number must not sit inside a date or time.
+- Set 6: code-built answers must not state counts the checker can't find in the table ("7 more rows").

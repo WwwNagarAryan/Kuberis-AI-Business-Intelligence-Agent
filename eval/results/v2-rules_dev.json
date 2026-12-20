@@ -2,12 +2,15 @@
  "n": 90,
  "questions": [
   {
+   "answer_text": "2,915,833.40 (total revenue).",
    "answerable": true,
    "dataset": "filtered_sales.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q001",
    "kind": "total",
-   "latency_ms": 305.164,
+   "latency_ms": 260.944,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -16,6 +19,7 @@
     "group_by": [],
     "measure": "revenue"
    },
+   "plan_words": "Total revenue.",
    "prediction": {
     "columns": [
      "value"
@@ -25,15 +29,21 @@
       2915833.404
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "Sports, 702,369.18 (total revenue, by category, highest first, first row only).",
    "answerable": true,
    "dataset": "filtered_sales.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q003",
    "kind": "group_top",
-   "latency_ms": 7.93,
+   "latency_ms": 5.82,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -46,6 +56,7 @@
     "measure": "revenue",
     "order": "desc"
    },
+   "plan_words": "Total revenue, by Category, highest first, first row only.",
    "prediction": {
     "columns": [
      "Category",
@@ -57,15 +68,21 @@
       702369.1774999999
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "605,179.70 (total revenue, where category is electronics).",
    "answerable": true,
    "dataset": "filtered_sales.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q008",
    "kind": "filter",
-   "latency_ms": 5.775,
+   "latency_ms": 4.65,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -80,6 +97,7 @@
     "group_by": [],
     "measure": "revenue"
    },
+   "plan_words": "Total revenue, where Category is Electronics.",
    "prediction": {
     "columns": [
      "value"
@@ -89,15 +107,21 @@
       605179.703
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "234,610.91 (total revenue, where month is jun).",
    "answerable": true,
    "dataset": "filtered_sales.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q010",
    "kind": "time_range",
-   "latency_ms": 5.632,
+   "latency_ms": 4.118,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -112,6 +136,7 @@
     "group_by": [],
     "measure": "revenue"
    },
+   "plan_words": "Total revenue, where Month is Jun.",
    "prediction": {
     "columns": [
      "value"
@@ -121,15 +146,21 @@
       234610.90749999994
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "West, 95,999.45 (total revenue, by region, where month is jul, highest first, first row only).",
    "answerable": true,
    "dataset": "filtered_sales.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q011",
    "kind": "time_range",
-   "latency_ms": 8.674,
+   "latency_ms": 5.391,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -148,6 +179,7 @@
     "measure": "revenue",
     "order": "desc"
    },
+   "plan_words": "Total revenue, by Region, where Month is Jul, highest first, first row only.",
    "prediction": {
     "columns": [
      "Region",
@@ -159,15 +191,21 @@
       95999.4455
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "676,319.65 (total revenue, where date is between 2023-01-01 and 2023-03-31).",
    "answerable": true,
    "dataset": "filtered_sales.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q012",
    "kind": "time_range",
-   "latency_ms": 7.156,
+   "latency_ms": 5.517,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -185,6 +223,7 @@
     "group_by": [],
     "measure": "revenue"
    },
+   "plan_words": "Total revenue, where Date is between 2023-01-01 and 2023-03-31.",
    "prediction": {
     "columns": [
      "value"
@@ -194,15 +233,21 @@
       676319.6485
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "10.33 (average discount).",
    "answerable": true,
    "dataset": "filtered_sales.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q014",
    "kind": "ratio",
-   "latency_ms": 4.837,
+   "latency_ms": 3.699,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -211,6 +256,7 @@
     "group_by": [],
     "measure": "discount"
    },
+   "plan_words": "Average discount.",
    "prediction": {
     "columns": [
      "value"
@@ -220,15 +266,20 @@
       10.33
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: 'share of' needs a calculation the plan form can't express yet. You could ask: What is the total units? / Units by Category / Which Category has the highest units?",
    "answerable": true,
    "dataset": "filtered_sales.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q015",
    "kind": "ratio",
-   "latency_ms": 0.075,
+   "latency_ms": 0.049,
    "outcome": "refused",
    "plan": {
     "answerable": false,
@@ -236,15 +287,21 @@
     "group_by": [],
     "reason": "'share of' needs a calculation the plan form can't express yet"
    },
-   "prediction": null
+   "plan_words": "Not answered: 'share of' needs a calculation the plan form can't express yet",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: this file has no 'sales' to group by. You could ask: What is the total units? / Units by Category / Which Category has the highest units?",
    "answerable": false,
    "dataset": "filtered_sales.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q021",
    "kind": "trap",
-   "latency_ms": 0.272,
+   "latency_ms": 0.204,
    "outcome": "correct_refusal",
    "plan": {
     "answerable": false,
@@ -252,15 +309,21 @@
     "group_by": [],
     "reason": "this file has no 'sales' to group by"
    },
-   "prediction": null
+   "plan_words": "Not answered: this file has no 'sales' to group by",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: this file has no 'city' to group by. You could ask: What is the total units? / Units by Category / Which Category has the highest units?",
    "answerable": false,
    "dataset": "filtered_sales.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q022",
    "kind": "trap",
-   "latency_ms": 0.215,
+   "latency_ms": 0.22,
    "outcome": "correct_refusal",
    "plan": {
     "answerable": false,
@@ -268,15 +331,22 @@
     "group_by": [],
     "reason": "this file has no 'city' to group by"
    },
-   "prediction": null
+   "plan_words": "Not answered: this file has no 'city' to group by",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "950 (total new customers, where month is between 2024-01-01 and 2024-12-31).",
    "answerable": true,
    "dataset": "saas_mrr.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q024",
    "kind": "total",
-   "latency_ms": 75.322,
+   "latency_ms": 58.7,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -294,6 +364,7 @@
     "group_by": [],
     "measure": "new_customers"
    },
+   "plan_words": "Total new customers, where Month is between 2024-01-01 and 2024-12-31.",
    "prediction": {
     "columns": [
      "value"
@@ -303,15 +374,21 @@
       950
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "India, 333,419.40; USA, 241,685.70 (total mrr, by country, highest first, top 2).",
    "answerable": true,
    "dataset": "saas_mrr.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q027",
    "kind": "group_top",
-   "latency_ms": 7.25,
+   "latency_ms": 4.823,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -324,6 +401,7 @@
     "measure": "mrr",
     "order": "desc"
    },
+   "plan_words": "Total mrr, by Country, highest first, top 2.",
    "prediction": {
     "columns": [
      "Country",
@@ -339,15 +417,21 @@
       241685.7
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "Starter, 216,654.32; Pro, 377,681.85; Enterprise, 460,882.95 (total mrr, by plan).",
    "answerable": true,
    "dataset": "saas_mrr.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q028",
    "kind": "group_top",
-   "latency_ms": 6.195,
+   "latency_ms": 4.287,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -358,6 +442,7 @@
     ],
     "measure": "mrr"
    },
+   "plan_words": "Total mrr, by Plan.",
    "prediction": {
     "columns": [
      "Plan",
@@ -377,15 +462,21 @@
       460882.94999999995
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "UK, 139,054.25 (total mrr, by country, lowest first, first row only).",
    "answerable": true,
    "dataset": "saas_mrr.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q029",
    "kind": "lowest",
-   "latency_ms": 5.68,
+   "latency_ms": 4.631,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -398,6 +489,7 @@
     "measure": "mrr",
     "order": "asc"
    },
+   "plan_words": "Total mrr, by Country, lowest first, first row only.",
    "prediction": {
     "columns": [
      "Country",
@@ -409,15 +501,21 @@
       139054.25
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "101,598.85 (total mrr, where month is between 2024-12-01 and 2024-12-31).",
    "answerable": true,
    "dataset": "saas_mrr.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q032",
    "kind": "time_range",
-   "latency_ms": 5.833,
+   "latency_ms": 4.712,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -435,6 +533,7 @@
     "group_by": [],
     "measure": "mrr"
    },
+   "plan_words": "Total mrr, where Month is between 2024-12-01 and 2024-12-31.",
    "prediction": {
     "columns": [
      "value"
@@ -444,15 +543,21 @@
       101598.85
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "2024-01-01, 72,129.08; 2024-02-01, 75,928.78; 2024-03-01, 81,993.70; 2024-04-01, 82,729.20; 2024-05-01, 83,400.33; the rest is in the table (total mrr, by month).",
    "answerable": true,
    "dataset": "saas_mrr.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q035",
    "kind": "trend",
-   "latency_ms": 6.46,
+   "latency_ms": 4.387,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -462,6 +567,7 @@
     "measure": "mrr",
     "time_grain": "month"
    },
+   "plan_words": "Total mrr, by month.",
    "prediction": {
     "columns": [
      "period",
@@ -517,15 +623,20 @@
       101598.85
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: a rate or share needs two measures, which the plan form can't combine yet. You could ask: What is the total mrr? / Mrr by Plan / Which Plan has the highest mrr?",
    "answerable": true,
    "dataset": "saas_mrr.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q036",
    "kind": "ratio",
-   "latency_ms": 0.254,
+   "latency_ms": 0.222,
    "outcome": "refused",
    "plan": {
     "answerable": false,
@@ -533,15 +644,21 @@
     "group_by": [],
     "reason": "a rate or share needs two measures, which the plan form can't combine yet"
    },
-   "prediction": null
+   "plan_words": "Not answered: a rate or share needs two measures, which the plan form can't combine yet",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: no average of 'MRR' is defined; only its total. You could ask: What is the total mrr? / Mrr by Plan / Which Plan has the highest mrr?",
    "answerable": true,
    "dataset": "saas_mrr.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q037",
    "kind": "ratio",
-   "latency_ms": 0.143,
+   "latency_ms": 0.156,
    "outcome": "refused",
    "plan": {
     "answerable": false,
@@ -549,15 +666,22 @@
     "group_by": [],
     "reason": "no average of 'MRR' is defined; only its total"
    },
-   "prediction": null
+   "plan_words": "Not answered: no average of 'MRR' is defined; only its total",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "USA, 241,685.70; India, 333,419.40 (total mrr, by country, where country is one of india and usa).",
    "answerable": true,
    "dataset": "saas_mrr.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q038",
    "kind": "compare",
-   "latency_ms": 6.751,
+   "latency_ms": 4.258,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -577,6 +701,7 @@
     ],
     "measure": "mrr"
    },
+   "plan_words": "Total mrr, by Country, where Country is one of India and USA.",
    "prediction": {
     "columns": [
      "Country",
@@ -592,15 +717,20 @@
       333419.4
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: 'how much more' needs a calculation the plan form can't express yet. You could ask: What is the total mrr? / Mrr by Plan / Which Plan has the highest mrr?",
    "answerable": true,
    "dataset": "saas_mrr.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q039",
    "kind": "compare",
-   "latency_ms": 0.066,
+   "latency_ms": 0.045,
    "outcome": "refused",
    "plan": {
     "answerable": false,
@@ -608,15 +738,21 @@
     "group_by": [],
     "reason": "'how much more' needs a calculation the plan form can't express yet"
    },
-   "prediction": null
+   "plan_words": "Not answered: 'how much more' needs a calculation the plan form can't express yet",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: no measure in this file matches the question. You could ask: What is the total mrr? / Mrr by Plan / Which Plan has the highest mrr?",
    "answerable": false,
    "dataset": "saas_mrr.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q040",
    "kind": "trap",
-   "latency_ms": 0.216,
+   "latency_ms": 0.176,
    "outcome": "correct_refusal",
    "plan": {
     "answerable": false,
@@ -624,15 +760,21 @@
     "group_by": [],
     "reason": "no measure in this file matches the question"
    },
-   "prediction": null
+   "plan_words": "Not answered: no measure in this file matches the question",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: no measure in this file matches the question. You could ask: What is the total mrr? / Mrr by Plan / Which Plan has the highest mrr?",
    "answerable": false,
    "dataset": "saas_mrr.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q041",
    "kind": "trap",
-   "latency_ms": 0.152,
+   "latency_ms": 0.185,
    "outcome": "correct_refusal",
    "plan": {
     "answerable": false,
@@ -640,15 +782,21 @@
     "group_by": [],
     "reason": "no measure in this file matches the question"
    },
-   "prediction": null
+   "plan_words": "Not answered: no measure in this file matches the question",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: this file has no 'city' to group by. You could ask: What is the total mrr? / Mrr by Plan / Which Plan has the highest mrr?",
    "answerable": false,
    "dataset": "saas_mrr.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q043",
    "kind": "trap",
-   "latency_ms": 0.131,
+   "latency_ms": 0.139,
    "outcome": "correct_refusal",
    "plan": {
     "answerable": false,
@@ -656,15 +804,22 @@
     "group_by": [],
     "reason": "this file has no 'city' to group by"
    },
-   "prediction": null
+   "plan_words": "Not answered: this file has no 'city' to group by",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "600 (number of distinct order count).",
    "answerable": true,
    "dataset": "restaurant_orders.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q045",
    "kind": "total",
-   "latency_ms": 105.85,
+   "latency_ms": 83.551,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -673,6 +828,7 @@
     "group_by": [],
     "measure": "order_count"
    },
+   "plan_words": "Number of distinct order count.",
    "prediction": {
     "columns": [
      "value"
@@ -682,15 +838,21 @@
       600
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "Jaipur, 166,350 (total line total, by branch city, highest first, first row only).",
    "answerable": true,
    "dataset": "restaurant_orders.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q047",
    "kind": "group_top",
-   "latency_ms": 6.327,
+   "latency_ms": 4.884,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -703,6 +865,7 @@
     "measure": "line_total",
     "order": "desc"
    },
+   "plan_words": "Total line total, by Branch City, highest first, first row only.",
    "prediction": {
     "columns": [
      "Branch City",
@@ -714,15 +877,21 @@
       166350.0
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "Drink, 44,110; Starter, 141,300; Main, 237,020; Dessert, 92,540 (total line total, by category).",
    "answerable": true,
    "dataset": "restaurant_orders.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q049",
    "kind": "group_top",
-   "latency_ms": 5.302,
+   "latency_ms": 4.395,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -733,6 +902,7 @@
     ],
     "measure": "line_total"
    },
+   "plan_words": "Total line total, by Category.",
    "prediction": {
     "columns": [
      "Category",
@@ -756,15 +926,21 @@
       92540.0
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "Dal Makhani, 302 (total quantity, by item, lowest first, first row only).",
    "answerable": true,
    "dataset": "restaurant_orders.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q050",
    "kind": "lowest",
-   "latency_ms": 5.48,
+   "latency_ms": 4.251,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -777,6 +953,7 @@
     "measure": "quantity",
     "order": "asc"
    },
+   "plan_words": "Total quantity, by Item, lowest first, first row only.",
    "prediction": {
     "columns": [
      "Item",
@@ -788,15 +965,21 @@
       302
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "Pune, 82,410 (total line total, by branch city, lowest first, first row only).",
    "answerable": true,
    "dataset": "restaurant_orders.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q051",
    "kind": "lowest",
-   "latency_ms": 5.502,
+   "latency_ms": 6.468,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -809,6 +992,7 @@
     "measure": "line_total",
     "order": "asc"
    },
+   "plan_words": "Total line total, by Branch City, lowest first, first row only.",
    "prediction": {
     "columns": [
      "Branch City",
@@ -820,15 +1004,21 @@
       82410.0
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "166,350 (total line total, where branch city is jaipur).",
    "answerable": true,
    "dataset": "restaurant_orders.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q052",
    "kind": "filter",
-   "latency_ms": 4.446,
+   "latency_ms": 3.775,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -843,6 +1033,7 @@
     "group_by": [],
     "measure": "line_total"
    },
+   "plan_words": "Total line total, where Branch City is Jaipur.",
    "prediction": {
     "columns": [
      "value"
@@ -852,15 +1043,21 @@
       166350.0
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "92,540 (total line total, where category is dessert).",
    "answerable": true,
    "dataset": "restaurant_orders.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q053",
    "kind": "filter",
-   "latency_ms": 4.323,
+   "latency_ms": 3.797,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -875,6 +1072,7 @@
     "group_by": [],
     "measure": "line_total"
    },
+   "plan_words": "Total line total, where Category is Dessert.",
    "prediction": {
     "columns": [
      "value"
@@ -884,15 +1082,21 @@
       92540.0
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "85,350 (total line total, where order date is between 2025-03-01 and 2025-03-31).",
    "answerable": true,
    "dataset": "restaurant_orders.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q054",
    "kind": "time_range",
-   "latency_ms": 5.318,
+   "latency_ms": 4.64,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -910,6 +1114,7 @@
     "group_by": [],
     "measure": "line_total"
    },
+   "plan_words": "Total line total, where Order Date is between 2025-03-01 and 2025-03-31.",
    "prediction": {
     "columns": [
      "value"
@@ -919,15 +1124,21 @@
       85350.0
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "Mumbai, 27,210 (total line total, by branch city, where order date is between 2025-02-01 and 2025-02-28, highest first, first row only).",
    "answerable": true,
    "dataset": "restaurant_orders.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q055",
    "kind": "time_range",
-   "latency_ms": 7.227,
+   "latency_ms": 5.571,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -949,6 +1160,7 @@
     "measure": "line_total",
     "order": "desc"
    },
+   "plan_words": "Total line total, by Branch City, where Order Date is between 2025-02-01 and 2025-02-28, highest first, first row only.",
    "prediction": {
     "columns": [
      "Branch City",
@@ -960,15 +1172,21 @@
       27210.0
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "1, 74,420; 2, 94,740; 3, 85,350; 4, 96,460; 5, 69,880; the rest is in the table (total line total, by month of the year).",
    "answerable": true,
    "dataset": "restaurant_orders.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q056",
    "kind": "trend",
-   "latency_ms": 4.888,
+   "latency_ms": 4.439,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -978,6 +1196,7 @@
     "measure": "line_total",
     "time_grain": "month_of_year"
    },
+   "plan_words": "Total line total, by month of the year.",
    "prediction": {
     "columns": [
      "period",
@@ -1009,15 +1228,21 @@
       94120.0
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "858.28 (ratio line total per order).",
    "answerable": true,
    "dataset": "restaurant_orders.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q057",
    "kind": "ratio",
-   "latency_ms": 4.474,
+   "latency_ms": 4.384,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1026,6 +1251,7 @@
     "group_by": [],
     "measure": "line_total_per_order"
    },
+   "plan_words": "Ratio line total per order.",
    "prediction": {
     "columns": [
      "value"
@@ -1035,15 +1261,20 @@
       858.2833333333333
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: no measure in this file matches the question. You could ask: What is the total quantity? / Quantity by Branch City / Which Branch City has the highest quantity?",
    "answerable": false,
    "dataset": "restaurant_orders.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q062",
    "kind": "trap",
-   "latency_ms": 0.194,
+   "latency_ms": 0.179,
    "outcome": "correct_refusal",
    "plan": {
     "answerable": false,
@@ -1051,15 +1282,21 @@
     "group_by": [],
     "reason": "no measure in this file matches the question"
    },
-   "prediction": null
+   "plan_words": "Not answered: no measure in this file matches the question",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: this file has nothing about 'delivery'. You could ask: What is the total quantity? / Quantity by Branch City / Which Branch City has the highest quantity?",
    "answerable": false,
    "dataset": "restaurant_orders.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q063",
    "kind": "trap",
-   "latency_ms": 0.231,
+   "latency_ms": 0.227,
    "outcome": "correct_refusal",
    "plan": {
     "answerable": false,
@@ -1067,15 +1304,22 @@
     "group_by": [],
     "reason": "this file has nothing about 'delivery'"
    },
-   "prediction": null
+   "plan_words": "Not answered: this file has nothing about 'delivery'",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "171,811.87 (total amount).",
    "answerable": true,
    "dataset": "company_expenses.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q065",
    "kind": "total",
-   "latency_ms": 83.897,
+   "latency_ms": 67.918,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1084,6 +1328,7 @@
     "group_by": [],
     "measure": "amount"
    },
+   "plan_words": "Total amount.",
    "prediction": {
     "columns": [
      "value"
@@ -1093,15 +1338,21 @@
       171811.8700000001
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "Marketing, 39,243.47 (total amount, by department, highest first, first row only).",
    "answerable": true,
    "dataset": "company_expenses.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q067",
    "kind": "group_top",
-   "latency_ms": 6.527,
+   "latency_ms": 5.335,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1114,6 +1365,7 @@
     "measure": "amount",
     "order": "desc"
    },
+   "plan_words": "Total amount, by Department, highest first, first row only.",
    "prediction": {
     "columns": [
      "Department",
@@ -1125,15 +1377,21 @@
       39243.46999999999
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "Electricity, 30,426.24; Office, 11,930.14; Travel, 70,696.82; Software, 52,936.43; Meals, 5,822.24 (total amount, by expense category).",
    "answerable": true,
    "dataset": "company_expenses.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q068",
    "kind": "group_top",
-   "latency_ms": 5.382,
+   "latency_ms": 4.721,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1144,12 +1402,21 @@
     ],
     "measure": "amount"
    },
+   "plan_words": "Total amount, by Expense Category.",
    "prediction": {
     "columns": [
      "Expense Category",
      "value"
     ],
     "rows": [
+     [
+      "Electricity",
+      30426.239999999998
+     ],
+     [
+      "Office",
+      11930.139999999996
+     ],
      [
       "Travel",
       70696.82
@@ -1161,25 +1428,23 @@
      [
       "Meals",
       5822.24
-     ],
-     [
-      "Electricity",
-      30426.239999999998
-     ],
-     [
-      "Office",
-      11930.139999999996
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "IndiGo, 40,939.94; JVVNL, 30,426.24; MakeMyTrip, 29,756.88 (total amount, by vendor, highest first, top 3).",
    "answerable": true,
    "dataset": "company_expenses.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q069",
    "kind": "group_top",
-   "latency_ms": 5.862,
+   "latency_ms": 4.773,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1192,6 +1457,7 @@
     "measure": "amount",
     "order": "desc"
    },
+   "plan_words": "Total amount, by Vendor, highest first, top 3.",
    "prediction": {
     "columns": [
      "Vendor",
@@ -1211,15 +1477,21 @@
       29756.88
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "Finance, 28,431.96 (total amount, by department, lowest first, first row only).",
    "answerable": true,
    "dataset": "company_expenses.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q070",
    "kind": "lowest",
-   "latency_ms": 6.379,
+   "latency_ms": 4.096,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1232,6 +1504,7 @@
     "measure": "amount",
     "order": "asc"
    },
+   "plan_words": "Total amount, by Department, lowest first, first row only.",
    "prediction": {
     "columns": [
      "Department",
@@ -1243,15 +1516,21 @@
       28431.960000000003
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "30,426.24 (total amount, where expense category is electricity).",
    "answerable": true,
    "dataset": "company_expenses.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q072",
    "kind": "filter",
-   "latency_ms": 4.867,
+   "latency_ms": 4.111,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1266,6 +1545,7 @@
     "group_by": [],
     "measure": "amount"
    },
+   "plan_words": "Total amount, where Expense Category is Electricity.",
    "prediction": {
     "columns": [
      "value"
@@ -1275,15 +1555,20 @@
       30426.239999999998
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: no measure in this file matches the question. You could ask: What is the total amount? / Amount by Department / Which Department has the highest amount?",
    "answerable": true,
    "dataset": "company_expenses.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q073",
    "kind": "filter",
-   "latency_ms": 0.128,
+   "latency_ms": 0.099,
    "outcome": "refused",
    "plan": {
     "answerable": false,
@@ -1291,15 +1576,22 @@
     "group_by": [],
     "reason": "no measure in this file matches the question"
    },
-   "prediction": null
+   "plan_words": "Not answered: no measure in this file matches the question",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "58 (number of distinct claim count, where approved is no).",
    "answerable": true,
    "dataset": "company_expenses.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q074",
    "kind": "filter",
-   "latency_ms": 6.054,
+   "latency_ms": 4.902,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1314,6 +1606,7 @@
     "group_by": [],
     "measure": "claim_count"
    },
+   "plan_words": "Number of distinct claim count, where Approved is No.",
    "prediction": {
     "columns": [
      "value"
@@ -1323,15 +1616,21 @@
       58
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "1, 42,825.15; 2, 41,971.99; 3, 40,256.99; 4, 46,757.74 (total amount, by quarter of the year).",
    "answerable": true,
    "dataset": "company_expenses.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q077",
    "kind": "trend",
-   "latency_ms": 5.184,
+   "latency_ms": 3.773,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1341,6 +1640,7 @@
     "measure": "amount",
     "time_grain": "quarter_of_year"
    },
+   "plan_words": "Total amount, by quarter of the year.",
    "prediction": {
     "columns": [
      "period",
@@ -1364,15 +1664,20 @@
       46757.74
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: no average of 'Amount' is defined; only its total. You could ask: What is the total amount? / Amount by Department / Which Department has the highest amount?",
    "answerable": true,
    "dataset": "company_expenses.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q078",
    "kind": "ratio",
-   "latency_ms": 0.104,
+   "latency_ms": 0.1,
    "outcome": "refused",
    "plan": {
     "answerable": false,
@@ -1380,15 +1685,22 @@
     "group_by": [],
     "reason": "no average of 'Amount' is defined; only its total"
    },
-   "prediction": null
+   "plan_words": "Not answered: no average of 'Amount' is defined; only its total",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "Sales, 33,212.61; Marketing, 39,243.47 (total amount, by department, where department is one of marketing and sales).",
    "answerable": true,
    "dataset": "company_expenses.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q080",
    "kind": "compare",
-   "latency_ms": 6.064,
+   "latency_ms": 5.245,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1408,6 +1720,7 @@
     ],
     "measure": "amount"
    },
+   "plan_words": "Total amount, by Department, where Department is one of Marketing and Sales.",
    "prediction": {
     "columns": [
      "Department",
@@ -1423,15 +1736,20 @@
       39243.46999999999
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: 'how much more' needs a calculation the plan form can't express yet. You could ask: What is the total amount? / Amount by Department / Which Department has the highest amount?",
    "answerable": true,
    "dataset": "company_expenses.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q081",
    "kind": "compare",
-   "latency_ms": 0.05,
+   "latency_ms": 0.043,
    "outcome": "refused",
    "plan": {
     "answerable": false,
@@ -1439,15 +1757,21 @@
     "group_by": [],
     "reason": "'how much more' needs a calculation the plan form can't express yet"
    },
-   "prediction": null
+   "plan_words": "Not answered: 'how much more' needs a calculation the plan form can't express yet",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: no measure in this file matches the question. You could ask: What is the total amount? / Amount by Department / Which Department has the highest amount?",
    "answerable": false,
    "dataset": "company_expenses.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q082",
    "kind": "trap",
-   "latency_ms": 0.078,
+   "latency_ms": 0.077,
    "outcome": "correct_refusal",
    "plan": {
     "answerable": false,
@@ -1455,15 +1779,21 @@
     "group_by": [],
     "reason": "no measure in this file matches the question"
    },
-   "prediction": null
+   "plan_words": "Not answered: no measure in this file matches the question",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: this file has no 'region' to group by. You could ask: What is the total amount? / Amount by Department / Which Department has the highest amount?",
    "answerable": false,
    "dataset": "company_expenses.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q083",
    "kind": "trap",
-   "latency_ms": 0.159,
+   "latency_ms": 0.186,
    "outcome": "correct_refusal",
    "plan": {
     "answerable": false,
@@ -1471,15 +1801,21 @@
     "group_by": [],
     "reason": "this file has no 'region' to group by"
    },
-   "prediction": null
+   "plan_words": "Not answered: this file has no 'region' to group by",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: no measure in this file matches the question. You could ask: What is the total amount? / Amount by Department / Which Department has the highest amount?",
    "answerable": false,
    "dataset": "company_expenses.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q084",
    "kind": "trap",
-   "latency_ms": 0.054,
+   "latency_ms": 0.057,
    "outcome": "correct_refusal",
    "plan": {
     "answerable": false,
@@ -1487,15 +1823,22 @@
     "group_by": [],
     "reason": "no measure in this file matches the question"
    },
-   "prediction": null
+   "plan_words": "Not answered: no measure in this file matches the question",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "3,090,932.41 (total revenue).",
    "answerable": true,
    "dataset": "ecommerce_sales.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q086",
    "kind": "total",
-   "latency_ms": 95.63,
+   "latency_ms": 88.572,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1504,6 +1847,7 @@
     "group_by": [],
     "measure": "revenue"
    },
+   "plan_words": "Total revenue.",
    "prediction": {
     "columns": [
      "value"
@@ -1513,15 +1857,21 @@
       3090932.4100000006
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "2,063 (total units).",
    "answerable": true,
    "dataset": "ecommerce_sales.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q087",
    "kind": "total",
-   "latency_ms": 3.615,
+   "latency_ms": 3.58,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1530,6 +1880,7 @@
     "group_by": [],
     "measure": "units"
    },
+   "plan_words": "Total units.",
    "prediction": {
     "columns": [
      "value"
@@ -1539,15 +1890,21 @@
       2063
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "700 (number of distinct order count).",
    "answerable": true,
    "dataset": "ecommerce_sales.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q088",
    "kind": "total",
-   "latency_ms": 4.809,
+   "latency_ms": 4.245,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1556,6 +1913,7 @@
     "group_by": [],
     "measure": "order_count"
    },
+   "plan_words": "Number of distinct order count.",
    "prediction": {
     "columns": [
      "value"
@@ -1565,15 +1923,21 @@
       700
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "Running Shoes, 288; Water Bottle, 287; Desk Lamp, 273 (total units, by product, highest first, top 3).",
    "answerable": true,
    "dataset": "ecommerce_sales.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q090",
    "kind": "group_top",
-   "latency_ms": 5.609,
+   "latency_ms": 4.868,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1586,6 +1950,7 @@
     "measure": "units",
     "order": "desc"
    },
+   "plan_words": "Total units, by Product, highest first, top 3.",
    "prediction": {
     "columns": [
      "Product",
@@ -1605,15 +1970,21 @@
       273
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "West, 614,804.22; North, 681,360.29; South, 562,274.55; Central, 589,895.12; East, 642,598.23 (total revenue, by region).",
    "answerable": true,
    "dataset": "ecommerce_sales.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q092",
    "kind": "group_top",
-   "latency_ms": 4.938,
+   "latency_ms": 3.741,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1624,6 +1995,7 @@
     ],
     "measure": "revenue"
    },
+   "plan_words": "Total revenue, by Region.",
    "prediction": {
     "columns": [
      "Region",
@@ -1651,15 +2023,21 @@
       642598.23
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "Central, 399 (total units, by region, lowest first, first row only).",
    "answerable": true,
    "dataset": "ecommerce_sales.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q094",
    "kind": "lowest",
-   "latency_ms": 5.037,
+   "latency_ms": 4.996,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1672,6 +2050,7 @@
     "measure": "units",
     "order": "asc"
    },
+   "plan_words": "Total units, by Region, lowest first, first row only.",
    "prediction": {
     "columns": [
      "Region",
@@ -1683,15 +2062,21 @@
       399
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "349,974.62 (total revenue, where returned is yes).",
    "answerable": true,
    "dataset": "ecommerce_sales.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q096",
    "kind": "filter",
-   "latency_ms": 4.212,
+   "latency_ms": 3.84,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1706,6 +2091,7 @@
     "group_by": [],
     "measure": "revenue"
    },
+   "plan_words": "Total revenue, where Returned is Yes.",
    "prediction": {
     "columns": [
      "value"
@@ -1715,15 +2101,21 @@
       349974.62000000017
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "260,295.92 (total revenue, where order date is between 2024-11-01 and 2024-11-30).",
    "answerable": true,
    "dataset": "ecommerce_sales.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q098",
    "kind": "time_range",
-   "latency_ms": 5.573,
+   "latency_ms": 4.928,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1741,6 +2133,7 @@
     "group_by": [],
     "measure": "revenue"
    },
+   "plan_words": "Total revenue, where Order Date is between 2024-11-01 and 2024-11-30.",
    "prediction": {
     "columns": [
      "value"
@@ -1750,15 +2143,21 @@
       260295.9199999999
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "Running Shoes, 278,749.67 (total revenue, by product, where order date is between 2024-10-01 and 2024-12-31, highest first, first row only).",
    "answerable": true,
    "dataset": "ecommerce_sales.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q099",
    "kind": "time_range",
-   "latency_ms": 6.75,
+   "latency_ms": 6.801,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1780,6 +2179,7 @@
     "measure": "revenue",
     "order": "desc"
    },
+   "plan_words": "Total revenue, by Product, where Order Date is between 2024-10-01 and 2024-12-31, highest first, first row only.",
    "prediction": {
     "columns": [
      "Product",
@@ -1791,15 +2191,21 @@
       278749.67
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "37.18 (average profit margin pct).",
    "answerable": true,
    "dataset": "ecommerce_sales.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q101",
    "kind": "ratio",
-   "latency_ms": 3.652,
+   "latency_ms": 3.761,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1808,6 +2214,7 @@
     "group_by": [],
     "measure": "profit_margin_pct"
    },
+   "plan_words": "Average profit margin pct.",
    "prediction": {
     "columns": [
      "value"
@@ -1817,15 +2224,20 @@
       37.178142857142824
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: no measure in this file matches the question. You could ask: What is the total units? / Units by Region / Which Region has the highest units?",
    "answerable": true,
    "dataset": "ecommerce_sales.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q103",
    "kind": "ratio",
-   "latency_ms": 0.053,
+   "latency_ms": 0.055,
    "outcome": "refused",
    "plan": {
     "answerable": false,
@@ -1833,15 +2245,22 @@
     "group_by": [],
     "reason": "no measure in this file matches the question"
    },
-   "prediction": null
+   "plan_words": "Not answered: no measure in this file matches the question",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "Electronics, 702,173.28; Home, 472,338.50 (total revenue, by category, where category is one of home and electronics).",
    "answerable": true,
    "dataset": "ecommerce_sales.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q104",
    "kind": "compare",
-   "latency_ms": 5.239,
+   "latency_ms": 4.64,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1861,6 +2280,7 @@
     ],
     "measure": "revenue"
    },
+   "plan_words": "Total revenue, by Category, where Category is one of Home and Electronics.",
    "prediction": {
     "columns": [
      "Category",
@@ -1876,15 +2296,20 @@
       472338.5000000002
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: no measure in this file matches the question. You could ask: What is the total units? / Units by Region / Which Region has the highest units?",
    "answerable": false,
    "dataset": "ecommerce_sales.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q105",
    "kind": "trap",
-   "latency_ms": 0.328,
+   "latency_ms": 0.307,
    "outcome": "correct_refusal",
    "plan": {
     "answerable": false,
@@ -1892,15 +2317,21 @@
     "group_by": [],
     "reason": "no measure in this file matches the question"
    },
-   "prediction": null
+   "plan_words": "Not answered: no measure in this file matches the question",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: no measure in this file matches the question. You could ask: What is the total units? / Units by Region / Which Region has the highest units?",
    "answerable": false,
    "dataset": "ecommerce_sales.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q107",
    "kind": "trap",
-   "latency_ms": 0.108,
+   "latency_ms": 0.119,
    "outcome": "correct_refusal",
    "plan": {
     "answerable": false,
@@ -1908,15 +2339,21 @@
     "group_by": [],
     "reason": "no measure in this file matches the question"
    },
-   "prediction": null
+   "plan_words": "Not answered: no measure in this file matches the question",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: 'Profit Margin %' is an average, so it has no total. You could ask: What is the total units? / Units by Region / Which Region has the highest units?",
    "answerable": false,
    "dataset": "ecommerce_sales.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q108",
    "kind": "trap",
-   "latency_ms": 0.109,
+   "latency_ms": 0.124,
    "outcome": "correct_refusal",
    "plan": {
     "answerable": false,
@@ -1924,15 +2361,22 @@
     "group_by": [],
     "reason": "'Profit Margin %' is an average, so it has no total"
    },
-   "prediction": null
+   "plan_words": "Not answered: 'Profit Margin %' is an average, so it has no total",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "1,198,871.68 (total electricity cost).",
    "answerable": true,
    "dataset": "utility_billing.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q109",
    "kind": "total",
-   "latency_ms": 65.86,
+   "latency_ms": 62.204,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1941,6 +2385,7 @@
     "group_by": [],
     "measure": "electricity_cost"
    },
+   "plan_words": "Total electricity cost.",
    "prediction": {
     "columns": [
      "value"
@@ -1950,15 +2395,21 @@
       1198871.6799999995
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "1,701,210.25 (total customer cost).",
    "answerable": true,
    "dataset": "utility_billing.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q110",
    "kind": "total",
-   "latency_ms": 4.234,
+   "latency_ms": 3.243,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1967,6 +2418,7 @@
     "group_by": [],
     "measure": "customer_cost"
    },
+   "plan_words": "Total customer cost.",
    "prediction": {
     "columns": [
      "value"
@@ -1976,15 +2428,21 @@
       1701210.25
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "60 (number of distinct customer count).",
    "answerable": true,
    "dataset": "utility_billing.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q111",
    "kind": "total",
-   "latency_ms": 5.561,
+   "latency_ms": 4.428,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -1993,6 +2451,7 @@
     "group_by": [],
     "measure": "customer_count"
    },
+   "plan_words": "Number of distinct customer count.",
    "prediction": {
     "columns": [
      "value"
@@ -2002,15 +2461,21 @@
       60
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "Jodhpur, 305,797.02 (total electricity cost, by city, highest first, first row only).",
    "answerable": true,
    "dataset": "utility_billing.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q113",
    "kind": "group_top",
-   "latency_ms": 11.649,
+   "latency_ms": 4.17,
+   "numbers_ok": true,
    "outcome": "wrong",
    "plan": {
     "answerable": true,
@@ -2023,6 +2488,7 @@
     "measure": "electricity_cost",
     "order": "desc"
    },
+   "plan_words": "Total electricity cost, by City, highest first, first row only.",
    "prediction": {
     "columns": [
      "City",
@@ -2034,15 +2500,20 @@
       305797.01999999996
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: no measure in this file matches the question. You could ask: What is the total units kwh? / Units kwh by City / Which City has the highest units kwh?",
    "answerable": true,
    "dataset": "utility_billing.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q114",
    "kind": "group_top",
-   "latency_ms": 0.174,
+   "latency_ms": 0.129,
    "outcome": "refused",
    "plan": {
     "answerable": false,
@@ -2050,15 +2521,21 @@
     "group_by": [],
     "reason": "no measure in this file matches the question"
    },
-   "prediction": null
+   "plan_words": "Not answered: no measure in this file matches the question",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: no measure in this file matches the question. You could ask: What is the total units kwh? / Units kwh by City / Which City has the highest units kwh?",
    "answerable": true,
    "dataset": "utility_billing.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q116",
    "kind": "lowest",
-   "latency_ms": 0.105,
+   "latency_ms": 0.111,
    "outcome": "refused",
    "plan": {
     "answerable": false,
@@ -2066,15 +2543,21 @@
     "group_by": [],
     "reason": "no measure in this file matches the question"
    },
-   "prediction": null
+   "plan_words": "Not answered: no measure in this file matches the question",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: no measure in this file matches the question. You could ask: What is the total units kwh? / Units kwh by City / Which City has the highest units kwh?",
    "answerable": true,
    "dataset": "utility_billing.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q117",
    "kind": "filter",
-   "latency_ms": 0.107,
+   "latency_ms": 0.145,
    "outcome": "refused",
    "plan": {
     "answerable": false,
@@ -2082,15 +2565,22 @@
     "group_by": [],
     "reason": "no measure in this file matches the question"
    },
-   "prediction": null
+   "plan_words": "Not answered: no measure in this file matches the question",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "622,386.38 (total electricity cost, where plan type is commercial).",
    "answerable": true,
    "dataset": "utility_billing.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q118",
    "kind": "filter",
-   "latency_ms": 5.072,
+   "latency_ms": 3.443,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -2105,6 +2595,7 @@
     "group_by": [],
     "measure": "electricity_cost"
    },
+   "plan_words": "Total electricity cost, where Plan Type is Commercial.",
    "prediction": {
     "columns": [
      "value"
@@ -2114,15 +2605,21 @@
       622386.3799999999
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "7,907.40 (total units kwh, where city is jaipur, where statement date is between 2025-04-01 and 2025-04-30).",
    "answerable": true,
    "dataset": "utility_billing.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q120",
    "kind": "time_range",
-   "latency_ms": 6.909,
+   "latency_ms": 5.132,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -2145,6 +2642,7 @@
     "group_by": [],
     "measure": "units_kwh"
    },
+   "plan_words": "Total units kwh, where City is Jaipur, where Statement Date is between 2025-04-01 and 2025-04-30.",
    "prediction": {
     "columns": [
      "value"
@@ -2154,15 +2652,21 @@
       7907.400000000001
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "1, 31,754.20; 2, 32,178.40; 3, 32,823.80; 4, 32,246.70; 5, 32,086.60; the rest is in the table (total units kwh, by month of the year).",
    "answerable": true,
    "dataset": "utility_billing.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q121",
    "kind": "trend",
-   "latency_ms": 5.261,
+   "latency_ms": 4.236,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -2172,6 +2676,7 @@
     "measure": "units_kwh",
     "time_grain": "month_of_year"
    },
+   "plan_words": "Total units kwh, by month of the year.",
    "prediction": {
     "columns": [
      "period",
@@ -2203,15 +2708,20 @@
       32276.700000000004
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: no measure in this file matches the question. You could ask: What is the total units kwh? / Units kwh by City / Which City has the highest units kwh?",
    "answerable": false,
    "dataset": "utility_billing.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q127",
    "kind": "trap",
-   "latency_ms": 0.216,
+   "latency_ms": 0.164,
    "outcome": "correct_refusal",
    "plan": {
     "answerable": false,
@@ -2219,15 +2729,21 @@
     "group_by": [],
     "reason": "no measure in this file matches the question"
    },
-   "prediction": null
+   "plan_words": "Not answered: no measure in this file matches the question",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: no average of 'Customer Cost' is defined; only its total. You could ask: What is the total units kwh? / Units kwh by City / Which City has the highest units kwh?",
    "answerable": false,
    "dataset": "utility_billing.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q129",
    "kind": "trap",
-   "latency_ms": 0.11,
+   "latency_ms": 0.116,
    "outcome": "correct_refusal",
    "plan": {
     "answerable": false,
@@ -2235,15 +2751,22 @@
     "group_by": [],
     "reason": "no average of 'Customer Cost' is defined; only its total"
    },
-   "prediction": null
+   "plan_words": "Not answered: no average of 'Customer Cost' is defined; only its total",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "68,960,053.41 (total revenue).",
    "answerable": true,
    "dataset": "regional_finance.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q131",
    "kind": "total",
-   "latency_ms": 63.529,
+   "latency_ms": 51.705,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -2252,6 +2775,7 @@
     "group_by": [],
     "measure": "revenue"
    },
+   "plan_words": "Total revenue.",
    "prediction": {
     "columns": [
      "value"
@@ -2261,15 +2785,21 @@
       68960053.41
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "Maharashtra, 5,404,902.93 (total profit, by state, highest first, first row only).",
    "answerable": true,
    "dataset": "regional_finance.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q132",
    "kind": "group_top",
-   "latency_ms": 5.657,
+   "latency_ms": 5.586,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -2282,6 +2812,7 @@
     "measure": "profit",
     "order": "desc"
    },
+   "plan_words": "Total profit, by State, highest first, first row only.",
    "prediction": {
     "columns": [
      "State",
@@ -2293,15 +2824,21 @@
       5404902.93
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "Maharashtra, 19,488,973.44; Karnataka, 15,325,159.57 (total revenue, by state, highest first, top 2).",
    "answerable": true,
    "dataset": "regional_finance.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q133",
    "kind": "group_top",
-   "latency_ms": 5.597,
+   "latency_ms": 5.438,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -2314,6 +2851,7 @@
     "measure": "revenue",
     "order": "desc"
    },
+   "plan_words": "Total revenue, by State, highest first, top 2.",
    "prediction": {
     "columns": [
      "State",
@@ -2329,15 +2867,21 @@
       15325159.57
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "Rajasthan, 8,909,765.59 (total revenue, by state, lowest first, first row only).",
    "answerable": true,
    "dataset": "regional_finance.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q135",
    "kind": "lowest",
-   "latency_ms": 5.427,
+   "latency_ms": 4.32,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -2350,6 +2894,7 @@
     "measure": "revenue",
     "order": "asc"
    },
+   "plan_words": "Total revenue, by State, lowest first, first row only.",
    "prediction": {
     "columns": [
      "State",
@@ -2361,15 +2906,21 @@
       8909765.59
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "Rajasthan, 1,370,186.91 (total profit, by state, where quarter is one of 2024-q1 and 2024-q2 and 2024-q3 and 2024-q4, lowest first, first row only).",
    "answerable": true,
    "dataset": "regional_finance.csv",
    "error": null,
+   "grade": "With assumptions",
    "id": "q136",
    "kind": "lowest",
-   "latency_ms": 6.595,
+   "latency_ms": 4.963,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -2393,6 +2944,7 @@
     "measure": "profit",
     "order": "asc"
    },
+   "plan_words": "Total profit, by State, where Quarter is one of 2024-Q1 and 2024-Q2 and 2024-Q3 and 2024-Q4, lowest first, first row only.",
    "prediction": {
     "columns": [
      "State",
@@ -2404,15 +2956,21 @@
       1370186.91
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "8,909,765.59 (total revenue, where state is rajasthan).",
    "answerable": true,
    "dataset": "regional_finance.csv",
    "error": null,
+   "grade": "Exact",
    "id": "q137",
    "kind": "filter",
-   "latency_ms": 4.517,
+   "latency_ms": 4.198,
+   "numbers_ok": true,
    "outcome": "correct",
    "plan": {
     "answerable": true,
@@ -2427,6 +2985,7 @@
     "group_by": [],
     "measure": "revenue"
    },
+   "plan_words": "Total revenue, where State is Rajasthan.",
    "prediction": {
     "columns": [
      "value"
@@ -2436,15 +2995,20 @@
       8909765.59
      ]
     ]
-   }
+   },
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: a rate or share needs two measures, which the plan form can't combine yet. You could ask: What is the total revenue? / Revenue by Quarter / Which Quarter has the highest revenue?",
    "answerable": true,
    "dataset": "regional_finance.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q142",
    "kind": "ratio",
-   "latency_ms": 0.197,
+   "latency_ms": 0.194,
    "outcome": "refused",
    "plan": {
     "answerable": false,
@@ -2452,15 +3016,21 @@
     "group_by": [],
     "reason": "a rate or share needs two measures, which the plan form can't combine yet"
    },
-   "prediction": null
+   "plan_words": "Not answered: a rate or share needs two measures, which the plan form can't combine yet",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: 'per employee' needs a calculation the plan form can't express yet. You could ask: What is the total revenue? / Revenue by Quarter / Which Quarter has the highest revenue?",
    "answerable": true,
    "dataset": "regional_finance.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q144",
    "kind": "ratio",
-   "latency_ms": 0.014,
+   "latency_ms": 0.022,
    "outcome": "refused",
    "plan": {
     "answerable": false,
@@ -2468,15 +3038,21 @@
     "group_by": [],
     "reason": "'per employee' needs a calculation the plan form can't express yet"
    },
-   "prediction": null
+   "plan_words": "Not answered: 'per employee' needs a calculation the plan form can't express yet",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: 'grow from' needs a calculation the plan form can't express yet. You could ask: What is the total revenue? / Revenue by Quarter / Which Quarter has the highest revenue?",
    "answerable": true,
    "dataset": "regional_finance.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q146",
    "kind": "compare",
-   "latency_ms": 0.013,
+   "latency_ms": 0.018,
    "outcome": "refused",
    "plan": {
     "answerable": false,
@@ -2484,15 +3060,21 @@
     "group_by": [],
     "reason": "'grow from' needs a calculation the plan form can't express yet"
    },
-   "prediction": null
+   "plan_words": "Not answered: 'grow from' needs a calculation the plan form can't express yet",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: this file has nothing about 'units'. You could ask: What is the total revenue? / Revenue by Quarter / Which Quarter has the highest revenue?",
    "answerable": false,
    "dataset": "regional_finance.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q147",
    "kind": "trap",
-   "latency_ms": 0.203,
+   "latency_ms": 0.195,
    "outcome": "correct_refusal",
    "plan": {
     "answerable": false,
@@ -2500,15 +3082,21 @@
     "group_by": [],
     "reason": "this file has nothing about 'units'"
    },
-   "prediction": null
+   "plan_words": "Not answered: this file has nothing about 'units'",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: no measure in this file matches the question. You could ask: What is the total revenue? / Revenue by Quarter / Which Quarter has the highest revenue?",
    "answerable": false,
    "dataset": "regional_finance.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q148",
    "kind": "trap",
-   "latency_ms": 0.105,
+   "latency_ms": 0.151,
    "outcome": "correct_refusal",
    "plan": {
     "answerable": false,
@@ -2516,15 +3104,21 @@
     "group_by": [],
     "reason": "no measure in this file matches the question"
    },
-   "prediction": null
+   "plan_words": "Not answered: no measure in this file matches the question",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   },
   {
+   "answer_text": "I can't answer that from this file: no data for 2022. You could ask: What is the total revenue? / Revenue by Quarter / Which Quarter has the highest revenue?",
    "answerable": false,
    "dataset": "regional_finance.csv",
    "error": null,
+   "grade": "Refused",
    "id": "q150",
    "kind": "trap",
-   "latency_ms": 0.215,
+   "latency_ms": 0.163,
    "outcome": "correct_refusal",
    "plan": {
     "answerable": false,
@@ -2532,7 +3126,11 @@
     "group_by": [],
     "reason": "no data for 2022"
    },
-   "prediction": null
+   "plan_words": "Not answered: no data for 2022",
+   "prediction": null,
+   "replanned": false,
+   "tokens_in": 0,
+   "tokens_out": 0
   }
  ],
  "split": "dev",
@@ -2553,8 +3151,17 @@
    "rate": 0.7916666666666666
   },
   "latency_ms": {
-   "p50": 4.987,
-   "p95": 75.322
+   "p50": 4.144,
+   "p95": 62.204
+  },
+  "number_match_rate": {
+   "ci95": [
+    0.9378821442127971,
+    1.0
+   ],
+   "k": 58,
+   "n": 58,
+   "rate": 1.0
   },
   "refusal_precision": {
    "ci95": [

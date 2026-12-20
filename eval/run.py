@@ -60,6 +60,11 @@ def run(system: str, questions: list[dict]) -> dict:
         "p50": round(statistics.median(lat_sorted), 3),
         "p95": round(lat_sorted[min(len(lat_sorted) - 1, int(0.95 * len(lat_sorted)))], 3),
     }
+    checked = [r["numbers_ok"] for r in per_question if "numbers_ok" in r and r["outcome"] != "correct_refusal"]
+    if checked:
+        from eval.score import rate
+
+        summary["number_match_rate"] = rate(sum(checked), len(checked))
     tokens_in = sum(r.get("tokens_in") or 0 for r in per_question)
     tokens_out = sum(r.get("tokens_out") or 0 for r in per_question)
     if tokens_in or tokens_out:
@@ -87,7 +92,7 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.system in NOT_BUILT:  # nothing is left unbuilt after Set 5
         parser.error(f"{args.system} is not built yet (it arrives in {NOT_BUILT[args.system]}).")
-    if args.system == "v2-llm" and not os.environ.get("GROQ_API_KEY"):
+    if args.system.startswith("v2-llm") and not os.environ.get("GROQ_API_KEY"):
         parser.error("v2-llm calls Groq: set GROQ_API_KEY first (run it on your own machine).")
     if args.split == "heldout":
         if not args.final_heldout_run:
@@ -112,6 +117,8 @@ def main(argv: list[str] | None = None) -> int:
     print(f"  Refusal precision:  {fmt(s['refusal_precision'])}")
     print(f"  Counts: {s['counts']}")
     print(f"  Latency p50 {s['latency_ms']['p50']} ms, p95 {s['latency_ms']['p95']} ms")
+    if "number_match_rate" in s:
+        print(f"  Number-match rate:  {fmt(s['number_match_rate'])}")
     if "tokens" in s:
         t = s["tokens"]
         print(f"  Tokens: {t['prompt']} prompt, {t['output']} output "
