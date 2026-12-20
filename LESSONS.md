@@ -8,3 +8,4 @@ One line per correction, newest last.
 - Set 6: the number checker first read dates (2024-01-01) and times as numbers; a number must not sit inside a date or time.
 - Set 6: code-built answers must not state counts the checker can't find in the table ("7 more rows").
 - Set 7: LockedRunner locks the DuckDB connection when it is created, so copy the table to Parquet before making the runner, and never lock twice.
+- Set 8: keep the browser's copy of an upload in IndexedDB as an ArrayBuffer, not a File or Blob; a Blob came back unreadable in the page check, so the re-sent file was garbage.
