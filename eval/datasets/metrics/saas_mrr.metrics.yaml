@@ -1,0 +1,66 @@
+grain: One row = one record (no ID column found).
+time_column: Month
+measures:
+- name: mrr
+  expr: SUM("MRR")
+  column: MRR
+  agg: sum
+  unit: currency
+  synonyms:
+  - mrr
+- name: active_customers
+  expr: SUM("Active Customers")
+  column: Active Customers
+  agg: sum
+  unit: count
+  synonyms:
+  - active
+  - customers
+- name: new_customers
+  expr: SUM("New Customers")
+  column: New Customers
+  agg: sum
+  unit: count
+  synonyms:
+  - customers
+  - new
+- name: churned_customers
+  expr: SUM("Churned Customers")
+  column: Churned Customers
+  agg: sum
+  unit: count
+  synonyms:
+  - churned
+  - customers
+- name: row_count
+  expr: COUNT(*)
+  column: null
+  agg: count
+  unit: count
+  synonyms:
+  - rows
+  - records
+dimensions:
+- name: month
+  column: Month
+  kind: date
+  values: null
+- name: plan
+  column: Plan
+  kind: category
+  values:
+  - Enterprise
+  - Pro
+  - Starter
+- name: country
+  column: Country
+  kind: category
+  values:
+  - Brazil
+  - Germany
+  - India
+  - UK
+  - USA
+assumptions:
+- No ID column; each row is treated as one record (for example one order line).
+confirmed: false

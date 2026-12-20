@@ -1,0 +1,92 @@
+grain: One row per 'Order ID'.
+time_column: Order Date
+measures:
+- name: units
+  expr: SUM("Units")
+  column: Units
+  agg: sum
+  unit: count
+  synonyms:
+  - units
+- name: revenue
+  expr: SUM("Revenue")
+  column: Revenue
+  agg: sum
+  unit: currency
+  synonyms:
+  - revenue
+- name: profit_margin_pct
+  expr: AVG("Profit Margin %")
+  column: Profit Margin %
+  agg: avg
+  unit: percent
+  synonyms:
+  - margin
+  - profit
+- name: order_count
+  expr: COUNT(DISTINCT "Order ID")
+  column: Order ID
+  agg: count_distinct
+  unit: count
+  synonyms:
+  - order
+  - orders
+- name: row_count
+  expr: COUNT(*)
+  column: null
+  agg: count
+  unit: count
+  synonyms:
+  - rows
+  - records
+dimensions:
+- name: order_date
+  column: Order Date
+  kind: date
+  values: null
+- name: region
+  column: Region
+  kind: category
+  values:
+  - North
+  - Central
+  - East
+  - West
+  - South
+- name: product
+  column: Product
+  kind: category
+  values:
+  - Running Shoes
+  - Desk Lamp
+  - Water Bottle
+  - Rain Jacket
+  - Notebook Pack
+  - Wireless Mouse
+  - Gel Pens
+  - USB-C Hub
+- name: category
+  column: Category
+  kind: category
+  values:
+  - Home
+  - Apparel
+  - Stationery
+  - Electronics
+- name: sales_rep
+  column: Sales Rep
+  kind: category
+  values:
+  - Rohan Mehta
+  - Neha Iyer
+  - Kabir Singh
+  - Asha Verma
+- name: returned
+  column: Returned
+  kind: category
+  values:
+  - 'No'
+  - 'Yes'
+assumptions:
+- '''Profit Margin %'' is a percentage or rate, so it is averaged, never summed.'
+confirmed: false

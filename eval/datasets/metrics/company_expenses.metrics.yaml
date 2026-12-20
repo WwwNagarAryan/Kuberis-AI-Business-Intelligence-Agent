@@ -1,0 +1,74 @@
+grain: One row per 'Claim ID'.
+time_column: Statement Date
+measures:
+- name: amount
+  expr: SUM("Amount")
+  column: Amount
+  agg: sum
+  unit: currency
+  synonyms:
+  - amount
+  - expenses
+  - spend
+  - spending
+- name: claim_count
+  expr: COUNT(DISTINCT "Claim ID")
+  column: Claim ID
+  agg: count_distinct
+  unit: count
+  synonyms:
+  - claim
+  - claims
+- name: row_count
+  expr: COUNT(*)
+  column: null
+  agg: count
+  unit: count
+  synonyms:
+  - rows
+  - records
+dimensions:
+- name: statement_date
+  column: Statement Date
+  kind: date
+  values: null
+- name: department
+  column: Department
+  kind: category
+  values:
+  - Marketing
+  - Sales
+  - Operations
+  - Engineering
+  - Finance
+- name: expense_category
+  column: Expense Category
+  kind: category
+  values:
+  - Travel
+  - Office
+  - Software
+  - Meals
+  - Electricity
+- name: vendor
+  column: Vendor
+  kind: category
+  values:
+  - Staples
+  - JVVNL
+  - IndiGo
+  - Zomato
+  - MakeMyTrip
+  - Swiggy
+  - AWS
+  - Atlassian
+  - Figma
+- name: approved
+  column: Approved
+  kind: category
+  values:
+  - 'Yes'
+  - 'No'
+assumptions:
+- The file is about costs; 'Amount' is treated as money spent.
+confirmed: false

@@ -1,0 +1,86 @@
+grain: One row = one record (no ID column found).
+time_column: Date
+measures:
+- name: units
+  expr: SUM("Units")
+  column: Units
+  agg: sum
+  unit: count
+  synonyms:
+  - units
+- name: price
+  expr: AVG("Price")
+  column: Price
+  agg: avg
+  unit: currency
+  synonyms:
+  - price
+- name: discount
+  expr: AVG("Discount")
+  column: Discount
+  agg: avg
+  unit: number
+  synonyms:
+  - discount
+- name: revenue
+  expr: SUM("Revenue")
+  column: Revenue
+  agg: sum
+  unit: currency
+  synonyms:
+  - revenue
+- name: row_count
+  expr: COUNT(*)
+  column: null
+  agg: count
+  unit: count
+  synonyms:
+  - rows
+  - records
+dimensions:
+- name: date
+  column: Date
+  kind: date
+  values: null
+- name: category
+  column: Category
+  kind: category
+  values:
+  - Sports
+  - Clothing
+  - Electronics
+  - Furniture
+  - Groceries
+- name: region
+  column: Region
+  kind: category
+  values:
+  - East
+  - North
+  - South
+  - West
+- name: month
+  column: Month
+  kind: category
+  values:
+  - Apr
+  - Jul
+  - May
+  - Dec
+  - Sep
+  - Oct
+  - Mar
+  - Jun
+  - Nov
+  - Aug
+- name: month_num
+  column: MonthNum
+  kind: category
+  values: null
+assumptions:
+- '''Price'' is a per-row level (price, discount or score), so it is averaged.'
+- '''Discount'' is a per-row level (price, discount or score), so it is averaged.'
+- '''Month'' is a period stored as text; grouped as a category.'
+- '''MonthNum'' looks like a period number; used to group, not to add up.'
+- No ID column; each row is treated as one record (for example one order line).
+confirmed: false

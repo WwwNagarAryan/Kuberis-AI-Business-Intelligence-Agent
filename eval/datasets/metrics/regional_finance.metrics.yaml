@@ -1,0 +1,65 @@
+grain: One row = one record (no ID column found).
+time_column: null
+measures:
+- name: revenue
+  expr: SUM("Revenue")
+  column: Revenue
+  agg: sum
+  unit: currency
+  synonyms:
+  - revenue
+- name: cost
+  expr: SUM("Cost")
+  column: Cost
+  agg: sum
+  unit: currency
+  synonyms:
+  - cost
+- name: profit
+  expr: SUM("Profit")
+  column: Profit
+  agg: sum
+  unit: currency
+  synonyms:
+  - profit
+- name: headcount
+  expr: SUM("Headcount")
+  column: Headcount
+  agg: sum
+  unit: count
+  synonyms:
+  - headcount
+- name: row_count
+  expr: COUNT(*)
+  column: null
+  agg: count
+  unit: count
+  synonyms:
+  - rows
+  - records
+dimensions:
+- name: quarter
+  column: Quarter
+  kind: category
+  values:
+  - 2023-Q1
+  - 2023-Q2
+  - 2023-Q3
+  - 2023-Q4
+  - 2024-Q1
+  - 2024-Q2
+  - 2024-Q3
+  - 2024-Q4
+- name: state
+  column: State
+  kind: category
+  values:
+  - Gujarat
+  - Karnataka
+  - Maharashtra
+  - Rajasthan
+  - Tamil Nadu
+assumptions:
+- '''Quarter'' is a period stored as text; grouped as a category.'
+- No ID column; each row is treated as one record (for example one order line).
+confirmed: false

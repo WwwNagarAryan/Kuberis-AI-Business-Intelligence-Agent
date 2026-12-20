@@ -66,3 +66,17 @@ How to check: `pytest -q` (14 new tests) and `python -m eval.run --system v1 --s
 v1's routes don't use the new loader yet; that switch comes with the v2 API in Set 7.
 
 How to check: `pytest tests/test_loader.py` (18 tests).
+
+## Set 3: metrics layer
+
+**1. A short file that says what each column means.**
+- Before: v1 matched column names by substring, so "Statement Date" and "Electricity Cost" counted as region columns (they contain "state" and "city"), "Sales Rep" counted as sales, "Customer Cost" as customers, and "Profit Margin %" was added up as profit.
+- Now: `kuberis/semantic/draft.py` reads a dataset's profile and drafts a `metrics.yaml`: the measures (what can be added up or averaged, and how), the dimensions (what you can group by), the time column and the grain (what one row is). Column names are split into whole words, so "Statement Date" is a date and "Electricity Cost" is a cost. Only number columns can be measures, so a text column like "Sales Rep" is never summed. Percent, rate and margin columns are averaged, never summed. Prices and discounts are averaged too.
+- Every guess is written down as an assumption for you to confirm, for example "No revenue or sales column; 'Line Total' is treated as sales", or which date column was picked when there are two.
+- When one order spans several rows, the draft adds "average order value" as total / number of distinct orders, not the average row (v1 gave 20 instead of 30 on the audit's 3-row test).
+
+**2. The model can only add, never change.** `kuberis/semantic/llm_draft.py` runs only with a Groq key. It sends the profile and the draft, never data rows, and asks for missing measures or dimensions. Kuberis keeps a suggestion only if it names a real column, is new, and makes sense (no summing text); it writes the SQL itself; and it never runs on a layer you have confirmed. Nothing in this set calls the model.
+
+**3. Checked against a hand-written answer key.** `eval/datasets/expected_metrics.yaml` says what the layer should be for each of the 7 evaluation datasets. The rule drafts match all 7. The drafted files are in `eval/datasets/metrics/`.
+
+How to check: `pytest tests/test_semantic.py` (11 tests).
