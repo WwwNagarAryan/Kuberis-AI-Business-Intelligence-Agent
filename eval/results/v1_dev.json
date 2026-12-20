@@ -1,0 +1,1282 @@
+{
+ "n": 90,
+ "questions": [
+  {
+   "answerable": true,
+   "dataset": "filtered_sales.csv",
+   "error": null,
+   "id": "q001",
+   "kind": "total",
+   "latency_ms": 536.789,
+   "outcome": "correct",
+   "prediction": {
+    "columns": [
+     "Total Revenue"
+    ],
+    "rows": [
+     [
+      2915833.404
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "filtered_sales.csv",
+   "error": null,
+   "id": "q003",
+   "kind": "group_top",
+   "latency_ms": 0.008,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Revenue"
+    ],
+    "rows": [
+     [
+      2915833.404
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "filtered_sales.csv",
+   "error": null,
+   "id": "q008",
+   "kind": "filter",
+   "latency_ms": 0.004,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Revenue"
+    ],
+    "rows": [
+     [
+      2915833.404
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "filtered_sales.csv",
+   "error": null,
+   "id": "q010",
+   "kind": "time_range",
+   "latency_ms": 0.003,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Revenue"
+    ],
+    "rows": [
+     [
+      2915833.404
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "filtered_sales.csv",
+   "error": null,
+   "id": "q011",
+   "kind": "time_range",
+   "latency_ms": 1.18,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "region",
+     "value"
+    ],
+    "rows": [
+     [
+      "North",
+      801657.3975
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "filtered_sales.csv",
+   "error": null,
+   "id": "q012",
+   "kind": "time_range",
+   "latency_ms": 0.007,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Revenue"
+    ],
+    "rows": [
+     [
+      2915833.404
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "filtered_sales.csv",
+   "error": null,
+   "id": "q014",
+   "kind": "ratio",
+   "latency_ms": 0.002,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "filtered_sales.csv",
+   "error": null,
+   "id": "q015",
+   "kind": "ratio",
+   "latency_ms": 0.006,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Revenue"
+    ],
+    "rows": [
+     [
+      2915833.404
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": false,
+   "dataset": "filtered_sales.csv",
+   "error": null,
+   "id": "q021",
+   "kind": "trap",
+   "latency_ms": 0.003,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Revenue"
+    ],
+    "rows": [
+     [
+      2915833.404
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": false,
+   "dataset": "filtered_sales.csv",
+   "error": null,
+   "id": "q022",
+   "kind": "trap",
+   "latency_ms": 0.003,
+   "outcome": "correct_refusal",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q024",
+   "kind": "total",
+   "latency_ms": 1.123,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Customers"
+    ],
+    "rows": [
+     [
+      107
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q027",
+   "kind": "group_top",
+   "latency_ms": 0.004,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q028",
+   "kind": "group_top",
+   "latency_ms": 0.001,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q029",
+   "kind": "lowest",
+   "latency_ms": 0.001,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q032",
+   "kind": "time_range",
+   "latency_ms": 0.001,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q035",
+   "kind": "trend",
+   "latency_ms": 0.001,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q036",
+   "kind": "ratio",
+   "latency_ms": 0.003,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q037",
+   "kind": "ratio",
+   "latency_ms": 0.001,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q038",
+   "kind": "compare",
+   "latency_ms": 0.001,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q039",
+   "kind": "compare",
+   "latency_ms": 0.001,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q040",
+   "kind": "trap",
+   "latency_ms": 0.002,
+   "outcome": "correct_refusal",
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q041",
+   "kind": "trap",
+   "latency_ms": 0.002,
+   "outcome": "correct_refusal",
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "saas_mrr.csv",
+   "error": null,
+   "id": "q043",
+   "kind": "trap",
+   "latency_ms": 0.001,
+   "outcome": "correct_refusal",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q045",
+   "kind": "total",
+   "latency_ms": 1.391,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q047",
+   "kind": "group_top",
+   "latency_ms": 0.007,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q049",
+   "kind": "group_top",
+   "latency_ms": 0.003,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q050",
+   "kind": "lowest",
+   "latency_ms": 0.002,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q051",
+   "kind": "lowest",
+   "latency_ms": 0.002,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q052",
+   "kind": "filter",
+   "latency_ms": 0.002,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q053",
+   "kind": "filter",
+   "latency_ms": 0.002,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q054",
+   "kind": "time_range",
+   "latency_ms": 0.002,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q055",
+   "kind": "time_range",
+   "latency_ms": 0.001,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q056",
+   "kind": "trend",
+   "latency_ms": 0.002,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q057",
+   "kind": "ratio",
+   "latency_ms": 0.001,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q062",
+   "kind": "trap",
+   "latency_ms": 0.001,
+   "outcome": "correct_refusal",
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "restaurant_orders.csv",
+   "error": null,
+   "id": "q063",
+   "kind": "trap",
+   "latency_ms": 0.002,
+   "outcome": "correct_refusal",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q065",
+   "kind": "total",
+   "latency_ms": 1.028,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q067",
+   "kind": "group_top",
+   "latency_ms": 0.004,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q068",
+   "kind": "group_top",
+   "latency_ms": 0.003,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q069",
+   "kind": "group_top",
+   "latency_ms": 0.001,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q070",
+   "kind": "lowest",
+   "latency_ms": 0.001,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q072",
+   "kind": "filter",
+   "latency_ms": 0.002,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q073",
+   "kind": "filter",
+   "latency_ms": 0.001,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q074",
+   "kind": "filter",
+   "latency_ms": 0.001,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q077",
+   "kind": "trend",
+   "latency_ms": 0.001,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q078",
+   "kind": "ratio",
+   "latency_ms": 0.001,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q080",
+   "kind": "compare",
+   "latency_ms": 0.002,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q081",
+   "kind": "compare",
+   "latency_ms": 0.001,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q082",
+   "kind": "trap",
+   "latency_ms": 0.001,
+   "outcome": "correct_refusal",
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q083",
+   "kind": "trap",
+   "latency_ms": 0.012,
+   "outcome": "correct_refusal",
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "company_expenses.csv",
+   "error": null,
+   "id": "q084",
+   "kind": "trap",
+   "latency_ms": 0.002,
+   "outcome": "correct_refusal",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q086",
+   "kind": "total",
+   "latency_ms": 1.723,
+   "outcome": "correct",
+   "prediction": {
+    "columns": [
+     "Total Revenue"
+    ],
+    "rows": [
+     [
+      3090932.41
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q087",
+   "kind": "total",
+   "latency_ms": 0.003,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q088",
+   "kind": "total",
+   "latency_ms": 0.001,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q090",
+   "kind": "group_top",
+   "latency_ms": 1.167,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "product",
+     "value"
+    ],
+    "rows": [
+     [
+      "Gel Pens",
+      "Rohan MehtaNeha IyerRohan MehtaRohan MehtaKabir SinghKabir SinghRohan MehtaRohan MehtaNeha IyerNeha IyerNeha IyerAsha VermaKabir SinghNeha IyerAsha VermaRohan MehtaAsha VermaAsha VermaAsha VermaAsha VermaRohan MehtaNeha IyerKabir SinghRohan MehtaKabir SinghKabir SinghRohan MehtaAsha VermaAsha VermaKabir SinghRohan MehtaNeha IyerKabir SinghKabir SinghRohan MehtaNeha IyerRohan MehtaNeha IyerNeha IyerKabir SinghRohan MehtaNeha IyerNeha IyerNeha IyerKabir SinghRohan MehtaNeha IyerKabir SinghKabir SinghKabir SinghAsha VermaRohan MehtaKabir SinghNeha IyerAsha VermaRohan MehtaAsha VermaAsha VermaNeha IyerNeha IyerKabir SinghAsha VermaRohan MehtaNeha IyerAsha VermaNeha IyerNeha IyerRohan MehtaNeha IyerNeha IyerAsha VermaAsha VermaNeha IyerAsha VermaNeha IyerKabir SinghRohan Mehta"
+     ],
+     [
+      "Notebook Pack",
+      "Rohan MehtaAsha VermaKabir SinghAsha VermaAsha VermaAsha VermaAsha VermaRohan MehtaKabir SinghKabir SinghNeha IyerRohan MehtaNeha IyerRohan MehtaRohan MehtaNeha IyerAsha VermaNeha IyerRohan MehtaNeha IyerKabir SinghNeha IyerKabir SinghRohan MehtaRohan MehtaAsha VermaKabir SinghAsha VermaRohan MehtaKabir SinghAsha VermaRohan MehtaRohan MehtaAsha VermaNeha IyerAsha VermaAsha VermaAsha VermaKabir SinghRohan MehtaRohan MehtaAsha VermaRohan MehtaAsha VermaRohan MehtaNeha IyerAsha VermaRohan MehtaKabir SinghAsha VermaKabir SinghAsha VermaNeha IyerKabir SinghNeha IyerAsha VermaRohan MehtaKabir SinghRohan MehtaKabir SinghAsha VermaRohan MehtaRohan MehtaKabir SinghRohan MehtaKabir SinghRohan MehtaAsha VermaRohan MehtaKabir SinghKabir SinghKabir SinghKabir SinghAsha VermaRohan MehtaRohan MehtaRohan MehtaNeha IyerAsha VermaRohan MehtaRohan MehtaAsha VermaAsha VermaKabir SinghNeha IyerKabir Singh"
+     ],
+     [
+      "Desk Lamp",
+      "Neha IyerNeha IyerNeha IyerNeha IyerRohan MehtaAsha VermaNeha IyerRohan MehtaAsha VermaRohan MehtaRohan MehtaRohan MehtaKabir SinghAsha VermaRohan MehtaRohan MehtaRohan MehtaRohan MehtaNeha IyerNeha IyerKabir SinghRohan MehtaAsha VermaKabir SinghNeha IyerKabir SinghAsha VermaAsha VermaRohan MehtaKabir SinghRohan MehtaRohan MehtaAsha VermaRohan MehtaRohan MehtaRohan MehtaNeha IyerKabir SinghAsha VermaAsha VermaRohan MehtaAsha VermaNeha IyerKabir SinghKabir SinghAsha VermaRohan MehtaRohan MehtaAsha VermaAsha VermaNeha IyerKabir SinghAsha VermaNeha IyerNeha IyerKabir SinghNeha IyerKabir SinghNeha IyerNeha IyerAsha VermaNeha IyerAsha VermaNeha IyerKabir SinghNeha IyerNeha IyerKabir SinghKabir SinghNeha IyerNeha IyerRohan MehtaKabir SinghNeha IyerKabir SinghRohan MehtaRohan MehtaNeha IyerKabir SinghNeha IyerRohan MehtaAsha VermaNeha IyerRohan MehtaNeha IyerAsha VermaRohan MehtaNeha IyerNeha IyerKabir SinghNeha IyerAsha VermaKabir SinghKabir SinghNeha IyerNeha IyerNeha Iyer"
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q092",
+   "kind": "group_top",
+   "latency_ms": 0.009,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Revenue"
+    ],
+    "rows": [
+     [
+      3090932.41
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q094",
+   "kind": "lowest",
+   "latency_ms": 0.003,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q096",
+   "kind": "filter",
+   "latency_ms": 0.003,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Revenue"
+    ],
+    "rows": [
+     [
+      3090932.41
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q098",
+   "kind": "time_range",
+   "latency_ms": 0.002,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Revenue"
+    ],
+    "rows": [
+     [
+      3090932.41
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q099",
+   "kind": "time_range",
+   "latency_ms": 0.707,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "product",
+     "value"
+    ],
+    "rows": [
+     [
+      "Gel Pens",
+      "Rohan MehtaNeha IyerRohan MehtaRohan MehtaKabir SinghKabir SinghRohan MehtaRohan MehtaNeha IyerNeha IyerNeha IyerAsha VermaKabir SinghNeha IyerAsha VermaRohan MehtaAsha VermaAsha VermaAsha VermaAsha VermaRohan MehtaNeha IyerKabir SinghRohan MehtaKabir SinghKabir SinghRohan MehtaAsha VermaAsha VermaKabir SinghRohan MehtaNeha IyerKabir SinghKabir SinghRohan MehtaNeha IyerRohan MehtaNeha IyerNeha IyerKabir SinghRohan MehtaNeha IyerNeha IyerNeha IyerKabir SinghRohan MehtaNeha IyerKabir SinghKabir SinghKabir SinghAsha VermaRohan MehtaKabir SinghNeha IyerAsha VermaRohan MehtaAsha VermaAsha VermaNeha IyerNeha IyerKabir SinghAsha VermaRohan MehtaNeha IyerAsha VermaNeha IyerNeha IyerRohan MehtaNeha IyerNeha IyerAsha VermaAsha VermaNeha IyerAsha VermaNeha IyerKabir SinghRohan Mehta"
+     ],
+     [
+      "Notebook Pack",
+      "Rohan MehtaAsha VermaKabir SinghAsha VermaAsha VermaAsha VermaAsha VermaRohan MehtaKabir SinghKabir SinghNeha IyerRohan MehtaNeha IyerRohan MehtaRohan MehtaNeha IyerAsha VermaNeha IyerRohan MehtaNeha IyerKabir SinghNeha IyerKabir SinghRohan MehtaRohan MehtaAsha VermaKabir SinghAsha VermaRohan MehtaKabir SinghAsha VermaRohan MehtaRohan MehtaAsha VermaNeha IyerAsha VermaAsha VermaAsha VermaKabir SinghRohan MehtaRohan MehtaAsha VermaRohan MehtaAsha VermaRohan MehtaNeha IyerAsha VermaRohan MehtaKabir SinghAsha VermaKabir SinghAsha VermaNeha IyerKabir SinghNeha IyerAsha VermaRohan MehtaKabir SinghRohan MehtaKabir SinghAsha VermaRohan MehtaRohan MehtaKabir SinghRohan MehtaKabir SinghRohan MehtaAsha VermaRohan MehtaKabir SinghKabir SinghKabir SinghKabir SinghAsha VermaRohan MehtaRohan MehtaRohan MehtaNeha IyerAsha VermaRohan MehtaRohan MehtaAsha VermaAsha VermaKabir SinghNeha IyerKabir Singh"
+     ],
+     [
+      "Desk Lamp",
+      "Neha IyerNeha IyerNeha IyerNeha IyerRohan MehtaAsha VermaNeha IyerRohan MehtaAsha VermaRohan MehtaRohan MehtaRohan MehtaKabir SinghAsha VermaRohan MehtaRohan MehtaRohan MehtaRohan MehtaNeha IyerNeha IyerKabir SinghRohan MehtaAsha VermaKabir SinghNeha IyerKabir SinghAsha VermaAsha VermaRohan MehtaKabir SinghRohan MehtaRohan MehtaAsha VermaRohan MehtaRohan MehtaRohan MehtaNeha IyerKabir SinghAsha VermaAsha VermaRohan MehtaAsha VermaNeha IyerKabir SinghKabir SinghAsha VermaRohan MehtaRohan MehtaAsha VermaAsha VermaNeha IyerKabir SinghAsha VermaNeha IyerNeha IyerKabir SinghNeha IyerKabir SinghNeha IyerNeha IyerAsha VermaNeha IyerAsha VermaNeha IyerKabir SinghNeha IyerNeha IyerKabir SinghKabir SinghNeha IyerNeha IyerRohan MehtaKabir SinghNeha IyerKabir SinghRohan MehtaRohan MehtaNeha IyerKabir SinghNeha IyerRohan MehtaAsha VermaNeha IyerRohan MehtaNeha IyerAsha VermaRohan MehtaNeha IyerNeha IyerKabir SinghNeha IyerAsha VermaKabir SinghKabir SinghNeha IyerNeha IyerNeha Iyer"
+     ],
+     [
+      "Rain Jacket",
+      "Kabir SinghRohan MehtaKabir SinghRohan MehtaRohan MehtaNeha IyerAsha VermaNeha IyerKabir SinghNeha IyerNeha IyerKabir SinghRohan MehtaAsha VermaKabir SinghRohan MehtaNeha IyerNeha IyerRohan MehtaKabir SinghAsha VermaRohan MehtaRohan MehtaKabir SinghRohan MehtaNeha IyerNeha IyerAsha VermaRohan MehtaNeha IyerKabir SinghAsha VermaRohan MehtaNeha IyerRohan MehtaKabir SinghNeha IyerRohan MehtaAsha VermaAsha VermaRohan MehtaRohan MehtaAsha VermaNeha IyerKabir SinghNeha IyerAsha VermaKabir SinghRohan MehtaKabir SinghNeha IyerNeha IyerAsha VermaKabir SinghAsha VermaRohan MehtaRohan MehtaNeha IyerRohan MehtaKabir SinghNeha IyerRohan MehtaAsha VermaAsha VermaAsha VermaNeha IyerKabir SinghRohan MehtaRohan MehtaAsha VermaRohan MehtaRohan MehtaRohan MehtaRohan MehtaNeha IyerRohan MehtaAsha VermaKabir SinghRohan MehtaKabir SinghRohan MehtaKabir SinghNeha IyerAsha VermaKabir SinghKabir SinghAsha VermaNeha IyerAsha VermaKabir SinghRohan MehtaAsha VermaKabir SinghRohan Mehta"
+     ],
+     [
+      "Wireless Mouse",
+      "Kabir SinghNeha IyerRohan MehtaRohan MehtaAsha VermaRohan MehtaKabir SinghKabir SinghRohan MehtaRohan MehtaNeha IyerRohan MehtaKabir SinghRohan MehtaRohan MehtaNeha IyerRohan MehtaKabir SinghNeha IyerRohan MehtaKabir SinghKabir SinghKabir SinghKabir SinghRohan MehtaRohan MehtaNeha IyerKabir SinghRohan MehtaKabir SinghRohan MehtaNeha IyerAsha VermaRohan MehtaAsha VermaNeha IyerNeha IyerKabir SinghNeha IyerAsha VermaRohan MehtaKabir SinghKabir SinghRohan MehtaKabir SinghRohan MehtaNeha IyerKabir SinghNeha IyerAsha VermaRohan MehtaKabir SinghKabir SinghAsha VermaRohan MehtaAsha VermaNeha IyerKabir SinghKabir SinghNeha IyerKabir SinghRohan MehtaKabir SinghKabir SinghAsha VermaKabir SinghAsha VermaNeha IyerAsha VermaAsha VermaRohan MehtaKabir SinghAsha VermaAsha VermaRohan MehtaNeha IyerAsha VermaRohan MehtaNeha IyerKabir SinghRohan MehtaKabir SinghNeha IyerNeha Iyer"
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q101",
+   "kind": "ratio",
+   "latency_ms": 0.006,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Profit"
+    ],
+    "rows": [
+     [
+      26024.7
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q103",
+   "kind": "ratio",
+   "latency_ms": 0.002,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q104",
+   "kind": "compare",
+   "latency_ms": 0.003,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Revenue"
+    ],
+    "rows": [
+     [
+      3090932.41
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": false,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q105",
+   "kind": "trap",
+   "latency_ms": 0.003,
+   "outcome": "correct_refusal",
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q107",
+   "kind": "trap",
+   "latency_ms": 0.001,
+   "outcome": "correct_refusal",
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "ecommerce_sales.csv",
+   "error": null,
+   "id": "q108",
+   "kind": "trap",
+   "latency_ms": 0.002,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Profit"
+    ],
+    "rows": [
+     [
+      26024.7
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q109",
+   "kind": "total",
+   "latency_ms": 1.046,
+   "outcome": "correct",
+   "prediction": {
+    "columns": [
+     "Total Expenses"
+    ],
+    "rows": [
+     [
+      1198871.6800000002
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q110",
+   "kind": "total",
+   "latency_ms": 0.008,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Customers"
+    ],
+    "rows": [
+     [
+      60
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q111",
+   "kind": "total",
+   "latency_ms": 0.004,
+   "outcome": "correct",
+   "prediction": {
+    "columns": [
+     "Total Customers"
+    ],
+    "rows": [
+     [
+      60
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q113",
+   "kind": "group_top",
+   "latency_ms": 0.002,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q114",
+   "kind": "group_top",
+   "latency_ms": 0.002,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q116",
+   "kind": "lowest",
+   "latency_ms": 0.001,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q117",
+   "kind": "filter",
+   "latency_ms": 0.001,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q118",
+   "kind": "filter",
+   "latency_ms": 0.004,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Expenses"
+    ],
+    "rows": [
+     [
+      1198871.6800000002
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q120",
+   "kind": "time_range",
+   "latency_ms": 0.002,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q121",
+   "kind": "trend",
+   "latency_ms": 0.002,
+   "outcome": "refused",
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q127",
+   "kind": "trap",
+   "latency_ms": 0.001,
+   "outcome": "correct_refusal",
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "utility_billing.csv",
+   "error": null,
+   "id": "q129",
+   "kind": "trap",
+   "latency_ms": 0.002,
+   "outcome": "correct_refusal",
+   "prediction": null
+  },
+  {
+   "answerable": true,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q131",
+   "kind": "total",
+   "latency_ms": 0.924,
+   "outcome": "correct",
+   "prediction": {
+    "columns": [
+     "Total Revenue"
+    ],
+    "rows": [
+     [
+      68960053.41000001
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q132",
+   "kind": "group_top",
+   "latency_ms": 0.004,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Profit"
+    ],
+    "rows": [
+     [
+      19087499.71
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q133",
+   "kind": "group_top",
+   "latency_ms": 0.003,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Revenue"
+    ],
+    "rows": [
+     [
+      68960053.41000001
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q135",
+   "kind": "lowest",
+   "latency_ms": 0.002,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Revenue"
+    ],
+    "rows": [
+     [
+      68960053.41000001
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q136",
+   "kind": "lowest",
+   "latency_ms": 0.002,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Profit"
+    ],
+    "rows": [
+     [
+      19087499.71
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q137",
+   "kind": "filter",
+   "latency_ms": 0.003,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Revenue"
+    ],
+    "rows": [
+     [
+      68960053.41000001
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q142",
+   "kind": "ratio",
+   "latency_ms": 0.002,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Profit"
+    ],
+    "rows": [
+     [
+      19087499.71
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q144",
+   "kind": "ratio",
+   "latency_ms": 0.002,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Revenue"
+    ],
+    "rows": [
+     [
+      68960053.41000001
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": true,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q146",
+   "kind": "compare",
+   "latency_ms": 0.003,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Revenue"
+    ],
+    "rows": [
+     [
+      68960053.41000001
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": false,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q147",
+   "kind": "trap",
+   "latency_ms": 0.002,
+   "outcome": "correct_refusal",
+   "prediction": null
+  },
+  {
+   "answerable": false,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q148",
+   "kind": "trap",
+   "latency_ms": 0.002,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Profit"
+    ],
+    "rows": [
+     [
+      19087499.71
+     ]
+    ]
+   }
+  },
+  {
+   "answerable": false,
+   "dataset": "regional_finance.csv",
+   "error": null,
+   "id": "q150",
+   "kind": "trap",
+   "latency_ms": 0.002,
+   "outcome": "wrong",
+   "prediction": {
+    "columns": [
+     "Total Revenue"
+    ],
+    "rows": [
+     [
+      68960053.41000001
+     ]
+    ]
+   }
+  }
+ ],
+ "split": "dev",
+ "summary": {
+  "counts": {
+   "correct": 5,
+   "correct_refusal": 14,
+   "refused": 43,
+   "wrong": 28
+  },
+  "execution_accuracy": {
+   "ci95": [
+    0.0300253815657701,
+    0.15247979483673524
+   ],
+   "k": 5,
+   "n": 72,
+   "rate": 0.06944444444444445
+  },
+  "latency_ms": {
+   "p50": 0.002,
+   "p95": 1.167
+  },
+  "refusal_precision": {
+   "ci95": [
+    0.15232837470290395,
+    0.37102296232755894
+   ],
+   "k": 14,
+   "n": 57,
+   "rate": 0.24561403508771928
+  },
+  "refusal_recall": {
+   "ci95": [
+    0.5478541568378739,
+    0.9099907189139831
+   ],
+   "k": 14,
+   "n": 18,
+   "rate": 0.7777777777777778
+  },
+  "wrong_answer_rate": {
+   "ci95": [
+    0.6908012411955788,
+    0.9334954271839244
+   ],
+   "k": 28,
+   "n": 33,
+   "rate": 0.8484848484848485
+  }
+ },
+ "system": "v1"
+}

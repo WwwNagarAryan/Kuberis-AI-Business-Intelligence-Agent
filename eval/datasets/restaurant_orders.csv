@@ -1,0 +1,1509 @@
+Order ID,Order Date,Branch City,Item,Category,Quantity,Line Total
+1001,11-01-2025,Delhi,Paneer Tikka,Starter,3,780.0
+1001,11-01-2025,Delhi,Masala Chai,Drink,3,150.0
+1002,26-03-2025,Jaipur,Dal Makhani,Main,2,640.0
+1002,26-03-2025,Jaipur,Butter Naan,Main,2,120.0
+1003,08-04-2025,Pune,Veg Soup,Starter,3,450.0
+1003,08-04-2025,Pune,Butter Naan,Main,2,120.0
+1003,08-04-2025,Pune,Lassi,Drink,2,180.0
+1003,08-04-2025,Pune,Masala Chai,Drink,2,100.0
+1004,04-02-2025,Jaipur,Veg Soup,Starter,3,450.0
+1005,01-05-2025,Pune,Paneer Tikka,Starter,3,780.0
+1005,01-05-2025,Pune,Butter Naan,Main,3,180.0
+1006,23-03-2025,Jaipur,Veg Biryani,Main,3,1020.0
+1007,27-02-2025,Mumbai,Dal Makhani,Main,2,640.0
+1008,30-01-2025,Mumbai,Dal Makhani,Main,3,960.0
+1008,30-01-2025,Mumbai,Lassi,Drink,3,270.0
+1009,10-06-2025,Jaipur,Veg Biryani,Main,2,680.0
+1009,10-06-2025,Jaipur,Lassi,Drink,3,270.0
+1009,10-06-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1010,23-06-2025,Mumbai,Veg Biryani,Main,1,340.0
+1011,24-03-2025,Pune,Lassi,Drink,3,270.0
+1011,24-03-2025,Pune,Kulfi,Dessert,1,140.0
+1011,24-03-2025,Pune,Veg Soup,Starter,2,300.0
+1012,09-05-2025,Delhi,Paneer Tikka,Starter,2,520.0
+1013,03-02-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1013,03-02-2025,Jaipur,Butter Naan,Main,1,60.0
+1013,03-02-2025,Jaipur,Dal Makhani,Main,1,320.0
+1013,03-02-2025,Jaipur,Kulfi,Dessert,2,280.0
+1014,20-01-2025,Jaipur,Veg Biryani,Main,3,1020.0
+1015,04-04-2025,Pune,Lassi,Drink,1,90.0
+1015,04-04-2025,Pune,Dal Makhani,Main,1,320.0
+1015,04-04-2025,Pune,Paneer Tikka,Starter,3,780.0
+1015,04-04-2025,Pune,Veg Biryani,Main,1,340.0
+1016,02-02-2025,Mumbai,Butter Naan,Main,1,60.0
+1016,02-02-2025,Mumbai,Masala Chai,Drink,3,150.0
+1017,11-04-2025,Jaipur,Veg Soup,Starter,3,450.0
+1017,11-04-2025,Jaipur,Gulab Jamun,Dessert,3,360.0
+1018,01-04-2025,Pune,Veg Biryani,Main,3,1020.0
+1018,01-04-2025,Pune,Paneer Tikka,Starter,2,520.0
+1018,01-04-2025,Pune,Lassi,Drink,3,270.0
+1019,07-02-2025,Delhi,Gulab Jamun,Dessert,1,120.0
+1019,07-02-2025,Delhi,Paneer Tikka,Starter,1,260.0
+1019,07-02-2025,Delhi,Veg Biryani,Main,3,1020.0
+1020,09-06-2025,Mumbai,Kulfi,Dessert,3,420.0
+1020,09-06-2025,Mumbai,Lassi,Drink,2,180.0
+1021,31-05-2025,Pune,Lassi,Drink,1,90.0
+1021,31-05-2025,Pune,Dal Makhani,Main,3,960.0
+1021,31-05-2025,Pune,Masala Chai,Drink,2,100.0
+1022,21-02-2025,Jaipur,Veg Biryani,Main,2,680.0
+1023,10-03-2025,Jaipur,Masala Chai,Drink,1,50.0
+1023,10-03-2025,Jaipur,Veg Biryani,Main,3,1020.0
+1023,10-03-2025,Jaipur,Butter Naan,Main,1,60.0
+1023,10-03-2025,Jaipur,Paneer Tikka,Starter,1,260.0
+1024,17-04-2025,Mumbai,Dal Makhani,Main,1,320.0
+1025,01-01-2025,Jaipur,Gulab Jamun,Dessert,1,120.0
+1025,01-01-2025,Jaipur,Dal Makhani,Main,2,640.0
+1025,01-01-2025,Jaipur,Paneer Tikka,Starter,2,520.0
+1025,01-01-2025,Jaipur,Kulfi,Dessert,1,140.0
+1026,02-06-2025,Jaipur,Paneer Tikka,Starter,1,260.0
+1026,02-06-2025,Jaipur,Masala Chai,Drink,3,150.0
+1026,02-06-2025,Jaipur,Butter Naan,Main,3,180.0
+1027,29-03-2025,Delhi,Paneer Tikka,Starter,2,520.0
+1028,01-05-2025,Jaipur,Kulfi,Dessert,3,420.0
+1028,01-05-2025,Jaipur,Paneer Tikka,Starter,2,520.0
+1029,16-02-2025,Mumbai,Masala Chai,Drink,3,150.0
+1029,16-02-2025,Mumbai,Paneer Tikka,Starter,2,520.0
+1029,16-02-2025,Mumbai,Lassi,Drink,3,270.0
+1030,20-06-2025,Pune,Kulfi,Dessert,2,280.0
+1030,20-06-2025,Pune,Masala Chai,Drink,2,100.0
+1030,20-06-2025,Pune,Lassi,Drink,3,270.0
+1030,20-06-2025,Pune,Veg Biryani,Main,1,340.0
+1031,19-03-2025,Jaipur,Veg Biryani,Main,2,680.0
+1031,19-03-2025,Jaipur,Butter Naan,Main,3,180.0
+1031,19-03-2025,Jaipur,Masala Chai,Drink,3,150.0
+1031,19-03-2025,Jaipur,Paneer Tikka,Starter,1,260.0
+1032,08-04-2025,Delhi,Masala Chai,Drink,1,50.0
+1032,08-04-2025,Delhi,Veg Soup,Starter,1,150.0
+1032,08-04-2025,Delhi,Paneer Tikka,Starter,2,520.0
+1032,08-04-2025,Delhi,Gulab Jamun,Dessert,1,120.0
+1033,07-04-2025,Delhi,Butter Naan,Main,3,180.0
+1033,07-04-2025,Delhi,Veg Soup,Starter,3,450.0
+1034,04-06-2025,Delhi,Lassi,Drink,3,270.0
+1034,04-06-2025,Delhi,Dal Makhani,Main,1,320.0
+1034,04-06-2025,Delhi,Masala Chai,Drink,1,50.0
+1034,04-06-2025,Delhi,Veg Biryani,Main,3,1020.0
+1035,25-01-2025,Mumbai,Butter Naan,Main,1,60.0
+1035,25-01-2025,Mumbai,Dal Makhani,Main,1,320.0
+1035,25-01-2025,Mumbai,Lassi,Drink,3,270.0
+1035,25-01-2025,Mumbai,Paneer Tikka,Starter,2,520.0
+1036,08-04-2025,Delhi,Paneer Tikka,Starter,1,260.0
+1036,08-04-2025,Delhi,Masala Chai,Drink,1,50.0
+1036,08-04-2025,Delhi,Veg Biryani,Main,3,1020.0
+1037,19-01-2025,Mumbai,Masala Chai,Drink,1,50.0
+1037,19-01-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1037,19-01-2025,Mumbai,Paneer Tikka,Starter,2,520.0
+1038,17-01-2025,Delhi,Kulfi,Dessert,3,420.0
+1038,17-01-2025,Delhi,Dal Makhani,Main,2,640.0
+1038,17-01-2025,Delhi,Veg Soup,Starter,1,150.0
+1038,17-01-2025,Delhi,Masala Chai,Drink,2,100.0
+1039,29-01-2025,Jaipur,Lassi,Drink,1,90.0
+1039,29-01-2025,Jaipur,Paneer Tikka,Starter,3,780.0
+1039,29-01-2025,Jaipur,Kulfi,Dessert,2,280.0
+1040,30-05-2025,Mumbai,Veg Biryani,Main,3,1020.0
+1040,30-05-2025,Mumbai,Masala Chai,Drink,3,150.0
+1040,30-05-2025,Mumbai,Kulfi,Dessert,3,420.0
+1040,30-05-2025,Mumbai,Paneer Tikka,Starter,2,520.0
+1041,03-03-2025,Delhi,Gulab Jamun,Dessert,2,240.0
+1041,03-03-2025,Delhi,Dal Makhani,Main,2,640.0
+1041,03-03-2025,Delhi,Veg Biryani,Main,2,680.0
+1041,03-03-2025,Delhi,Butter Naan,Main,1,60.0
+1042,02-06-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1042,02-06-2025,Jaipur,Butter Naan,Main,1,60.0
+1042,02-06-2025,Jaipur,Lassi,Drink,2,180.0
+1043,21-04-2025,Delhi,Butter Naan,Main,2,120.0
+1043,21-04-2025,Delhi,Gulab Jamun,Dessert,3,360.0
+1043,21-04-2025,Delhi,Veg Soup,Starter,1,150.0
+1044,15-01-2025,Pune,Butter Naan,Main,1,60.0
+1045,17-02-2025,Mumbai,Butter Naan,Main,2,120.0
+1045,17-02-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1045,17-02-2025,Mumbai,Veg Biryani,Main,3,1020.0
+1046,27-05-2025,Delhi,Veg Biryani,Main,3,1020.0
+1046,27-05-2025,Delhi,Gulab Jamun,Dessert,2,240.0
+1047,09-06-2025,Mumbai,Dal Makhani,Main,3,960.0
+1048,11-06-2025,Jaipur,Paneer Tikka,Starter,1,260.0
+1049,11-01-2025,Mumbai,Masala Chai,Drink,2,100.0
+1050,17-03-2025,Jaipur,Lassi,Drink,2,180.0
+1050,17-03-2025,Jaipur,Gulab Jamun,Dessert,3,360.0
+1050,17-03-2025,Jaipur,Kulfi,Dessert,3,420.0
+1051,08-02-2025,Delhi,Paneer Tikka,Starter,1,260.0
+1051,08-02-2025,Delhi,Dal Makhani,Main,1,320.0
+1051,08-02-2025,Delhi,Veg Soup,Starter,2,300.0
+1052,21-03-2025,Mumbai,Veg Soup,Starter,3,450.0
+1052,21-03-2025,Mumbai,Kulfi,Dessert,1,140.0
+1052,21-03-2025,Mumbai,Gulab Jamun,Dessert,2,240.0
+1052,21-03-2025,Mumbai,Dal Makhani,Main,2,640.0
+1053,24-02-2025,Pune,Paneer Tikka,Starter,1,260.0
+1053,24-02-2025,Pune,Veg Soup,Starter,2,300.0
+1054,27-05-2025,Jaipur,Veg Biryani,Main,2,680.0
+1055,26-01-2025,Mumbai,Butter Naan,Main,3,180.0
+1055,26-01-2025,Mumbai,Veg Soup,Starter,3,450.0
+1056,06-02-2025,Mumbai,Dal Makhani,Main,2,640.0
+1057,15-02-2025,Delhi,Dal Makhani,Main,2,640.0
+1057,15-02-2025,Delhi,Veg Biryani,Main,3,1020.0
+1057,15-02-2025,Delhi,Gulab Jamun,Dessert,2,240.0
+1057,15-02-2025,Delhi,Veg Soup,Starter,3,450.0
+1058,07-03-2025,Mumbai,Masala Chai,Drink,1,50.0
+1058,07-03-2025,Mumbai,Veg Biryani,Main,2,680.0
+1058,07-03-2025,Mumbai,Dal Makhani,Main,1,320.0
+1058,07-03-2025,Mumbai,Butter Naan,Main,2,120.0
+1059,21-05-2025,Jaipur,Lassi,Drink,2,180.0
+1059,21-05-2025,Jaipur,Gulab Jamun,Dessert,3,360.0
+1060,25-06-2025,Delhi,Butter Naan,Main,1,60.0
+1060,25-06-2025,Delhi,Dal Makhani,Main,3,960.0
+1060,25-06-2025,Delhi,Gulab Jamun,Dessert,2,240.0
+1061,03-02-2025,Pune,Gulab Jamun,Dessert,1,120.0
+1061,03-02-2025,Pune,Butter Naan,Main,2,120.0
+1061,03-02-2025,Pune,Lassi,Drink,2,180.0
+1062,07-04-2025,Jaipur,Masala Chai,Drink,1,50.0
+1063,29-01-2025,Delhi,Dal Makhani,Main,3,960.0
+1063,29-01-2025,Delhi,Paneer Tikka,Starter,1,260.0
+1064,02-01-2025,Jaipur,Veg Biryani,Main,2,680.0
+1064,02-01-2025,Jaipur,Kulfi,Dessert,1,140.0
+1064,02-01-2025,Jaipur,Lassi,Drink,2,180.0
+1065,07-01-2025,Delhi,Veg Soup,Starter,1,150.0
+1066,16-06-2025,Mumbai,Dal Makhani,Main,3,960.0
+1066,16-06-2025,Mumbai,Veg Biryani,Main,1,340.0
+1066,16-06-2025,Mumbai,Masala Chai,Drink,3,150.0
+1066,16-06-2025,Mumbai,Gulab Jamun,Dessert,1,120.0
+1067,01-05-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1068,28-01-2025,Delhi,Lassi,Drink,1,90.0
+1069,25-02-2025,Mumbai,Kulfi,Dessert,1,140.0
+1069,25-02-2025,Mumbai,Paneer Tikka,Starter,3,780.0
+1069,25-02-2025,Mumbai,Veg Biryani,Main,3,1020.0
+1070,10-04-2025,Jaipur,Lassi,Drink,2,180.0
+1071,29-05-2025,Mumbai,Kulfi,Dessert,1,140.0
+1071,29-05-2025,Mumbai,Masala Chai,Drink,2,100.0
+1071,29-05-2025,Mumbai,Paneer Tikka,Starter,3,780.0
+1072,11-02-2025,Mumbai,Kulfi,Dessert,3,420.0
+1072,11-02-2025,Mumbai,Butter Naan,Main,1,60.0
+1072,11-02-2025,Mumbai,Paneer Tikka,Starter,3,780.0
+1072,11-02-2025,Mumbai,Veg Soup,Starter,1,150.0
+1073,04-02-2025,Mumbai,Kulfi,Dessert,2,280.0
+1074,31-03-2025,Delhi,Gulab Jamun,Dessert,1,120.0
+1075,24-05-2025,Pune,Masala Chai,Drink,1,50.0
+1076,14-03-2025,Pune,Lassi,Drink,1,90.0
+1076,14-03-2025,Pune,Veg Soup,Starter,2,300.0
+1077,23-05-2025,Delhi,Veg Biryani,Main,3,1020.0
+1077,23-05-2025,Delhi,Dal Makhani,Main,3,960.0
+1077,23-05-2025,Delhi,Masala Chai,Drink,1,50.0
+1077,23-05-2025,Delhi,Butter Naan,Main,3,180.0
+1078,23-03-2025,Delhi,Paneer Tikka,Starter,1,260.0
+1079,23-02-2025,Pune,Veg Soup,Starter,2,300.0
+1079,23-02-2025,Pune,Lassi,Drink,2,180.0
+1079,23-02-2025,Pune,Kulfi,Dessert,2,280.0
+1080,26-02-2025,Delhi,Lassi,Drink,3,270.0
+1080,26-02-2025,Delhi,Butter Naan,Main,2,120.0
+1080,26-02-2025,Delhi,Veg Soup,Starter,3,450.0
+1081,13-03-2025,Mumbai,Gulab Jamun,Dessert,2,240.0
+1081,13-03-2025,Mumbai,Paneer Tikka,Starter,3,780.0
+1081,13-03-2025,Mumbai,Veg Biryani,Main,2,680.0
+1081,13-03-2025,Mumbai,Butter Naan,Main,3,180.0
+1082,02-01-2025,Jaipur,Masala Chai,Drink,2,100.0
+1082,02-01-2025,Jaipur,Kulfi,Dessert,1,140.0
+1083,17-02-2025,Pune,Veg Soup,Starter,3,450.0
+1083,17-02-2025,Pune,Kulfi,Dessert,1,140.0
+1084,08-05-2025,Delhi,Gulab Jamun,Dessert,2,240.0
+1085,22-04-2025,Jaipur,Dal Makhani,Main,1,320.0
+1085,22-04-2025,Jaipur,Gulab Jamun,Dessert,3,360.0
+1085,22-04-2025,Jaipur,Butter Naan,Main,2,120.0
+1085,22-04-2025,Jaipur,Paneer Tikka,Starter,3,780.0
+1086,04-06-2025,Mumbai,Masala Chai,Drink,1,50.0
+1086,04-06-2025,Mumbai,Veg Biryani,Main,2,680.0
+1087,03-03-2025,Jaipur,Veg Biryani,Main,2,680.0
+1087,03-03-2025,Jaipur,Butter Naan,Main,2,120.0
+1087,03-03-2025,Jaipur,Lassi,Drink,1,90.0
+1088,17-05-2025,Jaipur,Lassi,Drink,2,180.0
+1089,10-02-2025,Mumbai,Masala Chai,Drink,2,100.0
+1089,10-02-2025,Mumbai,Veg Soup,Starter,2,300.0
+1089,10-02-2025,Mumbai,Butter Naan,Main,1,60.0
+1090,15-03-2025,Jaipur,Butter Naan,Main,1,60.0
+1090,15-03-2025,Jaipur,Paneer Tikka,Starter,1,260.0
+1090,15-03-2025,Jaipur,Veg Soup,Starter,2,300.0
+1090,15-03-2025,Jaipur,Masala Chai,Drink,2,100.0
+1091,02-04-2025,Jaipur,Paneer Tikka,Starter,1,260.0
+1091,02-04-2025,Jaipur,Veg Soup,Starter,3,450.0
+1092,07-06-2025,Delhi,Butter Naan,Main,2,120.0
+1093,21-06-2025,Pune,Veg Biryani,Main,3,1020.0
+1093,21-06-2025,Pune,Paneer Tikka,Starter,1,260.0
+1093,21-06-2025,Pune,Gulab Jamun,Dessert,1,120.0
+1094,10-03-2025,Delhi,Butter Naan,Main,3,180.0
+1094,10-03-2025,Delhi,Gulab Jamun,Dessert,2,240.0
+1094,10-03-2025,Delhi,Kulfi,Dessert,2,280.0
+1094,10-03-2025,Delhi,Masala Chai,Drink,1,50.0
+1095,10-03-2025,Delhi,Gulab Jamun,Dessert,2,240.0
+1095,10-03-2025,Delhi,Masala Chai,Drink,2,100.0
+1096,24-01-2025,Mumbai,Dal Makhani,Main,1,320.0
+1097,18-04-2025,Pune,Dal Makhani,Main,1,320.0
+1097,18-04-2025,Pune,Paneer Tikka,Starter,3,780.0
+1097,18-04-2025,Pune,Veg Soup,Starter,3,450.0
+1098,03-06-2025,Mumbai,Lassi,Drink,2,180.0
+1098,03-06-2025,Mumbai,Paneer Tikka,Starter,2,520.0
+1098,03-06-2025,Mumbai,Masala Chai,Drink,2,100.0
+1098,03-06-2025,Mumbai,Gulab Jamun,Dessert,1,120.0
+1099,01-04-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1100,31-03-2025,Delhi,Gulab Jamun,Dessert,3,360.0
+1100,31-03-2025,Delhi,Paneer Tikka,Starter,2,520.0
+1100,31-03-2025,Delhi,Kulfi,Dessert,2,280.0
+1101,14-04-2025,Jaipur,Kulfi,Dessert,1,140.0
+1101,14-04-2025,Jaipur,Lassi,Drink,2,180.0
+1101,14-04-2025,Jaipur,Gulab Jamun,Dessert,3,360.0
+1101,14-04-2025,Jaipur,Masala Chai,Drink,3,150.0
+1102,03-03-2025,Delhi,Lassi,Drink,2,180.0
+1103,19-05-2025,Delhi,Masala Chai,Drink,3,150.0
+1103,19-05-2025,Delhi,Lassi,Drink,1,90.0
+1103,19-05-2025,Delhi,Gulab Jamun,Dessert,1,120.0
+1103,19-05-2025,Delhi,Dal Makhani,Main,1,320.0
+1104,28-06-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1104,28-06-2025,Mumbai,Dal Makhani,Main,3,960.0
+1104,28-06-2025,Mumbai,Butter Naan,Main,1,60.0
+1104,28-06-2025,Mumbai,Paneer Tikka,Starter,2,520.0
+1105,04-05-2025,Delhi,Veg Soup,Starter,2,300.0
+1106,31-05-2025,Pune,Veg Soup,Starter,1,150.0
+1107,10-02-2025,Jaipur,Veg Soup,Starter,3,450.0
+1107,10-02-2025,Jaipur,Lassi,Drink,3,270.0
+1107,10-02-2025,Jaipur,Masala Chai,Drink,1,50.0
+1108,03-01-2025,Jaipur,Masala Chai,Drink,3,150.0
+1108,03-01-2025,Jaipur,Lassi,Drink,3,270.0
+1108,03-01-2025,Jaipur,Dal Makhani,Main,3,960.0
+1109,12-04-2025,Jaipur,Veg Soup,Starter,3,450.0
+1109,12-04-2025,Jaipur,Kulfi,Dessert,3,420.0
+1110,25-06-2025,Jaipur,Gulab Jamun,Dessert,3,360.0
+1111,05-01-2025,Jaipur,Butter Naan,Main,1,60.0
+1111,05-01-2025,Jaipur,Dal Makhani,Main,3,960.0
+1111,05-01-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1111,05-01-2025,Jaipur,Veg Soup,Starter,2,300.0
+1112,19-02-2025,Jaipur,Masala Chai,Drink,2,100.0
+1112,19-02-2025,Jaipur,Lassi,Drink,2,180.0
+1112,19-02-2025,Jaipur,Kulfi,Dessert,3,420.0
+1112,19-02-2025,Jaipur,Gulab Jamun,Dessert,1,120.0
+1113,19-05-2025,Jaipur,Lassi,Drink,1,90.0
+1113,19-05-2025,Jaipur,Dal Makhani,Main,3,960.0
+1113,19-05-2025,Jaipur,Masala Chai,Drink,2,100.0
+1113,19-05-2025,Jaipur,Butter Naan,Main,1,60.0
+1114,18-05-2025,Jaipur,Lassi,Drink,1,90.0
+1114,18-05-2025,Jaipur,Masala Chai,Drink,2,100.0
+1114,18-05-2025,Jaipur,Dal Makhani,Main,3,960.0
+1114,18-05-2025,Jaipur,Paneer Tikka,Starter,2,520.0
+1115,26-04-2025,Mumbai,Veg Biryani,Main,1,340.0
+1115,26-04-2025,Mumbai,Lassi,Drink,1,90.0
+1115,26-04-2025,Mumbai,Paneer Tikka,Starter,3,780.0
+1115,26-04-2025,Mumbai,Veg Soup,Starter,3,450.0
+1116,30-06-2025,Pune,Dal Makhani,Main,2,640.0
+1116,30-06-2025,Pune,Veg Soup,Starter,2,300.0
+1116,30-06-2025,Pune,Veg Biryani,Main,1,340.0
+1117,22-06-2025,Jaipur,Kulfi,Dessert,2,280.0
+1117,22-06-2025,Jaipur,Lassi,Drink,2,180.0
+1118,24-05-2025,Jaipur,Paneer Tikka,Starter,2,520.0
+1119,08-04-2025,Pune,Kulfi,Dessert,3,420.0
+1119,08-04-2025,Pune,Dal Makhani,Main,2,640.0
+1119,08-04-2025,Pune,Veg Soup,Starter,2,300.0
+1119,08-04-2025,Pune,Veg Biryani,Main,1,340.0
+1120,20-01-2025,Mumbai,Paneer Tikka,Starter,3,780.0
+1120,20-01-2025,Mumbai,Masala Chai,Drink,1,50.0
+1120,20-01-2025,Mumbai,Veg Soup,Starter,3,450.0
+1120,20-01-2025,Mumbai,Gulab Jamun,Dessert,1,120.0
+1121,16-02-2025,Jaipur,Butter Naan,Main,3,180.0
+1122,24-01-2025,Mumbai,Lassi,Drink,3,270.0
+1122,24-01-2025,Mumbai,Gulab Jamun,Dessert,2,240.0
+1122,24-01-2025,Mumbai,Kulfi,Dessert,3,420.0
+1123,08-05-2025,Delhi,Veg Biryani,Main,2,680.0
+1123,08-05-2025,Delhi,Gulab Jamun,Dessert,3,360.0
+1123,08-05-2025,Delhi,Butter Naan,Main,2,120.0
+1123,08-05-2025,Delhi,Kulfi,Dessert,2,280.0
+1124,06-04-2025,Mumbai,Butter Naan,Main,3,180.0
+1124,06-04-2025,Mumbai,Veg Biryani,Main,2,680.0
+1124,06-04-2025,Mumbai,Masala Chai,Drink,3,150.0
+1125,26-04-2025,Jaipur,Dal Makhani,Main,2,640.0
+1125,26-04-2025,Jaipur,Paneer Tikka,Starter,1,260.0
+1126,29-03-2025,Mumbai,Gulab Jamun,Dessert,2,240.0
+1127,04-02-2025,Delhi,Butter Naan,Main,1,60.0
+1127,04-02-2025,Delhi,Gulab Jamun,Dessert,3,360.0
+1128,25-06-2025,Jaipur,Veg Soup,Starter,2,300.0
+1129,01-03-2025,Mumbai,Veg Biryani,Main,2,680.0
+1129,01-03-2025,Mumbai,Paneer Tikka,Starter,2,520.0
+1130,30-01-2025,Mumbai,Dal Makhani,Main,3,960.0
+1130,30-01-2025,Mumbai,Veg Soup,Starter,1,150.0
+1130,30-01-2025,Mumbai,Butter Naan,Main,1,60.0
+1130,30-01-2025,Mumbai,Masala Chai,Drink,1,50.0
+1131,08-06-2025,Mumbai,Butter Naan,Main,2,120.0
+1131,08-06-2025,Mumbai,Paneer Tikka,Starter,3,780.0
+1131,08-06-2025,Mumbai,Veg Biryani,Main,2,680.0
+1131,08-06-2025,Mumbai,Kulfi,Dessert,1,140.0
+1132,23-03-2025,Delhi,Veg Soup,Starter,1,150.0
+1132,23-03-2025,Delhi,Dal Makhani,Main,3,960.0
+1132,23-03-2025,Delhi,Masala Chai,Drink,3,150.0
+1132,23-03-2025,Delhi,Lassi,Drink,1,90.0
+1133,03-05-2025,Mumbai,Veg Soup,Starter,2,300.0
+1133,03-05-2025,Mumbai,Paneer Tikka,Starter,3,780.0
+1133,03-05-2025,Mumbai,Veg Biryani,Main,1,340.0
+1133,03-05-2025,Mumbai,Kulfi,Dessert,1,140.0
+1134,01-03-2025,Pune,Kulfi,Dessert,3,420.0
+1134,01-03-2025,Pune,Butter Naan,Main,2,120.0
+1134,01-03-2025,Pune,Dal Makhani,Main,2,640.0
+1135,06-06-2025,Mumbai,Masala Chai,Drink,2,100.0
+1136,08-06-2025,Jaipur,Lassi,Drink,2,180.0
+1136,08-06-2025,Jaipur,Paneer Tikka,Starter,3,780.0
+1136,08-06-2025,Jaipur,Kulfi,Dessert,3,420.0
+1136,08-06-2025,Jaipur,Veg Soup,Starter,3,450.0
+1137,22-04-2025,Jaipur,Veg Soup,Starter,1,150.0
+1138,29-06-2025,Delhi,Gulab Jamun,Dessert,3,360.0
+1139,24-06-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1139,24-06-2025,Jaipur,Veg Biryani,Main,2,680.0
+1139,24-06-2025,Jaipur,Lassi,Drink,3,270.0
+1139,24-06-2025,Jaipur,Butter Naan,Main,3,180.0
+1140,24-03-2025,Mumbai,Lassi,Drink,3,270.0
+1140,24-03-2025,Mumbai,Veg Soup,Starter,1,150.0
+1140,24-03-2025,Mumbai,Paneer Tikka,Starter,2,520.0
+1140,24-03-2025,Mumbai,Kulfi,Dessert,3,420.0
+1141,12-02-2025,Pune,Masala Chai,Drink,3,150.0
+1141,12-02-2025,Pune,Veg Biryani,Main,1,340.0
+1141,12-02-2025,Pune,Lassi,Drink,3,270.0
+1142,05-03-2025,Delhi,Gulab Jamun,Dessert,2,240.0
+1142,05-03-2025,Delhi,Masala Chai,Drink,1,50.0
+1142,05-03-2025,Delhi,Lassi,Drink,1,90.0
+1143,29-05-2025,Mumbai,Kulfi,Dessert,2,280.0
+1144,10-01-2025,Mumbai,Masala Chai,Drink,1,50.0
+1144,10-01-2025,Mumbai,Kulfi,Dessert,1,140.0
+1144,10-01-2025,Mumbai,Lassi,Drink,2,180.0
+1144,10-01-2025,Mumbai,Butter Naan,Main,3,180.0
+1145,18-06-2025,Jaipur,Lassi,Drink,1,90.0
+1146,28-06-2025,Pune,Veg Soup,Starter,3,450.0
+1146,28-06-2025,Pune,Lassi,Drink,3,270.0
+1146,28-06-2025,Pune,Kulfi,Dessert,2,280.0
+1146,28-06-2025,Pune,Veg Biryani,Main,3,1020.0
+1147,10-04-2025,Mumbai,Masala Chai,Drink,1,50.0
+1148,07-04-2025,Delhi,Gulab Jamun,Dessert,3,360.0
+1148,07-04-2025,Delhi,Butter Naan,Main,3,180.0
+1148,07-04-2025,Delhi,Masala Chai,Drink,2,100.0
+1148,07-04-2025,Delhi,Kulfi,Dessert,1,140.0
+1149,23-02-2025,Mumbai,Veg Soup,Starter,2,300.0
+1149,23-02-2025,Mumbai,Kulfi,Dessert,2,280.0
+1149,23-02-2025,Mumbai,Butter Naan,Main,3,180.0
+1149,23-02-2025,Mumbai,Gulab Jamun,Dessert,1,120.0
+1150,23-03-2025,Jaipur,Kulfi,Dessert,2,280.0
+1151,02-05-2025,Jaipur,Kulfi,Dessert,1,140.0
+1152,03-02-2025,Delhi,Kulfi,Dessert,1,140.0
+1152,03-02-2025,Delhi,Veg Biryani,Main,1,340.0
+1152,03-02-2025,Delhi,Lassi,Drink,1,90.0
+1153,17-05-2025,Delhi,Butter Naan,Main,1,60.0
+1153,17-05-2025,Delhi,Kulfi,Dessert,3,420.0
+1153,17-05-2025,Delhi,Paneer Tikka,Starter,1,260.0
+1154,16-05-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1154,16-05-2025,Jaipur,Lassi,Drink,2,180.0
+1154,16-05-2025,Jaipur,Butter Naan,Main,3,180.0
+1155,31-03-2025,Pune,Lassi,Drink,3,270.0
+1156,04-02-2025,Delhi,Veg Biryani,Main,1,340.0
+1156,04-02-2025,Delhi,Butter Naan,Main,2,120.0
+1156,04-02-2025,Delhi,Masala Chai,Drink,1,50.0
+1156,04-02-2025,Delhi,Veg Soup,Starter,2,300.0
+1157,03-06-2025,Jaipur,Veg Biryani,Main,2,680.0
+1157,03-06-2025,Jaipur,Masala Chai,Drink,1,50.0
+1158,10-04-2025,Mumbai,Paneer Tikka,Starter,3,780.0
+1158,10-04-2025,Mumbai,Butter Naan,Main,2,120.0
+1159,16-04-2025,Mumbai,Butter Naan,Main,1,60.0
+1159,16-04-2025,Mumbai,Masala Chai,Drink,1,50.0
+1160,01-01-2025,Jaipur,Masala Chai,Drink,3,150.0
+1160,01-01-2025,Jaipur,Paneer Tikka,Starter,3,780.0
+1161,07-05-2025,Pune,Masala Chai,Drink,2,100.0
+1161,07-05-2025,Pune,Kulfi,Dessert,1,140.0
+1161,07-05-2025,Pune,Veg Soup,Starter,3,450.0
+1162,17-03-2025,Jaipur,Veg Biryani,Main,3,1020.0
+1162,17-03-2025,Jaipur,Butter Naan,Main,1,60.0
+1163,25-02-2025,Pune,Masala Chai,Drink,3,150.0
+1164,08-06-2025,Pune,Lassi,Drink,1,90.0
+1164,08-06-2025,Pune,Gulab Jamun,Dessert,1,120.0
+1165,30-06-2025,Pune,Veg Biryani,Main,3,1020.0
+1165,30-06-2025,Pune,Veg Soup,Starter,2,300.0
+1165,30-06-2025,Pune,Kulfi,Dessert,1,140.0
+1165,30-06-2025,Pune,Lassi,Drink,1,90.0
+1166,17-03-2025,Mumbai,Dal Makhani,Main,2,640.0
+1166,17-03-2025,Mumbai,Butter Naan,Main,3,180.0
+1166,17-03-2025,Mumbai,Veg Biryani,Main,1,340.0
+1166,17-03-2025,Mumbai,Masala Chai,Drink,3,150.0
+1167,13-06-2025,Jaipur,Butter Naan,Main,3,180.0
+1167,13-06-2025,Jaipur,Veg Biryani,Main,2,680.0
+1167,13-06-2025,Jaipur,Dal Makhani,Main,3,960.0
+1167,13-06-2025,Jaipur,Kulfi,Dessert,1,140.0
+1168,12-04-2025,Pune,Gulab Jamun,Dessert,3,360.0
+1168,12-04-2025,Pune,Masala Chai,Drink,2,100.0
+1169,25-06-2025,Mumbai,Masala Chai,Drink,3,150.0
+1170,22-02-2025,Pune,Butter Naan,Main,1,60.0
+1170,22-02-2025,Pune,Lassi,Drink,2,180.0
+1170,22-02-2025,Pune,Kulfi,Dessert,1,140.0
+1171,22-01-2025,Mumbai,Butter Naan,Main,3,180.0
+1171,22-01-2025,Mumbai,Veg Biryani,Main,2,680.0
+1171,22-01-2025,Mumbai,Masala Chai,Drink,2,100.0
+1172,23-04-2025,Mumbai,Gulab Jamun,Dessert,1,120.0
+1173,21-06-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1173,21-06-2025,Mumbai,Veg Biryani,Main,2,680.0
+1174,11-06-2025,Delhi,Veg Biryani,Main,1,340.0
+1174,11-06-2025,Delhi,Kulfi,Dessert,1,140.0
+1175,28-04-2025,Jaipur,Butter Naan,Main,1,60.0
+1175,28-04-2025,Jaipur,Kulfi,Dessert,3,420.0
+1175,28-04-2025,Jaipur,Veg Soup,Starter,2,300.0
+1176,14-02-2025,Jaipur,Lassi,Drink,3,270.0
+1176,14-02-2025,Jaipur,Veg Soup,Starter,2,300.0
+1176,14-02-2025,Jaipur,Butter Naan,Main,1,60.0
+1176,14-02-2025,Jaipur,Veg Biryani,Main,2,680.0
+1177,23-06-2025,Mumbai,Dal Makhani,Main,3,960.0
+1178,24-01-2025,Jaipur,Veg Biryani,Main,2,680.0
+1178,24-01-2025,Jaipur,Butter Naan,Main,2,120.0
+1178,24-01-2025,Jaipur,Veg Soup,Starter,3,450.0
+1178,24-01-2025,Jaipur,Dal Makhani,Main,1,320.0
+1179,23-02-2025,Pune,Lassi,Drink,2,180.0
+1179,23-02-2025,Pune,Masala Chai,Drink,1,50.0
+1180,23-03-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1180,23-03-2025,Mumbai,Kulfi,Dessert,3,420.0
+1180,23-03-2025,Mumbai,Veg Biryani,Main,2,680.0
+1180,23-03-2025,Mumbai,Veg Soup,Starter,1,150.0
+1181,01-04-2025,Mumbai,Gulab Jamun,Dessert,1,120.0
+1181,01-04-2025,Mumbai,Paneer Tikka,Starter,3,780.0
+1182,24-02-2025,Mumbai,Veg Biryani,Main,3,1020.0
+1182,24-02-2025,Mumbai,Dal Makhani,Main,1,320.0
+1182,24-02-2025,Mumbai,Butter Naan,Main,2,120.0
+1182,24-02-2025,Mumbai,Lassi,Drink,2,180.0
+1183,12-01-2025,Delhi,Dal Makhani,Main,2,640.0
+1183,12-01-2025,Delhi,Veg Soup,Starter,3,450.0
+1183,12-01-2025,Delhi,Gulab Jamun,Dessert,3,360.0
+1184,11-06-2025,Delhi,Butter Naan,Main,3,180.0
+1185,22-01-2025,Mumbai,Paneer Tikka,Starter,3,780.0
+1185,22-01-2025,Mumbai,Veg Biryani,Main,2,680.0
+1186,04-01-2025,Pune,Masala Chai,Drink,3,150.0
+1187,21-04-2025,Jaipur,Dal Makhani,Main,3,960.0
+1188,17-06-2025,Jaipur,Lassi,Drink,2,180.0
+1188,17-06-2025,Jaipur,Kulfi,Dessert,2,280.0
+1189,01-01-2025,Mumbai,Dal Makhani,Main,1,320.0
+1190,20-04-2025,Pune,Dal Makhani,Main,2,640.0
+1190,20-04-2025,Pune,Paneer Tikka,Starter,1,260.0
+1190,20-04-2025,Pune,Veg Soup,Starter,2,300.0
+1191,21-03-2025,Mumbai,Lassi,Drink,2,180.0
+1191,21-03-2025,Mumbai,Paneer Tikka,Starter,2,520.0
+1191,21-03-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1191,21-03-2025,Mumbai,Masala Chai,Drink,3,150.0
+1192,07-06-2025,Delhi,Masala Chai,Drink,1,50.0
+1193,26-04-2025,Jaipur,Dal Makhani,Main,2,640.0
+1194,30-04-2025,Jaipur,Veg Biryani,Main,2,680.0
+1195,11-03-2025,Jaipur,Veg Soup,Starter,2,300.0
+1195,11-03-2025,Jaipur,Masala Chai,Drink,2,100.0
+1195,11-03-2025,Jaipur,Gulab Jamun,Dessert,3,360.0
+1196,08-06-2025,Mumbai,Lassi,Drink,1,90.0
+1197,16-03-2025,Delhi,Lassi,Drink,2,180.0
+1197,16-03-2025,Delhi,Paneer Tikka,Starter,3,780.0
+1197,16-03-2025,Delhi,Veg Biryani,Main,3,1020.0
+1197,16-03-2025,Delhi,Masala Chai,Drink,3,150.0
+1198,14-03-2025,Jaipur,Paneer Tikka,Starter,2,520.0
+1199,15-06-2025,Mumbai,Butter Naan,Main,3,180.0
+1199,15-06-2025,Mumbai,Veg Soup,Starter,3,450.0
+1200,20-05-2025,Pune,Paneer Tikka,Starter,3,780.0
+1200,20-05-2025,Pune,Veg Biryani,Main,2,680.0
+1200,20-05-2025,Pune,Veg Soup,Starter,3,450.0
+1200,20-05-2025,Pune,Dal Makhani,Main,2,640.0
+1201,08-05-2025,Jaipur,Veg Biryani,Main,3,1020.0
+1202,03-04-2025,Pune,Dal Makhani,Main,2,640.0
+1202,03-04-2025,Pune,Butter Naan,Main,1,60.0
+1203,31-01-2025,Delhi,Kulfi,Dessert,3,420.0
+1203,31-01-2025,Delhi,Butter Naan,Main,1,60.0
+1203,31-01-2025,Delhi,Veg Soup,Starter,1,150.0
+1203,31-01-2025,Delhi,Lassi,Drink,3,270.0
+1204,08-06-2025,Delhi,Veg Soup,Starter,1,150.0
+1204,08-06-2025,Delhi,Butter Naan,Main,2,120.0
+1204,08-06-2025,Delhi,Dal Makhani,Main,1,320.0
+1204,08-06-2025,Delhi,Masala Chai,Drink,3,150.0
+1205,29-06-2025,Mumbai,Kulfi,Dessert,1,140.0
+1206,18-03-2025,Delhi,Masala Chai,Drink,1,50.0
+1206,18-03-2025,Delhi,Dal Makhani,Main,2,640.0
+1206,18-03-2025,Delhi,Lassi,Drink,1,90.0
+1206,18-03-2025,Delhi,Paneer Tikka,Starter,3,780.0
+1207,20-01-2025,Mumbai,Veg Soup,Starter,3,450.0
+1208,17-03-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1208,17-03-2025,Mumbai,Veg Biryani,Main,1,340.0
+1208,17-03-2025,Mumbai,Butter Naan,Main,2,120.0
+1209,14-03-2025,Jaipur,Veg Biryani,Main,3,1020.0
+1209,14-03-2025,Jaipur,Lassi,Drink,3,270.0
+1209,14-03-2025,Jaipur,Veg Soup,Starter,2,300.0
+1209,14-03-2025,Jaipur,Paneer Tikka,Starter,3,780.0
+1210,13-04-2025,Jaipur,Paneer Tikka,Starter,2,520.0
+1210,13-04-2025,Jaipur,Kulfi,Dessert,1,140.0
+1211,03-04-2025,Mumbai,Gulab Jamun,Dessert,2,240.0
+1212,27-04-2025,Jaipur,Masala Chai,Drink,1,50.0
+1212,27-04-2025,Jaipur,Lassi,Drink,1,90.0
+1212,27-04-2025,Jaipur,Veg Biryani,Main,1,340.0
+1212,27-04-2025,Jaipur,Gulab Jamun,Dessert,3,360.0
+1213,21-03-2025,Jaipur,Veg Biryani,Main,3,1020.0
+1213,21-03-2025,Jaipur,Paneer Tikka,Starter,3,780.0
+1214,21-06-2025,Delhi,Veg Biryani,Main,1,340.0
+1214,21-06-2025,Delhi,Dal Makhani,Main,2,640.0
+1215,28-06-2025,Delhi,Gulab Jamun,Dessert,3,360.0
+1215,28-06-2025,Delhi,Masala Chai,Drink,1,50.0
+1215,28-06-2025,Delhi,Dal Makhani,Main,2,640.0
+1216,02-04-2025,Delhi,Dal Makhani,Main,1,320.0
+1217,17-06-2025,Delhi,Veg Soup,Starter,1,150.0
+1217,17-06-2025,Delhi,Paneer Tikka,Starter,2,520.0
+1218,26-05-2025,Pune,Veg Soup,Starter,1,150.0
+1218,26-05-2025,Pune,Lassi,Drink,2,180.0
+1219,15-04-2025,Pune,Veg Biryani,Main,1,340.0
+1219,15-04-2025,Pune,Kulfi,Dessert,2,280.0
+1219,15-04-2025,Pune,Masala Chai,Drink,3,150.0
+1219,15-04-2025,Pune,Butter Naan,Main,1,60.0
+1220,13-04-2025,Pune,Dal Makhani,Main,2,640.0
+1220,13-04-2025,Pune,Veg Biryani,Main,3,1020.0
+1220,13-04-2025,Pune,Gulab Jamun,Dessert,1,120.0
+1221,03-01-2025,Jaipur,Masala Chai,Drink,1,50.0
+1221,03-01-2025,Jaipur,Kulfi,Dessert,2,280.0
+1221,03-01-2025,Jaipur,Paneer Tikka,Starter,3,780.0
+1222,28-06-2025,Jaipur,Butter Naan,Main,2,120.0
+1222,28-06-2025,Jaipur,Veg Soup,Starter,3,450.0
+1222,28-06-2025,Jaipur,Gulab Jamun,Dessert,1,120.0
+1223,27-03-2025,Jaipur,Masala Chai,Drink,1,50.0
+1223,27-03-2025,Jaipur,Veg Biryani,Main,3,1020.0
+1224,13-04-2025,Jaipur,Paneer Tikka,Starter,3,780.0
+1224,13-04-2025,Jaipur,Masala Chai,Drink,1,50.0
+1225,12-02-2025,Mumbai,Masala Chai,Drink,1,50.0
+1226,07-02-2025,Mumbai,Lassi,Drink,3,270.0
+1227,07-04-2025,Jaipur,Paneer Tikka,Starter,3,780.0
+1227,07-04-2025,Jaipur,Masala Chai,Drink,1,50.0
+1228,20-05-2025,Mumbai,Kulfi,Dessert,1,140.0
+1228,20-05-2025,Mumbai,Veg Soup,Starter,2,300.0
+1228,20-05-2025,Mumbai,Veg Biryani,Main,1,340.0
+1229,17-05-2025,Mumbai,Kulfi,Dessert,3,420.0
+1229,17-05-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1229,17-05-2025,Mumbai,Dal Makhani,Main,3,960.0
+1229,17-05-2025,Mumbai,Veg Biryani,Main,3,1020.0
+1230,08-06-2025,Mumbai,Butter Naan,Main,2,120.0
+1230,08-06-2025,Mumbai,Veg Biryani,Main,2,680.0
+1231,03-01-2025,Jaipur,Lassi,Drink,3,270.0
+1231,03-01-2025,Jaipur,Veg Soup,Starter,1,150.0
+1231,03-01-2025,Jaipur,Paneer Tikka,Starter,3,780.0
+1231,03-01-2025,Jaipur,Dal Makhani,Main,2,640.0
+1232,25-02-2025,Jaipur,Kulfi,Dessert,2,280.0
+1233,12-01-2025,Jaipur,Veg Soup,Starter,3,450.0
+1233,12-01-2025,Jaipur,Veg Biryani,Main,1,340.0
+1233,12-01-2025,Jaipur,Kulfi,Dessert,3,420.0
+1234,22-05-2025,Pune,Paneer Tikka,Starter,2,520.0
+1234,22-05-2025,Pune,Kulfi,Dessert,3,420.0
+1235,21-02-2025,Delhi,Gulab Jamun,Dessert,3,360.0
+1235,21-02-2025,Delhi,Butter Naan,Main,3,180.0
+1235,21-02-2025,Delhi,Lassi,Drink,2,180.0
+1235,21-02-2025,Delhi,Veg Soup,Starter,3,450.0
+1236,08-01-2025,Jaipur,Paneer Tikka,Starter,3,780.0
+1237,29-03-2025,Delhi,Gulab Jamun,Dessert,2,240.0
+1237,29-03-2025,Delhi,Kulfi,Dessert,1,140.0
+1237,29-03-2025,Delhi,Veg Biryani,Main,2,680.0
+1238,23-06-2025,Mumbai,Masala Chai,Drink,1,50.0
+1238,23-06-2025,Mumbai,Kulfi,Dessert,2,280.0
+1238,23-06-2025,Mumbai,Lassi,Drink,1,90.0
+1238,23-06-2025,Mumbai,Gulab Jamun,Dessert,1,120.0
+1239,06-03-2025,Mumbai,Butter Naan,Main,1,60.0
+1239,06-03-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1239,06-03-2025,Mumbai,Masala Chai,Drink,1,50.0
+1239,06-03-2025,Mumbai,Paneer Tikka,Starter,1,260.0
+1240,01-06-2025,Jaipur,Paneer Tikka,Starter,3,780.0
+1241,15-05-2025,Jaipur,Masala Chai,Drink,1,50.0
+1242,28-03-2025,Delhi,Masala Chai,Drink,2,100.0
+1242,28-03-2025,Delhi,Paneer Tikka,Starter,1,260.0
+1243,21-01-2025,Jaipur,Butter Naan,Main,3,180.0
+1244,21-03-2025,Jaipur,Kulfi,Dessert,2,280.0
+1244,21-03-2025,Jaipur,Dal Makhani,Main,2,640.0
+1244,21-03-2025,Jaipur,Veg Soup,Starter,2,300.0
+1244,21-03-2025,Jaipur,Masala Chai,Drink,3,150.0
+1245,14-06-2025,Jaipur,Butter Naan,Main,3,180.0
+1245,14-06-2025,Jaipur,Gulab Jamun,Dessert,3,360.0
+1245,14-06-2025,Jaipur,Veg Soup,Starter,2,300.0
+1246,21-02-2025,Jaipur,Masala Chai,Drink,1,50.0
+1246,21-02-2025,Jaipur,Dal Makhani,Main,1,320.0
+1246,21-02-2025,Jaipur,Butter Naan,Main,2,120.0
+1247,10-05-2025,Mumbai,Dal Makhani,Main,3,960.0
+1247,10-05-2025,Mumbai,Kulfi,Dessert,2,280.0
+1247,10-05-2025,Mumbai,Veg Soup,Starter,2,300.0
+1247,10-05-2025,Mumbai,Masala Chai,Drink,2,100.0
+1248,10-01-2025,Pune,Butter Naan,Main,2,120.0
+1248,10-01-2025,Pune,Lassi,Drink,1,90.0
+1248,10-01-2025,Pune,Paneer Tikka,Starter,1,260.0
+1248,10-01-2025,Pune,Dal Makhani,Main,2,640.0
+1249,23-03-2025,Pune,Paneer Tikka,Starter,2,520.0
+1250,25-03-2025,Pune,Gulab Jamun,Dessert,3,360.0
+1250,25-03-2025,Pune,Lassi,Drink,2,180.0
+1250,25-03-2025,Pune,Dal Makhani,Main,2,640.0
+1250,25-03-2025,Pune,Kulfi,Dessert,1,140.0
+1251,10-02-2025,Delhi,Dal Makhani,Main,2,640.0
+1252,19-04-2025,Jaipur,Dal Makhani,Main,3,960.0
+1252,19-04-2025,Jaipur,Kulfi,Dessert,1,140.0
+1252,19-04-2025,Jaipur,Butter Naan,Main,1,60.0
+1252,19-04-2025,Jaipur,Masala Chai,Drink,1,50.0
+1253,17-01-2025,Mumbai,Paneer Tikka,Starter,1,260.0
+1253,17-01-2025,Mumbai,Veg Biryani,Main,2,680.0
+1253,17-01-2025,Mumbai,Masala Chai,Drink,2,100.0
+1253,17-01-2025,Mumbai,Kulfi,Dessert,1,140.0
+1254,09-01-2025,Jaipur,Butter Naan,Main,3,180.0
+1254,09-01-2025,Jaipur,Masala Chai,Drink,3,150.0
+1254,09-01-2025,Jaipur,Veg Biryani,Main,3,1020.0
+1254,09-01-2025,Jaipur,Kulfi,Dessert,1,140.0
+1255,28-01-2025,Pune,Gulab Jamun,Dessert,1,120.0
+1256,09-04-2025,Delhi,Masala Chai,Drink,2,100.0
+1256,09-04-2025,Delhi,Butter Naan,Main,2,120.0
+1256,09-04-2025,Delhi,Veg Soup,Starter,2,300.0
+1256,09-04-2025,Delhi,Paneer Tikka,Starter,3,780.0
+1257,18-02-2025,Delhi,Masala Chai,Drink,1,50.0
+1257,18-02-2025,Delhi,Veg Biryani,Main,3,1020.0
+1258,19-06-2025,Mumbai,Dal Makhani,Main,2,640.0
+1258,19-06-2025,Mumbai,Gulab Jamun,Dessert,1,120.0
+1259,10-04-2025,Delhi,Veg Soup,Starter,1,150.0
+1259,10-04-2025,Delhi,Paneer Tikka,Starter,1,260.0
+1259,10-04-2025,Delhi,Kulfi,Dessert,2,280.0
+1260,23-02-2025,Mumbai,Dal Makhani,Main,2,640.0
+1260,23-02-2025,Mumbai,Gulab Jamun,Dessert,1,120.0
+1260,23-02-2025,Mumbai,Masala Chai,Drink,2,100.0
+1261,12-04-2025,Delhi,Paneer Tikka,Starter,1,260.0
+1261,12-04-2025,Delhi,Butter Naan,Main,1,60.0
+1262,13-02-2025,Jaipur,Dal Makhani,Main,1,320.0
+1263,28-04-2025,Jaipur,Gulab Jamun,Dessert,1,120.0
+1264,02-06-2025,Jaipur,Butter Naan,Main,3,180.0
+1264,02-06-2025,Jaipur,Dal Makhani,Main,3,960.0
+1265,20-06-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1265,20-06-2025,Mumbai,Veg Soup,Starter,1,150.0
+1266,24-02-2025,Delhi,Kulfi,Dessert,2,280.0
+1266,24-02-2025,Delhi,Dal Makhani,Main,2,640.0
+1266,24-02-2025,Delhi,Gulab Jamun,Dessert,3,360.0
+1266,24-02-2025,Delhi,Lassi,Drink,1,90.0
+1267,14-04-2025,Delhi,Paneer Tikka,Starter,2,520.0
+1267,14-04-2025,Delhi,Kulfi,Dessert,3,420.0
+1268,18-05-2025,Mumbai,Veg Soup,Starter,1,150.0
+1269,06-03-2025,Delhi,Veg Soup,Starter,3,450.0
+1269,06-03-2025,Delhi,Gulab Jamun,Dessert,3,360.0
+1269,06-03-2025,Delhi,Lassi,Drink,1,90.0
+1270,22-02-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1270,22-02-2025,Jaipur,Butter Naan,Main,2,120.0
+1271,23-01-2025,Jaipur,Butter Naan,Main,2,120.0
+1271,23-01-2025,Jaipur,Lassi,Drink,1,90.0
+1271,23-01-2025,Jaipur,Kulfi,Dessert,1,140.0
+1271,23-01-2025,Jaipur,Veg Biryani,Main,2,680.0
+1272,23-02-2025,Pune,Dal Makhani,Main,3,960.0
+1272,23-02-2025,Pune,Paneer Tikka,Starter,3,780.0
+1273,01-03-2025,Pune,Butter Naan,Main,1,60.0
+1273,01-03-2025,Pune,Paneer Tikka,Starter,3,780.0
+1273,01-03-2025,Pune,Gulab Jamun,Dessert,1,120.0
+1274,22-06-2025,Pune,Veg Biryani,Main,3,1020.0
+1274,22-06-2025,Pune,Gulab Jamun,Dessert,1,120.0
+1275,13-03-2025,Mumbai,Kulfi,Dessert,3,420.0
+1275,13-03-2025,Mumbai,Veg Soup,Starter,1,150.0
+1276,19-02-2025,Mumbai,Veg Biryani,Main,1,340.0
+1277,25-03-2025,Delhi,Veg Biryani,Main,1,340.0
+1277,25-03-2025,Delhi,Lassi,Drink,1,90.0
+1278,13-02-2025,Mumbai,Veg Biryani,Main,2,680.0
+1278,13-02-2025,Mumbai,Kulfi,Dessert,2,280.0
+1279,12-03-2025,Jaipur,Gulab Jamun,Dessert,1,120.0
+1279,12-03-2025,Jaipur,Masala Chai,Drink,2,100.0
+1279,12-03-2025,Jaipur,Paneer Tikka,Starter,2,520.0
+1279,12-03-2025,Jaipur,Dal Makhani,Main,1,320.0
+1280,28-05-2025,Mumbai,Butter Naan,Main,1,60.0
+1280,28-05-2025,Mumbai,Veg Soup,Starter,1,150.0
+1281,10-01-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1281,10-01-2025,Mumbai,Masala Chai,Drink,1,50.0
+1281,10-01-2025,Mumbai,Paneer Tikka,Starter,1,260.0
+1281,10-01-2025,Mumbai,Veg Biryani,Main,2,680.0
+1282,29-06-2025,Pune,Veg Soup,Starter,2,300.0
+1282,29-06-2025,Pune,Gulab Jamun,Dessert,2,240.0
+1282,29-06-2025,Pune,Kulfi,Dessert,1,140.0
+1282,29-06-2025,Pune,Paneer Tikka,Starter,3,780.0
+1283,05-04-2025,Jaipur,Veg Soup,Starter,1,150.0
+1283,05-04-2025,Jaipur,Butter Naan,Main,3,180.0
+1283,05-04-2025,Jaipur,Gulab Jamun,Dessert,3,360.0
+1283,05-04-2025,Jaipur,Dal Makhani,Main,1,320.0
+1284,26-03-2025,Pune,Kulfi,Dessert,1,140.0
+1284,26-03-2025,Pune,Masala Chai,Drink,3,150.0
+1285,16-06-2025,Jaipur,Butter Naan,Main,3,180.0
+1285,16-06-2025,Jaipur,Veg Soup,Starter,1,150.0
+1285,16-06-2025,Jaipur,Veg Biryani,Main,1,340.0
+1286,21-01-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1286,21-01-2025,Mumbai,Paneer Tikka,Starter,2,520.0
+1287,06-02-2025,Mumbai,Dal Makhani,Main,1,320.0
+1287,06-02-2025,Mumbai,Paneer Tikka,Starter,3,780.0
+1287,06-02-2025,Mumbai,Butter Naan,Main,3,180.0
+1287,06-02-2025,Mumbai,Veg Soup,Starter,1,150.0
+1288,26-01-2025,Pune,Veg Soup,Starter,1,150.0
+1288,26-01-2025,Pune,Kulfi,Dessert,2,280.0
+1289,16-05-2025,Jaipur,Gulab Jamun,Dessert,3,360.0
+1290,12-06-2025,Mumbai,Kulfi,Dessert,3,420.0
+1290,12-06-2025,Mumbai,Veg Soup,Starter,2,300.0
+1290,12-06-2025,Mumbai,Paneer Tikka,Starter,2,520.0
+1290,12-06-2025,Mumbai,Gulab Jamun,Dessert,1,120.0
+1291,17-03-2025,Mumbai,Masala Chai,Drink,3,150.0
+1292,18-04-2025,Pune,Gulab Jamun,Dessert,3,360.0
+1293,01-02-2025,Jaipur,Paneer Tikka,Starter,3,780.0
+1293,01-02-2025,Jaipur,Gulab Jamun,Dessert,3,360.0
+1294,12-04-2025,Mumbai,Veg Soup,Starter,3,450.0
+1294,12-04-2025,Mumbai,Butter Naan,Main,1,60.0
+1294,12-04-2025,Mumbai,Kulfi,Dessert,1,140.0
+1294,12-04-2025,Mumbai,Dal Makhani,Main,3,960.0
+1295,01-05-2025,Jaipur,Paneer Tikka,Starter,1,260.0
+1295,01-05-2025,Jaipur,Lassi,Drink,1,90.0
+1295,01-05-2025,Jaipur,Butter Naan,Main,3,180.0
+1295,01-05-2025,Jaipur,Veg Biryani,Main,3,1020.0
+1296,25-01-2025,Mumbai,Lassi,Drink,1,90.0
+1296,25-01-2025,Mumbai,Dal Makhani,Main,1,320.0
+1297,10-02-2025,Jaipur,Paneer Tikka,Starter,3,780.0
+1298,18-02-2025,Mumbai,Paneer Tikka,Starter,1,260.0
+1298,18-02-2025,Mumbai,Kulfi,Dessert,2,280.0
+1299,22-05-2025,Delhi,Lassi,Drink,3,270.0
+1300,09-06-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1300,09-06-2025,Mumbai,Dal Makhani,Main,2,640.0
+1300,09-06-2025,Mumbai,Veg Biryani,Main,3,1020.0
+1301,02-01-2025,Jaipur,Butter Naan,Main,1,60.0
+1301,02-01-2025,Jaipur,Dal Makhani,Main,1,320.0
+1301,02-01-2025,Jaipur,Lassi,Drink,2,180.0
+1301,02-01-2025,Jaipur,Kulfi,Dessert,2,280.0
+1302,15-04-2025,Jaipur,Veg Soup,Starter,2,300.0
+1302,15-04-2025,Jaipur,Paneer Tikka,Starter,2,520.0
+1303,12-06-2025,Jaipur,Kulfi,Dessert,1,140.0
+1304,11-05-2025,Jaipur,Kulfi,Dessert,1,140.0
+1304,11-05-2025,Jaipur,Dal Makhani,Main,3,960.0
+1304,11-05-2025,Jaipur,Gulab Jamun,Dessert,3,360.0
+1305,29-05-2025,Delhi,Butter Naan,Main,3,180.0
+1305,29-05-2025,Delhi,Masala Chai,Drink,1,50.0
+1305,29-05-2025,Delhi,Gulab Jamun,Dessert,3,360.0
+1305,29-05-2025,Delhi,Veg Soup,Starter,2,300.0
+1306,08-05-2025,Jaipur,Paneer Tikka,Starter,1,260.0
+1306,08-05-2025,Jaipur,Masala Chai,Drink,3,150.0
+1306,08-05-2025,Jaipur,Veg Soup,Starter,3,450.0
+1307,26-01-2025,Delhi,Paneer Tikka,Starter,1,260.0
+1307,26-01-2025,Delhi,Kulfi,Dessert,2,280.0
+1307,26-01-2025,Delhi,Gulab Jamun,Dessert,2,240.0
+1307,26-01-2025,Delhi,Dal Makhani,Main,3,960.0
+1308,01-05-2025,Jaipur,Paneer Tikka,Starter,2,520.0
+1308,01-05-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1308,01-05-2025,Jaipur,Kulfi,Dessert,2,280.0
+1308,01-05-2025,Jaipur,Butter Naan,Main,3,180.0
+1309,26-03-2025,Mumbai,Dal Makhani,Main,3,960.0
+1309,26-03-2025,Mumbai,Lassi,Drink,2,180.0
+1310,01-02-2025,Jaipur,Paneer Tikka,Starter,2,520.0
+1310,01-02-2025,Jaipur,Masala Chai,Drink,3,150.0
+1310,01-02-2025,Jaipur,Gulab Jamun,Dessert,1,120.0
+1310,01-02-2025,Jaipur,Kulfi,Dessert,3,420.0
+1311,04-02-2025,Mumbai,Paneer Tikka,Starter,1,260.0
+1311,04-02-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1311,04-02-2025,Mumbai,Kulfi,Dessert,2,280.0
+1311,04-02-2025,Mumbai,Butter Naan,Main,2,120.0
+1312,31-01-2025,Mumbai,Veg Biryani,Main,1,340.0
+1313,02-02-2025,Delhi,Veg Soup,Starter,1,150.0
+1314,30-06-2025,Delhi,Gulab Jamun,Dessert,1,120.0
+1314,30-06-2025,Delhi,Paneer Tikka,Starter,1,260.0
+1314,30-06-2025,Delhi,Butter Naan,Main,2,120.0
+1314,30-06-2025,Delhi,Masala Chai,Drink,2,100.0
+1315,14-06-2025,Mumbai,Masala Chai,Drink,3,150.0
+1315,14-06-2025,Mumbai,Veg Soup,Starter,2,300.0
+1315,14-06-2025,Mumbai,Gulab Jamun,Dessert,2,240.0
+1315,14-06-2025,Mumbai,Kulfi,Dessert,2,280.0
+1316,24-02-2025,Pune,Paneer Tikka,Starter,2,520.0
+1316,24-02-2025,Pune,Gulab Jamun,Dessert,3,360.0
+1317,01-04-2025,Delhi,Gulab Jamun,Dessert,1,120.0
+1317,01-04-2025,Delhi,Paneer Tikka,Starter,2,520.0
+1317,01-04-2025,Delhi,Veg Biryani,Main,3,1020.0
+1317,01-04-2025,Delhi,Veg Soup,Starter,2,300.0
+1318,09-02-2025,Delhi,Lassi,Drink,3,270.0
+1318,09-02-2025,Delhi,Veg Biryani,Main,3,1020.0
+1318,09-02-2025,Delhi,Paneer Tikka,Starter,2,520.0
+1319,18-06-2025,Pune,Veg Biryani,Main,3,1020.0
+1319,18-06-2025,Pune,Gulab Jamun,Dessert,3,360.0
+1319,18-06-2025,Pune,Lassi,Drink,3,270.0
+1319,18-06-2025,Pune,Kulfi,Dessert,1,140.0
+1320,13-01-2025,Delhi,Butter Naan,Main,3,180.0
+1320,13-01-2025,Delhi,Kulfi,Dessert,2,280.0
+1320,13-01-2025,Delhi,Masala Chai,Drink,2,100.0
+1320,13-01-2025,Delhi,Paneer Tikka,Starter,1,260.0
+1321,16-01-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1321,16-01-2025,Mumbai,Masala Chai,Drink,2,100.0
+1322,01-03-2025,Mumbai,Veg Soup,Starter,1,150.0
+1322,01-03-2025,Mumbai,Gulab Jamun,Dessert,1,120.0
+1323,19-06-2025,Pune,Dal Makhani,Main,1,320.0
+1323,19-06-2025,Pune,Veg Biryani,Main,1,340.0
+1323,19-06-2025,Pune,Butter Naan,Main,3,180.0
+1324,13-05-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1324,13-05-2025,Mumbai,Masala Chai,Drink,3,150.0
+1325,06-03-2025,Mumbai,Lassi,Drink,1,90.0
+1326,18-06-2025,Jaipur,Masala Chai,Drink,1,50.0
+1326,18-06-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1327,16-03-2025,Pune,Butter Naan,Main,1,60.0
+1327,16-03-2025,Pune,Veg Biryani,Main,2,680.0
+1327,16-03-2025,Pune,Kulfi,Dessert,1,140.0
+1328,06-06-2025,Delhi,Veg Biryani,Main,3,1020.0
+1329,02-04-2025,Mumbai,Kulfi,Dessert,2,280.0
+1329,02-04-2025,Mumbai,Masala Chai,Drink,2,100.0
+1329,02-04-2025,Mumbai,Veg Soup,Starter,2,300.0
+1329,02-04-2025,Mumbai,Butter Naan,Main,2,120.0
+1330,26-01-2025,Pune,Paneer Tikka,Starter,3,780.0
+1330,26-01-2025,Pune,Lassi,Drink,1,90.0
+1331,17-01-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1331,17-01-2025,Mumbai,Kulfi,Dessert,1,140.0
+1332,10-03-2025,Pune,Lassi,Drink,2,180.0
+1332,10-03-2025,Pune,Kulfi,Dessert,3,420.0
+1332,10-03-2025,Pune,Veg Soup,Starter,2,300.0
+1332,10-03-2025,Pune,Dal Makhani,Main,1,320.0
+1333,02-04-2025,Jaipur,Veg Soup,Starter,2,300.0
+1333,02-04-2025,Jaipur,Dal Makhani,Main,2,640.0
+1334,20-02-2025,Jaipur,Lassi,Drink,2,180.0
+1334,20-02-2025,Jaipur,Masala Chai,Drink,1,50.0
+1334,20-02-2025,Jaipur,Veg Biryani,Main,2,680.0
+1334,20-02-2025,Jaipur,Veg Soup,Starter,1,150.0
+1335,23-01-2025,Mumbai,Masala Chai,Drink,3,150.0
+1335,23-01-2025,Mumbai,Kulfi,Dessert,2,280.0
+1335,23-01-2025,Mumbai,Lassi,Drink,3,270.0
+1335,23-01-2025,Mumbai,Butter Naan,Main,3,180.0
+1336,13-02-2025,Jaipur,Paneer Tikka,Starter,1,260.0
+1337,13-01-2025,Mumbai,Dal Makhani,Main,2,640.0
+1337,13-01-2025,Mumbai,Kulfi,Dessert,3,420.0
+1337,13-01-2025,Mumbai,Veg Soup,Starter,2,300.0
+1337,13-01-2025,Mumbai,Lassi,Drink,1,90.0
+1338,19-03-2025,Jaipur,Paneer Tikka,Starter,2,520.0
+1339,28-01-2025,Jaipur,Paneer Tikka,Starter,1,260.0
+1339,28-01-2025,Jaipur,Veg Biryani,Main,3,1020.0
+1340,19-03-2025,Pune,Veg Soup,Starter,2,300.0
+1340,19-03-2025,Pune,Butter Naan,Main,3,180.0
+1340,19-03-2025,Pune,Lassi,Drink,2,180.0
+1340,19-03-2025,Pune,Paneer Tikka,Starter,3,780.0
+1341,20-06-2025,Mumbai,Paneer Tikka,Starter,1,260.0
+1341,20-06-2025,Mumbai,Lassi,Drink,1,90.0
+1341,20-06-2025,Mumbai,Veg Biryani,Main,2,680.0
+1341,20-06-2025,Mumbai,Butter Naan,Main,1,60.0
+1342,26-04-2025,Jaipur,Kulfi,Dessert,3,420.0
+1342,26-04-2025,Jaipur,Masala Chai,Drink,1,50.0
+1342,26-04-2025,Jaipur,Lassi,Drink,3,270.0
+1343,07-02-2025,Mumbai,Veg Biryani,Main,1,340.0
+1343,07-02-2025,Mumbai,Masala Chai,Drink,1,50.0
+1344,15-01-2025,Mumbai,Veg Soup,Starter,3,450.0
+1344,15-01-2025,Mumbai,Veg Biryani,Main,3,1020.0
+1344,15-01-2025,Mumbai,Masala Chai,Drink,1,50.0
+1345,25-04-2025,Jaipur,Dal Makhani,Main,1,320.0
+1345,25-04-2025,Jaipur,Masala Chai,Drink,3,150.0
+1345,25-04-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1346,18-03-2025,Jaipur,Butter Naan,Main,3,180.0
+1347,09-06-2025,Pune,Lassi,Drink,3,270.0
+1348,14-05-2025,Pune,Veg Soup,Starter,2,300.0
+1349,12-03-2025,Mumbai,Masala Chai,Drink,1,50.0
+1350,18-04-2025,Pune,Kulfi,Dessert,1,140.0
+1350,18-04-2025,Pune,Gulab Jamun,Dessert,2,240.0
+1350,18-04-2025,Pune,Paneer Tikka,Starter,1,260.0
+1351,25-01-2025,Mumbai,Gulab Jamun,Dessert,1,120.0
+1352,24-01-2025,Jaipur,Veg Biryani,Main,1,340.0
+1352,24-01-2025,Jaipur,Masala Chai,Drink,3,150.0
+1352,24-01-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1352,24-01-2025,Jaipur,Butter Naan,Main,3,180.0
+1353,28-03-2025,Delhi,Butter Naan,Main,1,60.0
+1353,28-03-2025,Delhi,Dal Makhani,Main,1,320.0
+1353,28-03-2025,Delhi,Gulab Jamun,Dessert,2,240.0
+1353,28-03-2025,Delhi,Paneer Tikka,Starter,1,260.0
+1354,03-01-2025,Mumbai,Kulfi,Dessert,3,420.0
+1355,02-02-2025,Jaipur,Dal Makhani,Main,1,320.0
+1356,14-03-2025,Jaipur,Veg Biryani,Main,2,680.0
+1356,14-03-2025,Jaipur,Lassi,Drink,2,180.0
+1356,14-03-2025,Jaipur,Gulab Jamun,Dessert,3,360.0
+1357,24-03-2025,Delhi,Kulfi,Dessert,2,280.0
+1357,24-03-2025,Delhi,Butter Naan,Main,3,180.0
+1358,01-02-2025,Pune,Gulab Jamun,Dessert,2,240.0
+1358,01-02-2025,Pune,Lassi,Drink,2,180.0
+1359,24-02-2025,Delhi,Dal Makhani,Main,2,640.0
+1359,24-02-2025,Delhi,Paneer Tikka,Starter,3,780.0
+1359,24-02-2025,Delhi,Kulfi,Dessert,2,280.0
+1360,24-04-2025,Mumbai,Lassi,Drink,1,90.0
+1360,24-04-2025,Mumbai,Paneer Tikka,Starter,3,780.0
+1360,24-04-2025,Mumbai,Dal Makhani,Main,1,320.0
+1360,24-04-2025,Mumbai,Veg Soup,Starter,2,300.0
+1361,30-04-2025,Pune,Lassi,Drink,2,180.0
+1362,23-02-2025,Delhi,Paneer Tikka,Starter,3,780.0
+1362,23-02-2025,Delhi,Veg Soup,Starter,3,450.0
+1362,23-02-2025,Delhi,Masala Chai,Drink,2,100.0
+1363,13-04-2025,Delhi,Veg Soup,Starter,3,450.0
+1363,13-04-2025,Delhi,Masala Chai,Drink,3,150.0
+1363,13-04-2025,Delhi,Kulfi,Dessert,3,420.0
+1363,13-04-2025,Delhi,Paneer Tikka,Starter,1,260.0
+1364,11-03-2025,Mumbai,Dal Makhani,Main,1,320.0
+1364,11-03-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1365,03-02-2025,Jaipur,Butter Naan,Main,1,60.0
+1365,03-02-2025,Jaipur,Veg Soup,Starter,2,300.0
+1365,03-02-2025,Jaipur,Masala Chai,Drink,1,50.0
+1365,03-02-2025,Jaipur,Kulfi,Dessert,3,420.0
+1366,01-01-2025,Jaipur,Butter Naan,Main,1,60.0
+1366,01-01-2025,Jaipur,Masala Chai,Drink,3,150.0
+1366,01-01-2025,Jaipur,Veg Soup,Starter,1,150.0
+1367,25-02-2025,Jaipur,Kulfi,Dessert,2,280.0
+1368,28-02-2025,Jaipur,Masala Chai,Drink,2,100.0
+1368,28-02-2025,Jaipur,Kulfi,Dessert,1,140.0
+1368,28-02-2025,Jaipur,Veg Biryani,Main,1,340.0
+1368,28-02-2025,Jaipur,Paneer Tikka,Starter,2,520.0
+1369,05-06-2025,Jaipur,Lassi,Drink,3,270.0
+1369,05-06-2025,Jaipur,Gulab Jamun,Dessert,1,120.0
+1369,05-06-2025,Jaipur,Veg Soup,Starter,2,300.0
+1370,25-03-2025,Jaipur,Kulfi,Dessert,2,280.0
+1371,07-05-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1372,21-03-2025,Delhi,Veg Biryani,Main,2,680.0
+1372,21-03-2025,Delhi,Kulfi,Dessert,3,420.0
+1373,29-05-2025,Delhi,Lassi,Drink,2,180.0
+1373,29-05-2025,Delhi,Gulab Jamun,Dessert,2,240.0
+1373,29-05-2025,Delhi,Dal Makhani,Main,3,960.0
+1373,29-05-2025,Delhi,Veg Biryani,Main,2,680.0
+1374,05-01-2025,Pune,Dal Makhani,Main,1,320.0
+1374,05-01-2025,Pune,Masala Chai,Drink,1,50.0
+1374,05-01-2025,Pune,Veg Biryani,Main,2,680.0
+1374,05-01-2025,Pune,Gulab Jamun,Dessert,3,360.0
+1375,04-02-2025,Delhi,Lassi,Drink,3,270.0
+1375,04-02-2025,Delhi,Gulab Jamun,Dessert,3,360.0
+1375,04-02-2025,Delhi,Veg Soup,Starter,3,450.0
+1376,09-04-2025,Mumbai,Masala Chai,Drink,1,50.0
+1376,09-04-2025,Mumbai,Kulfi,Dessert,3,420.0
+1377,04-04-2025,Jaipur,Butter Naan,Main,2,120.0
+1377,04-04-2025,Jaipur,Lassi,Drink,3,270.0
+1377,04-04-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1377,04-04-2025,Jaipur,Kulfi,Dessert,3,420.0
+1378,03-02-2025,Delhi,Dal Makhani,Main,1,320.0
+1378,03-02-2025,Delhi,Gulab Jamun,Dessert,2,240.0
+1379,14-06-2025,Pune,Paneer Tikka,Starter,3,780.0
+1380,10-04-2025,Delhi,Veg Biryani,Main,2,680.0
+1381,29-03-2025,Delhi,Masala Chai,Drink,1,50.0
+1381,29-03-2025,Delhi,Veg Biryani,Main,1,340.0
+1381,29-03-2025,Delhi,Paneer Tikka,Starter,3,780.0
+1381,29-03-2025,Delhi,Butter Naan,Main,3,180.0
+1382,26-04-2025,Delhi,Paneer Tikka,Starter,2,520.0
+1383,26-02-2025,Jaipur,Paneer Tikka,Starter,2,520.0
+1384,26-05-2025,Delhi,Butter Naan,Main,3,180.0
+1384,26-05-2025,Delhi,Dal Makhani,Main,1,320.0
+1385,22-03-2025,Mumbai,Paneer Tikka,Starter,2,520.0
+1385,22-03-2025,Mumbai,Masala Chai,Drink,3,150.0
+1385,22-03-2025,Mumbai,Lassi,Drink,3,270.0
+1386,07-01-2025,Delhi,Dal Makhani,Main,1,320.0
+1386,07-01-2025,Delhi,Paneer Tikka,Starter,3,780.0
+1387,27-05-2025,Jaipur,Lassi,Drink,1,90.0
+1387,27-05-2025,Jaipur,Veg Soup,Starter,3,450.0
+1388,22-02-2025,Jaipur,Kulfi,Dessert,3,420.0
+1388,22-02-2025,Jaipur,Veg Biryani,Main,3,1020.0
+1388,22-02-2025,Jaipur,Lassi,Drink,2,180.0
+1388,22-02-2025,Jaipur,Paneer Tikka,Starter,2,520.0
+1389,24-01-2025,Delhi,Gulab Jamun,Dessert,2,240.0
+1389,24-01-2025,Delhi,Paneer Tikka,Starter,3,780.0
+1389,24-01-2025,Delhi,Butter Naan,Main,1,60.0
+1389,24-01-2025,Delhi,Veg Biryani,Main,1,340.0
+1390,10-04-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1390,10-04-2025,Mumbai,Masala Chai,Drink,2,100.0
+1390,10-04-2025,Mumbai,Kulfi,Dessert,1,140.0
+1390,10-04-2025,Mumbai,Dal Makhani,Main,2,640.0
+1391,18-02-2025,Pune,Paneer Tikka,Starter,2,520.0
+1391,18-02-2025,Pune,Veg Biryani,Main,1,340.0
+1391,18-02-2025,Pune,Dal Makhani,Main,3,960.0
+1391,18-02-2025,Pune,Veg Soup,Starter,1,150.0
+1392,10-04-2025,Mumbai,Masala Chai,Drink,1,50.0
+1392,10-04-2025,Mumbai,Veg Biryani,Main,3,1020.0
+1392,10-04-2025,Mumbai,Veg Soup,Starter,1,150.0
+1393,18-06-2025,Pune,Gulab Jamun,Dessert,3,360.0
+1393,18-06-2025,Pune,Lassi,Drink,3,270.0
+1393,18-06-2025,Pune,Masala Chai,Drink,1,50.0
+1393,18-06-2025,Pune,Veg Soup,Starter,2,300.0
+1394,05-06-2025,Pune,Veg Biryani,Main,3,1020.0
+1395,15-06-2025,Mumbai,Veg Soup,Starter,1,150.0
+1395,15-06-2025,Mumbai,Masala Chai,Drink,1,50.0
+1395,15-06-2025,Mumbai,Lassi,Drink,1,90.0
+1395,15-06-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1396,12-05-2025,Jaipur,Masala Chai,Drink,1,50.0
+1397,01-02-2025,Pune,Lassi,Drink,1,90.0
+1397,01-02-2025,Pune,Masala Chai,Drink,1,50.0
+1397,01-02-2025,Pune,Butter Naan,Main,3,180.0
+1397,01-02-2025,Pune,Veg Biryani,Main,3,1020.0
+1398,08-03-2025,Delhi,Gulab Jamun,Dessert,3,360.0
+1398,08-03-2025,Delhi,Lassi,Drink,3,270.0
+1398,08-03-2025,Delhi,Veg Biryani,Main,2,680.0
+1399,11-01-2025,Delhi,Gulab Jamun,Dessert,3,360.0
+1399,11-01-2025,Delhi,Masala Chai,Drink,1,50.0
+1400,11-06-2025,Jaipur,Kulfi,Dessert,1,140.0
+1401,05-05-2025,Mumbai,Paneer Tikka,Starter,1,260.0
+1402,06-02-2025,Mumbai,Paneer Tikka,Starter,2,520.0
+1402,06-02-2025,Mumbai,Gulab Jamun,Dessert,1,120.0
+1403,30-05-2025,Pune,Gulab Jamun,Dessert,2,240.0
+1403,30-05-2025,Pune,Masala Chai,Drink,3,150.0
+1404,28-06-2025,Delhi,Lassi,Drink,1,90.0
+1404,28-06-2025,Delhi,Kulfi,Dessert,3,420.0
+1405,14-06-2025,Delhi,Kulfi,Dessert,1,140.0
+1405,14-06-2025,Delhi,Lassi,Drink,1,90.0
+1405,14-06-2025,Delhi,Butter Naan,Main,1,60.0
+1406,07-02-2025,Mumbai,Veg Biryani,Main,2,680.0
+1407,11-05-2025,Delhi,Dal Makhani,Main,3,960.0
+1407,11-05-2025,Delhi,Gulab Jamun,Dessert,3,360.0
+1407,11-05-2025,Delhi,Paneer Tikka,Starter,2,520.0
+1407,11-05-2025,Delhi,Kulfi,Dessert,2,280.0
+1408,29-04-2025,Mumbai,Butter Naan,Main,3,180.0
+1408,29-04-2025,Mumbai,Dal Makhani,Main,2,640.0
+1408,29-04-2025,Mumbai,Kulfi,Dessert,1,140.0
+1408,29-04-2025,Mumbai,Lassi,Drink,1,90.0
+1409,09-03-2025,Delhi,Masala Chai,Drink,3,150.0
+1409,09-03-2025,Delhi,Kulfi,Dessert,2,280.0
+1409,09-03-2025,Delhi,Lassi,Drink,2,180.0
+1409,09-03-2025,Delhi,Gulab Jamun,Dessert,3,360.0
+1410,28-01-2025,Delhi,Lassi,Drink,2,180.0
+1410,28-01-2025,Delhi,Veg Biryani,Main,2,680.0
+1410,28-01-2025,Delhi,Masala Chai,Drink,2,100.0
+1411,04-02-2025,Pune,Paneer Tikka,Starter,2,520.0
+1411,04-02-2025,Pune,Kulfi,Dessert,1,140.0
+1411,04-02-2025,Pune,Veg Soup,Starter,3,450.0
+1412,01-02-2025,Delhi,Paneer Tikka,Starter,3,780.0
+1412,01-02-2025,Delhi,Gulab Jamun,Dessert,2,240.0
+1412,01-02-2025,Delhi,Butter Naan,Main,2,120.0
+1412,01-02-2025,Delhi,Dal Makhani,Main,2,640.0
+1413,03-06-2025,Jaipur,Dal Makhani,Main,1,320.0
+1414,06-04-2025,Pune,Lassi,Drink,2,180.0
+1415,15-03-2025,Pune,Dal Makhani,Main,3,960.0
+1416,12-04-2025,Jaipur,Dal Makhani,Main,1,320.0
+1416,12-04-2025,Jaipur,Masala Chai,Drink,2,100.0
+1417,19-03-2025,Delhi,Veg Biryani,Main,1,340.0
+1417,19-03-2025,Delhi,Veg Soup,Starter,2,300.0
+1417,19-03-2025,Delhi,Kulfi,Dessert,2,280.0
+1418,18-05-2025,Jaipur,Kulfi,Dessert,3,420.0
+1418,18-05-2025,Jaipur,Dal Makhani,Main,2,640.0
+1418,18-05-2025,Jaipur,Masala Chai,Drink,3,150.0
+1418,18-05-2025,Jaipur,Veg Biryani,Main,2,680.0
+1419,29-06-2025,Jaipur,Lassi,Drink,3,270.0
+1419,29-06-2025,Jaipur,Gulab Jamun,Dessert,1,120.0
+1419,29-06-2025,Jaipur,Veg Biryani,Main,3,1020.0
+1419,29-06-2025,Jaipur,Butter Naan,Main,3,180.0
+1420,08-02-2025,Jaipur,Lassi,Drink,2,180.0
+1420,08-02-2025,Jaipur,Veg Soup,Starter,1,150.0
+1420,08-02-2025,Jaipur,Masala Chai,Drink,2,100.0
+1420,08-02-2025,Jaipur,Veg Biryani,Main,3,1020.0
+1421,13-04-2025,Pune,Veg Soup,Starter,1,150.0
+1421,13-04-2025,Pune,Veg Biryani,Main,1,340.0
+1422,21-03-2025,Pune,Gulab Jamun,Dessert,1,120.0
+1422,21-03-2025,Pune,Veg Soup,Starter,3,450.0
+1423,25-04-2025,Delhi,Masala Chai,Drink,2,100.0
+1423,25-04-2025,Delhi,Veg Soup,Starter,2,300.0
+1423,25-04-2025,Delhi,Paneer Tikka,Starter,3,780.0
+1423,25-04-2025,Delhi,Kulfi,Dessert,3,420.0
+1424,08-01-2025,Delhi,Paneer Tikka,Starter,1,260.0
+1425,26-04-2025,Delhi,Butter Naan,Main,1,60.0
+1425,26-04-2025,Delhi,Gulab Jamun,Dessert,2,240.0
+1426,25-02-2025,Delhi,Dal Makhani,Main,2,640.0
+1426,25-02-2025,Delhi,Lassi,Drink,1,90.0
+1426,25-02-2025,Delhi,Masala Chai,Drink,3,150.0
+1426,25-02-2025,Delhi,Veg Biryani,Main,2,680.0
+1427,14-02-2025,Jaipur,Butter Naan,Main,1,60.0
+1427,14-02-2025,Jaipur,Lassi,Drink,1,90.0
+1428,23-01-2025,Pune,Kulfi,Dessert,2,280.0
+1428,23-01-2025,Pune,Gulab Jamun,Dessert,2,240.0
+1429,17-06-2025,Delhi,Butter Naan,Main,2,120.0
+1429,17-06-2025,Delhi,Dal Makhani,Main,1,320.0
+1429,17-06-2025,Delhi,Gulab Jamun,Dessert,2,240.0
+1429,17-06-2025,Delhi,Lassi,Drink,1,90.0
+1430,28-02-2025,Mumbai,Gulab Jamun,Dessert,2,240.0
+1430,28-02-2025,Mumbai,Kulfi,Dessert,3,420.0
+1430,28-02-2025,Mumbai,Butter Naan,Main,3,180.0
+1431,02-06-2025,Jaipur,Paneer Tikka,Starter,3,780.0
+1431,02-06-2025,Jaipur,Veg Biryani,Main,2,680.0
+1431,02-06-2025,Jaipur,Dal Makhani,Main,2,640.0
+1432,26-06-2025,Delhi,Paneer Tikka,Starter,2,520.0
+1432,26-06-2025,Delhi,Kulfi,Dessert,1,140.0
+1432,26-06-2025,Delhi,Dal Makhani,Main,2,640.0
+1433,27-06-2025,Pune,Dal Makhani,Main,3,960.0
+1434,22-04-2025,Pune,Lassi,Drink,2,180.0
+1434,22-04-2025,Pune,Veg Biryani,Main,2,680.0
+1435,31-01-2025,Delhi,Lassi,Drink,2,180.0
+1435,31-01-2025,Delhi,Butter Naan,Main,1,60.0
+1435,31-01-2025,Delhi,Kulfi,Dessert,1,140.0
+1436,28-04-2025,Jaipur,Butter Naan,Main,3,180.0
+1436,28-04-2025,Jaipur,Dal Makhani,Main,2,640.0
+1436,28-04-2025,Jaipur,Masala Chai,Drink,3,150.0
+1436,28-04-2025,Jaipur,Paneer Tikka,Starter,1,260.0
+1437,17-03-2025,Jaipur,Paneer Tikka,Starter,3,780.0
+1437,17-03-2025,Jaipur,Veg Soup,Starter,3,450.0
+1438,17-02-2025,Pune,Lassi,Drink,1,90.0
+1438,17-02-2025,Pune,Dal Makhani,Main,2,640.0
+1438,17-02-2025,Pune,Butter Naan,Main,2,120.0
+1439,27-05-2025,Jaipur,Butter Naan,Main,1,60.0
+1439,27-05-2025,Jaipur,Veg Biryani,Main,2,680.0
+1439,27-05-2025,Jaipur,Veg Soup,Starter,2,300.0
+1439,27-05-2025,Jaipur,Kulfi,Dessert,2,280.0
+1440,05-05-2025,Jaipur,Kulfi,Dessert,2,280.0
+1440,05-05-2025,Jaipur,Lassi,Drink,2,180.0
+1440,05-05-2025,Jaipur,Masala Chai,Drink,3,150.0
+1441,02-04-2025,Delhi,Paneer Tikka,Starter,1,260.0
+1441,02-04-2025,Delhi,Kulfi,Dessert,3,420.0
+1442,05-01-2025,Mumbai,Dal Makhani,Main,1,320.0
+1442,05-01-2025,Mumbai,Kulfi,Dessert,3,420.0
+1443,24-06-2025,Jaipur,Veg Biryani,Main,2,680.0
+1443,24-06-2025,Jaipur,Kulfi,Dessert,3,420.0
+1443,24-06-2025,Jaipur,Veg Soup,Starter,2,300.0
+1443,24-06-2025,Jaipur,Paneer Tikka,Starter,3,780.0
+1444,23-04-2025,Jaipur,Lassi,Drink,3,270.0
+1444,23-04-2025,Jaipur,Butter Naan,Main,3,180.0
+1444,23-04-2025,Jaipur,Veg Biryani,Main,2,680.0
+1444,23-04-2025,Jaipur,Paneer Tikka,Starter,1,260.0
+1445,11-05-2025,Mumbai,Dal Makhani,Main,2,640.0
+1445,11-05-2025,Mumbai,Kulfi,Dessert,1,140.0
+1446,22-02-2025,Mumbai,Lassi,Drink,3,270.0
+1446,22-02-2025,Mumbai,Masala Chai,Drink,1,50.0
+1447,15-06-2025,Delhi,Butter Naan,Main,3,180.0
+1447,15-06-2025,Delhi,Gulab Jamun,Dessert,1,120.0
+1448,04-06-2025,Mumbai,Veg Soup,Starter,3,450.0
+1449,07-04-2025,Jaipur,Dal Makhani,Main,2,640.0
+1449,07-04-2025,Jaipur,Masala Chai,Drink,1,50.0
+1450,06-06-2025,Delhi,Lassi,Drink,3,270.0
+1451,22-05-2025,Mumbai,Masala Chai,Drink,2,100.0
+1451,22-05-2025,Mumbai,Butter Naan,Main,1,60.0
+1451,22-05-2025,Mumbai,Veg Soup,Starter,2,300.0
+1451,22-05-2025,Mumbai,Kulfi,Dessert,2,280.0
+1452,14-06-2025,Delhi,Gulab Jamun,Dessert,1,120.0
+1452,14-06-2025,Delhi,Kulfi,Dessert,3,420.0
+1452,14-06-2025,Delhi,Veg Soup,Starter,2,300.0
+1452,14-06-2025,Delhi,Butter Naan,Main,1,60.0
+1453,27-03-2025,Jaipur,Veg Biryani,Main,3,1020.0
+1454,16-06-2025,Delhi,Paneer Tikka,Starter,3,780.0
+1454,16-06-2025,Delhi,Gulab Jamun,Dessert,2,240.0
+1455,27-04-2025,Jaipur,Dal Makhani,Main,1,320.0
+1455,27-04-2025,Jaipur,Veg Biryani,Main,3,1020.0
+1455,27-04-2025,Jaipur,Lassi,Drink,2,180.0
+1456,08-03-2025,Delhi,Butter Naan,Main,1,60.0
+1456,08-03-2025,Delhi,Gulab Jamun,Dessert,1,120.0
+1456,08-03-2025,Delhi,Paneer Tikka,Starter,1,260.0
+1457,15-02-2025,Mumbai,Dal Makhani,Main,3,960.0
+1457,15-02-2025,Mumbai,Paneer Tikka,Starter,1,260.0
+1457,15-02-2025,Mumbai,Butter Naan,Main,2,120.0
+1457,15-02-2025,Mumbai,Gulab Jamun,Dessert,2,240.0
+1458,02-06-2025,Delhi,Gulab Jamun,Dessert,3,360.0
+1459,26-01-2025,Pune,Lassi,Drink,1,90.0
+1459,26-01-2025,Pune,Veg Biryani,Main,1,340.0
+1459,26-01-2025,Pune,Paneer Tikka,Starter,2,520.0
+1459,26-01-2025,Pune,Masala Chai,Drink,3,150.0
+1460,08-04-2025,Pune,Paneer Tikka,Starter,3,780.0
+1460,08-04-2025,Pune,Gulab Jamun,Dessert,3,360.0
+1461,12-04-2025,Mumbai,Lassi,Drink,1,90.0
+1462,18-04-2025,Mumbai,Dal Makhani,Main,2,640.0
+1462,18-04-2025,Mumbai,Lassi,Drink,1,90.0
+1462,18-04-2025,Mumbai,Veg Soup,Starter,1,150.0
+1463,16-03-2025,Jaipur,Paneer Tikka,Starter,2,520.0
+1463,16-03-2025,Jaipur,Veg Soup,Starter,1,150.0
+1464,15-06-2025,Jaipur,Masala Chai,Drink,3,150.0
+1465,12-05-2025,Jaipur,Veg Biryani,Main,2,680.0
+1466,27-01-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1466,27-01-2025,Jaipur,Masala Chai,Drink,1,50.0
+1467,12-06-2025,Mumbai,Masala Chai,Drink,3,150.0
+1468,04-03-2025,Mumbai,Lassi,Drink,3,270.0
+1469,21-06-2025,Jaipur,Kulfi,Dessert,2,280.0
+1469,21-06-2025,Jaipur,Paneer Tikka,Starter,2,520.0
+1470,21-02-2025,Jaipur,Lassi,Drink,1,90.0
+1470,21-02-2025,Jaipur,Dal Makhani,Main,3,960.0
+1470,21-02-2025,Jaipur,Veg Soup,Starter,3,450.0
+1470,21-02-2025,Jaipur,Kulfi,Dessert,3,420.0
+1471,12-05-2025,Jaipur,Dal Makhani,Main,2,640.0
+1471,12-05-2025,Jaipur,Veg Biryani,Main,3,1020.0
+1471,12-05-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1471,12-05-2025,Jaipur,Kulfi,Dessert,2,280.0
+1472,02-04-2025,Mumbai,Butter Naan,Main,1,60.0
+1472,02-04-2025,Mumbai,Veg Biryani,Main,1,340.0
+1472,02-04-2025,Mumbai,Dal Makhani,Main,2,640.0
+1473,18-03-2025,Pune,Masala Chai,Drink,3,150.0
+1473,18-03-2025,Pune,Veg Biryani,Main,2,680.0
+1473,18-03-2025,Pune,Butter Naan,Main,3,180.0
+1474,20-05-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1474,20-05-2025,Mumbai,Kulfi,Dessert,1,140.0
+1474,20-05-2025,Mumbai,Masala Chai,Drink,3,150.0
+1475,20-02-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1475,20-02-2025,Jaipur,Kulfi,Dessert,3,420.0
+1476,01-06-2025,Pune,Paneer Tikka,Starter,2,520.0
+1476,01-06-2025,Pune,Masala Chai,Drink,3,150.0
+1476,01-06-2025,Pune,Veg Biryani,Main,3,1020.0
+1477,24-02-2025,Mumbai,Veg Biryani,Main,2,680.0
+1477,24-02-2025,Mumbai,Butter Naan,Main,2,120.0
+1477,24-02-2025,Mumbai,Veg Soup,Starter,1,150.0
+1477,24-02-2025,Mumbai,Kulfi,Dessert,2,280.0
+1478,26-04-2025,Pune,Veg Soup,Starter,1,150.0
+1478,26-04-2025,Pune,Lassi,Drink,2,180.0
+1478,26-04-2025,Pune,Veg Biryani,Main,2,680.0
+1478,26-04-2025,Pune,Butter Naan,Main,3,180.0
+1479,16-03-2025,Delhi,Butter Naan,Main,2,120.0
+1480,10-02-2025,Pune,Veg Soup,Starter,1,150.0
+1480,10-02-2025,Pune,Veg Biryani,Main,2,680.0
+1480,10-02-2025,Pune,Dal Makhani,Main,3,960.0
+1480,10-02-2025,Pune,Masala Chai,Drink,1,50.0
+1481,11-05-2025,Jaipur,Gulab Jamun,Dessert,3,360.0
+1481,11-05-2025,Jaipur,Veg Biryani,Main,1,340.0
+1482,27-02-2025,Mumbai,Veg Soup,Starter,3,450.0
+1482,27-02-2025,Mumbai,Kulfi,Dessert,1,140.0
+1482,27-02-2025,Mumbai,Paneer Tikka,Starter,3,780.0
+1482,27-02-2025,Mumbai,Gulab Jamun,Dessert,1,120.0
+1483,20-04-2025,Delhi,Kulfi,Dessert,1,140.0
+1484,16-04-2025,Pune,Butter Naan,Main,2,120.0
+1484,16-04-2025,Pune,Veg Biryani,Main,2,680.0
+1484,16-04-2025,Pune,Paneer Tikka,Starter,3,780.0
+1485,06-03-2025,Jaipur,Kulfi,Dessert,3,420.0
+1485,06-03-2025,Jaipur,Dal Makhani,Main,2,640.0
+1486,13-02-2025,Delhi,Veg Biryani,Main,2,680.0
+1487,24-06-2025,Delhi,Veg Biryani,Main,3,1020.0
+1488,15-02-2025,Mumbai,Paneer Tikka,Starter,3,780.0
+1489,17-04-2025,Pune,Butter Naan,Main,3,180.0
+1490,20-04-2025,Delhi,Gulab Jamun,Dessert,3,360.0
+1490,20-04-2025,Delhi,Lassi,Drink,1,90.0
+1490,20-04-2025,Delhi,Dal Makhani,Main,2,640.0
+1491,09-06-2025,Mumbai,Lassi,Drink,3,270.0
+1491,09-06-2025,Mumbai,Dal Makhani,Main,1,320.0
+1491,09-06-2025,Mumbai,Veg Biryani,Main,1,340.0
+1492,23-02-2025,Mumbai,Paneer Tikka,Starter,1,260.0
+1493,24-06-2025,Jaipur,Kulfi,Dessert,1,140.0
+1493,24-06-2025,Jaipur,Dal Makhani,Main,1,320.0
+1494,28-04-2025,Delhi,Gulab Jamun,Dessert,2,240.0
+1494,28-04-2025,Delhi,Masala Chai,Drink,3,150.0
+1494,28-04-2025,Delhi,Veg Biryani,Main,2,680.0
+1494,28-04-2025,Delhi,Dal Makhani,Main,2,640.0
+1495,12-02-2025,Jaipur,Butter Naan,Main,2,120.0
+1496,29-03-2025,Mumbai,Dal Makhani,Main,3,960.0
+1497,30-04-2025,Delhi,Dal Makhani,Main,2,640.0
+1497,30-04-2025,Delhi,Veg Soup,Starter,3,450.0
+1497,30-04-2025,Delhi,Lassi,Drink,3,270.0
+1498,20-01-2025,Mumbai,Veg Biryani,Main,2,680.0
+1498,20-01-2025,Mumbai,Kulfi,Dessert,1,140.0
+1499,27-02-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1499,27-02-2025,Jaipur,Veg Biryani,Main,2,680.0
+1499,27-02-2025,Jaipur,Masala Chai,Drink,1,50.0
+1500,07-06-2025,Mumbai,Kulfi,Dessert,2,280.0
+1500,07-06-2025,Mumbai,Lassi,Drink,2,180.0
+1501,20-02-2025,Mumbai,Masala Chai,Drink,1,50.0
+1501,20-02-2025,Mumbai,Veg Soup,Starter,3,450.0
+1501,20-02-2025,Mumbai,Kulfi,Dessert,1,140.0
+1502,03-03-2025,Jaipur,Veg Soup,Starter,2,300.0
+1503,03-01-2025,Mumbai,Butter Naan,Main,1,60.0
+1503,03-01-2025,Mumbai,Veg Biryani,Main,2,680.0
+1503,03-01-2025,Mumbai,Paneer Tikka,Starter,2,520.0
+1504,07-05-2025,Jaipur,Dal Makhani,Main,2,640.0
+1505,28-05-2025,Delhi,Paneer Tikka,Starter,1,260.0
+1505,28-05-2025,Delhi,Butter Naan,Main,2,120.0
+1505,28-05-2025,Delhi,Lassi,Drink,2,180.0
+1505,28-05-2025,Delhi,Kulfi,Dessert,2,280.0
+1506,05-01-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1506,05-01-2025,Jaipur,Butter Naan,Main,1,60.0
+1506,05-01-2025,Jaipur,Veg Soup,Starter,3,450.0
+1506,05-01-2025,Jaipur,Kulfi,Dessert,2,280.0
+1507,20-06-2025,Jaipur,Dal Makhani,Main,1,320.0
+1507,20-06-2025,Jaipur,Veg Soup,Starter,2,300.0
+1508,23-06-2025,Mumbai,Gulab Jamun,Dessert,2,240.0
+1508,23-06-2025,Mumbai,Kulfi,Dessert,1,140.0
+1508,23-06-2025,Mumbai,Masala Chai,Drink,1,50.0
+1508,23-06-2025,Mumbai,Veg Soup,Starter,3,450.0
+1509,21-03-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1509,21-03-2025,Jaipur,Veg Biryani,Main,2,680.0
+1509,21-03-2025,Jaipur,Veg Soup,Starter,1,150.0
+1509,21-03-2025,Jaipur,Butter Naan,Main,2,120.0
+1510,21-04-2025,Jaipur,Paneer Tikka,Starter,2,520.0
+1510,21-04-2025,Jaipur,Lassi,Drink,1,90.0
+1510,21-04-2025,Jaipur,Dal Makhani,Main,1,320.0
+1511,30-06-2025,Jaipur,Veg Soup,Starter,1,150.0
+1511,30-06-2025,Jaipur,Kulfi,Dessert,2,280.0
+1511,30-06-2025,Jaipur,Veg Biryani,Main,1,340.0
+1511,30-06-2025,Jaipur,Butter Naan,Main,2,120.0
+1512,12-02-2025,Delhi,Dal Makhani,Main,3,960.0
+1513,02-02-2025,Delhi,Masala Chai,Drink,1,50.0
+1513,02-02-2025,Delhi,Kulfi,Dessert,2,280.0
+1513,02-02-2025,Delhi,Paneer Tikka,Starter,3,780.0
+1513,02-02-2025,Delhi,Veg Biryani,Main,3,1020.0
+1514,17-02-2025,Jaipur,Paneer Tikka,Starter,2,520.0
+1515,26-05-2025,Jaipur,Veg Soup,Starter,1,150.0
+1516,24-06-2025,Mumbai,Lassi,Drink,2,180.0
+1516,24-06-2025,Mumbai,Paneer Tikka,Starter,2,520.0
+1516,24-06-2025,Mumbai,Dal Makhani,Main,2,640.0
+1516,24-06-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1517,12-04-2025,Delhi,Kulfi,Dessert,3,420.0
+1517,12-04-2025,Delhi,Veg Biryani,Main,2,680.0
+1517,12-04-2025,Delhi,Lassi,Drink,1,90.0
+1517,12-04-2025,Delhi,Butter Naan,Main,2,120.0
+1518,06-05-2025,Jaipur,Paneer Tikka,Starter,1,260.0
+1518,06-05-2025,Jaipur,Butter Naan,Main,2,120.0
+1518,06-05-2025,Jaipur,Veg Biryani,Main,3,1020.0
+1519,11-03-2025,Jaipur,Veg Soup,Starter,1,150.0
+1519,11-03-2025,Jaipur,Kulfi,Dessert,3,420.0
+1520,21-04-2025,Pune,Gulab Jamun,Dessert,1,120.0
+1520,21-04-2025,Pune,Paneer Tikka,Starter,2,520.0
+1520,21-04-2025,Pune,Kulfi,Dessert,2,280.0
+1521,24-03-2025,Jaipur,Paneer Tikka,Starter,1,260.0
+1521,24-03-2025,Jaipur,Masala Chai,Drink,1,50.0
+1521,24-03-2025,Jaipur,Veg Soup,Starter,1,150.0
+1521,24-03-2025,Jaipur,Butter Naan,Main,2,120.0
+1522,22-04-2025,Jaipur,Masala Chai,Drink,2,100.0
+1522,22-04-2025,Jaipur,Lassi,Drink,2,180.0
+1522,22-04-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1522,22-04-2025,Jaipur,Paneer Tikka,Starter,1,260.0
+1523,25-06-2025,Jaipur,Butter Naan,Main,1,60.0
+1523,25-06-2025,Jaipur,Gulab Jamun,Dessert,3,360.0
+1524,12-02-2025,Mumbai,Veg Biryani,Main,1,340.0
+1525,30-05-2025,Pune,Veg Biryani,Main,1,340.0
+1526,29-03-2025,Jaipur,Dal Makhani,Main,3,960.0
+1526,29-03-2025,Jaipur,Gulab Jamun,Dessert,1,120.0
+1526,29-03-2025,Jaipur,Lassi,Drink,1,90.0
+1527,19-03-2025,Delhi,Butter Naan,Main,2,120.0
+1527,19-03-2025,Delhi,Dal Makhani,Main,2,640.0
+1527,19-03-2025,Delhi,Paneer Tikka,Starter,1,260.0
+1527,19-03-2025,Delhi,Gulab Jamun,Dessert,1,120.0
+1528,04-01-2025,Jaipur,Veg Biryani,Main,2,680.0
+1528,04-01-2025,Jaipur,Lassi,Drink,2,180.0
+1528,04-01-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1529,12-02-2025,Pune,Lassi,Drink,1,90.0
+1529,12-02-2025,Pune,Kulfi,Dessert,1,140.0
+1530,24-06-2025,Mumbai,Veg Soup,Starter,3,450.0
+1530,24-06-2025,Mumbai,Masala Chai,Drink,1,50.0
+1530,24-06-2025,Mumbai,Butter Naan,Main,3,180.0
+1530,24-06-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1531,28-04-2025,Jaipur,Lassi,Drink,1,90.0
+1531,28-04-2025,Jaipur,Dal Makhani,Main,1,320.0
+1532,29-03-2025,Mumbai,Paneer Tikka,Starter,2,520.0
+1532,29-03-2025,Mumbai,Veg Biryani,Main,3,1020.0
+1532,29-03-2025,Mumbai,Lassi,Drink,1,90.0
+1532,29-03-2025,Mumbai,Kulfi,Dessert,3,420.0
+1533,24-02-2025,Mumbai,Lassi,Drink,2,180.0
+1534,03-02-2025,Jaipur,Gulab Jamun,Dessert,1,120.0
+1535,12-05-2025,Delhi,Gulab Jamun,Dessert,1,120.0
+1535,12-05-2025,Delhi,Dal Makhani,Main,3,960.0
+1535,12-05-2025,Delhi,Butter Naan,Main,3,180.0
+1535,12-05-2025,Delhi,Veg Biryani,Main,2,680.0
+1536,17-06-2025,Pune,Masala Chai,Drink,1,50.0
+1536,17-06-2025,Pune,Gulab Jamun,Dessert,1,120.0
+1536,17-06-2025,Pune,Dal Makhani,Main,1,320.0
+1537,29-01-2025,Jaipur,Dal Makhani,Main,1,320.0
+1538,17-04-2025,Mumbai,Masala Chai,Drink,3,150.0
+1539,18-04-2025,Pune,Dal Makhani,Main,3,960.0
+1540,05-04-2025,Delhi,Kulfi,Dessert,1,140.0
+1540,05-04-2025,Delhi,Lassi,Drink,2,180.0
+1540,05-04-2025,Delhi,Gulab Jamun,Dessert,1,120.0
+1540,05-04-2025,Delhi,Veg Biryani,Main,1,340.0
+1541,13-03-2025,Delhi,Masala Chai,Drink,1,50.0
+1542,08-06-2025,Jaipur,Dal Makhani,Main,2,640.0
+1542,08-06-2025,Jaipur,Paneer Tikka,Starter,3,780.0
+1543,22-06-2025,Mumbai,Veg Soup,Starter,3,450.0
+1544,11-01-2025,Mumbai,Veg Biryani,Main,1,340.0
+1544,11-01-2025,Mumbai,Gulab Jamun,Dessert,1,120.0
+1544,11-01-2025,Mumbai,Paneer Tikka,Starter,3,780.0
+1545,09-03-2025,Mumbai,Veg Biryani,Main,3,1020.0
+1545,09-03-2025,Mumbai,Kulfi,Dessert,1,140.0
+1546,14-04-2025,Delhi,Masala Chai,Drink,1,50.0
+1547,22-06-2025,Delhi,Dal Makhani,Main,3,960.0
+1547,22-06-2025,Delhi,Veg Soup,Starter,3,450.0
+1548,23-02-2025,Pune,Paneer Tikka,Starter,1,260.0
+1548,23-02-2025,Pune,Gulab Jamun,Dessert,2,240.0
+1549,09-06-2025,Mumbai,Kulfi,Dessert,2,280.0
+1549,09-06-2025,Mumbai,Butter Naan,Main,1,60.0
+1549,09-06-2025,Mumbai,Veg Soup,Starter,2,300.0
+1550,08-04-2025,Delhi,Kulfi,Dessert,3,420.0
+1550,08-04-2025,Delhi,Lassi,Drink,2,180.0
+1550,08-04-2025,Delhi,Dal Makhani,Main,3,960.0
+1550,08-04-2025,Delhi,Veg Biryani,Main,1,340.0
+1551,30-05-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1551,30-05-2025,Jaipur,Veg Soup,Starter,2,300.0
+1551,30-05-2025,Jaipur,Lassi,Drink,3,270.0
+1552,05-05-2025,Mumbai,Paneer Tikka,Starter,2,520.0
+1552,05-05-2025,Mumbai,Gulab Jamun,Dessert,1,120.0
+1552,05-05-2025,Mumbai,Dal Makhani,Main,3,960.0
+1553,22-04-2025,Delhi,Butter Naan,Main,2,120.0
+1553,22-04-2025,Delhi,Gulab Jamun,Dessert,2,240.0
+1553,22-04-2025,Delhi,Kulfi,Dessert,1,140.0
+1553,22-04-2025,Delhi,Paneer Tikka,Starter,3,780.0
+1554,10-06-2025,Jaipur,Kulfi,Dessert,3,420.0
+1554,10-06-2025,Jaipur,Veg Biryani,Main,1,340.0
+1555,17-03-2025,Mumbai,Masala Chai,Drink,3,150.0
+1555,17-03-2025,Mumbai,Butter Naan,Main,2,120.0
+1556,27-05-2025,Pune,Masala Chai,Drink,1,50.0
+1556,27-05-2025,Pune,Gulab Jamun,Dessert,3,360.0
+1556,27-05-2025,Pune,Veg Soup,Starter,1,150.0
+1556,27-05-2025,Pune,Kulfi,Dessert,2,280.0
+1557,29-06-2025,Delhi,Gulab Jamun,Dessert,1,120.0
+1558,06-01-2025,Mumbai,Veg Biryani,Main,3,1020.0
+1558,06-01-2025,Mumbai,Lassi,Drink,3,270.0
+1558,06-01-2025,Mumbai,Veg Soup,Starter,3,450.0
+1558,06-01-2025,Mumbai,Butter Naan,Main,2,120.0
+1559,27-03-2025,Mumbai,Masala Chai,Drink,3,150.0
+1559,27-03-2025,Mumbai,Veg Soup,Starter,1,150.0
+1559,27-03-2025,Mumbai,Paneer Tikka,Starter,1,260.0
+1559,27-03-2025,Mumbai,Lassi,Drink,3,270.0
+1560,19-03-2025,Mumbai,Veg Soup,Starter,2,300.0
+1560,19-03-2025,Mumbai,Butter Naan,Main,1,60.0
+1561,27-02-2025,Jaipur,Gulab Jamun,Dessert,1,120.0
+1562,10-04-2025,Mumbai,Dal Makhani,Main,2,640.0
+1562,10-04-2025,Mumbai,Butter Naan,Main,3,180.0
+1562,10-04-2025,Mumbai,Veg Biryani,Main,2,680.0
+1562,10-04-2025,Mumbai,Veg Soup,Starter,1,150.0
+1563,02-06-2025,Jaipur,Veg Soup,Starter,2,300.0
+1563,02-06-2025,Jaipur,Paneer Tikka,Starter,3,780.0
+1564,03-04-2025,Jaipur,Dal Makhani,Main,3,960.0
+1565,06-01-2025,Jaipur,Veg Biryani,Main,1,340.0
+1565,06-01-2025,Jaipur,Dal Makhani,Main,1,320.0
+1566,28-03-2025,Jaipur,Veg Biryani,Main,2,680.0
+1566,28-03-2025,Jaipur,Kulfi,Dessert,1,140.0
+1566,28-03-2025,Jaipur,Paneer Tikka,Starter,1,260.0
+1567,21-02-2025,Jaipur,Dal Makhani,Main,2,640.0
+1567,21-02-2025,Jaipur,Gulab Jamun,Dessert,3,360.0
+1567,21-02-2025,Jaipur,Veg Soup,Starter,3,450.0
+1568,17-06-2025,Delhi,Butter Naan,Main,1,60.0
+1569,29-04-2025,Delhi,Veg Biryani,Main,2,680.0
+1569,29-04-2025,Delhi,Dal Makhani,Main,3,960.0
+1569,29-04-2025,Delhi,Masala Chai,Drink,3,150.0
+1569,29-04-2025,Delhi,Lassi,Drink,1,90.0
+1570,29-01-2025,Jaipur,Kulfi,Dessert,2,280.0
+1571,01-04-2025,Delhi,Veg Biryani,Main,3,1020.0
+1572,04-02-2025,Mumbai,Gulab Jamun,Dessert,3,360.0
+1572,04-02-2025,Mumbai,Paneer Tikka,Starter,1,260.0
+1572,04-02-2025,Mumbai,Masala Chai,Drink,2,100.0
+1573,25-04-2025,Delhi,Gulab Jamun,Dessert,1,120.0
+1573,25-04-2025,Delhi,Butter Naan,Main,2,120.0
+1574,02-03-2025,Mumbai,Butter Naan,Main,1,60.0
+1575,03-03-2025,Jaipur,Kulfi,Dessert,1,140.0
+1575,03-03-2025,Jaipur,Butter Naan,Main,2,120.0
+1575,03-03-2025,Jaipur,Lassi,Drink,3,270.0
+1576,10-04-2025,Jaipur,Gulab Jamun,Dessert,1,120.0
+1576,10-04-2025,Jaipur,Veg Biryani,Main,1,340.0
+1576,10-04-2025,Jaipur,Veg Soup,Starter,1,150.0
+1577,05-05-2025,Pune,Kulfi,Dessert,2,280.0
+1578,01-04-2025,Jaipur,Kulfi,Dessert,2,280.0
+1578,01-04-2025,Jaipur,Gulab Jamun,Dessert,3,360.0
+1578,01-04-2025,Jaipur,Veg Biryani,Main,1,340.0
+1579,16-02-2025,Mumbai,Dal Makhani,Main,3,960.0
+1579,16-02-2025,Mumbai,Masala Chai,Drink,3,150.0
+1580,13-02-2025,Jaipur,Paneer Tikka,Starter,2,520.0
+1580,13-02-2025,Jaipur,Butter Naan,Main,3,180.0
+1581,18-01-2025,Pune,Kulfi,Dessert,2,280.0
+1582,21-02-2025,Jaipur,Paneer Tikka,Starter,2,520.0
+1582,21-02-2025,Jaipur,Veg Biryani,Main,3,1020.0
+1582,21-02-2025,Jaipur,Lassi,Drink,3,270.0
+1582,21-02-2025,Jaipur,Masala Chai,Drink,3,150.0
+1583,28-05-2025,Mumbai,Lassi,Drink,2,180.0
+1584,26-05-2025,Delhi,Veg Soup,Starter,3,450.0
+1584,26-05-2025,Delhi,Kulfi,Dessert,1,140.0
+1584,26-05-2025,Delhi,Veg Biryani,Main,1,340.0
+1585,20-01-2025,Delhi,Veg Soup,Starter,3,450.0
+1585,20-01-2025,Delhi,Butter Naan,Main,3,180.0
+1585,20-01-2025,Delhi,Lassi,Drink,1,90.0
+1586,31-05-2025,Mumbai,Veg Soup,Starter,2,300.0
+1586,31-05-2025,Mumbai,Paneer Tikka,Starter,2,520.0
+1586,31-05-2025,Mumbai,Lassi,Drink,2,180.0
+1586,31-05-2025,Mumbai,Butter Naan,Main,3,180.0
+1587,11-06-2025,Pune,Masala Chai,Drink,1,50.0
+1587,11-06-2025,Pune,Paneer Tikka,Starter,1,260.0
+1587,11-06-2025,Pune,Lassi,Drink,2,180.0
+1587,11-06-2025,Pune,Butter Naan,Main,2,120.0
+1588,10-05-2025,Delhi,Lassi,Drink,1,90.0
+1588,10-05-2025,Delhi,Paneer Tikka,Starter,1,260.0
+1589,14-06-2025,Mumbai,Veg Biryani,Main,3,1020.0
+1589,14-06-2025,Mumbai,Masala Chai,Drink,2,100.0
+1589,14-06-2025,Mumbai,Lassi,Drink,1,90.0
+1589,14-06-2025,Mumbai,Paneer Tikka,Starter,1,260.0
+1590,30-06-2025,Delhi,Gulab Jamun,Dessert,1,120.0
+1591,13-01-2025,Jaipur,Veg Soup,Starter,2,300.0
+1591,13-01-2025,Jaipur,Lassi,Drink,1,90.0
+1591,13-01-2025,Jaipur,Paneer Tikka,Starter,2,520.0
+1592,14-02-2025,Delhi,Dal Makhani,Main,1,320.0
+1592,14-02-2025,Delhi,Lassi,Drink,2,180.0
+1592,14-02-2025,Delhi,Paneer Tikka,Starter,2,520.0
+1593,01-04-2025,Mumbai,Veg Biryani,Main,3,1020.0
+1593,01-04-2025,Mumbai,Kulfi,Dessert,2,280.0
+1593,01-04-2025,Mumbai,Veg Soup,Starter,3,450.0
+1594,06-05-2025,Jaipur,Gulab Jamun,Dessert,2,240.0
+1594,06-05-2025,Jaipur,Butter Naan,Main,2,120.0
+1594,06-05-2025,Jaipur,Paneer Tikka,Starter,1,260.0
+1594,06-05-2025,Jaipur,Veg Biryani,Main,3,1020.0
+1595,01-02-2025,Jaipur,Lassi,Drink,2,180.0
+1596,05-05-2025,Pune,Dal Makhani,Main,1,320.0
+1597,16-06-2025,Pune,Masala Chai,Drink,1,50.0
+1598,26-01-2025,Jaipur,Gulab Jamun,Dessert,1,120.0
+1598,26-01-2025,Jaipur,Dal Makhani,Main,2,640.0
+1598,26-01-2025,Jaipur,Butter Naan,Main,2,120.0
+1598,26-01-2025,Jaipur,Veg Soup,Starter,2,300.0
+1599,17-05-2025,Jaipur,Veg Biryani,Main,2,680.0
+1600,23-01-2025,Delhi,Veg Biryani,Main,1,340.0
