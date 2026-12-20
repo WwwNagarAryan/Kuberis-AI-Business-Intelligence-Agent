@@ -143,6 +143,13 @@ uvicorn main:app --reload
 
 Open **http://127.0.0.1:8000**.
 
+To run the tests:
+
+```bash
+pip install -r requirements-dev.txt
+pytest -q
+```
+
 <br>
 
 ## API reference
@@ -150,7 +157,7 @@ Open **http://127.0.0.1:8000**.
 | Method | Endpoint | Description |
 |---|---|---|
 | `GET` | `/api/health` | Confirms the server is running and the API key is set |
-| `POST` | `/api/upload` | Upload a CSV/Excel file; returns metrics, summary, preview and `ai_available` |
+| `POST` | `/api/upload` | Upload a CSV/Excel file; returns metrics, summary, preview and `ai_available`. Files up to 20 MB, kept in memory only |
 | `POST` | `/api/sample` | Load the bundled sample dataset |
 | `POST` | `/api/ask` | Ask a question against an active session |
 
