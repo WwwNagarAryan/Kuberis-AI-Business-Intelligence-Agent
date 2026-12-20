@@ -7,3 +7,4 @@ One line per correction, newest last.
 - Set 4: a DuckDB cursor is its own connection; interrupt() must go to the cursor running the query, or the timeout never fires.
 - Set 6: the number checker first read dates (2024-01-01) and times as numbers; a number must not sit inside a date or time.
 - Set 6: code-built answers must not state counts the checker can't find in the table ("7 more rows").
+- Set 7: LockedRunner locks the DuckDB connection when it is created, so copy the table to Parquet before making the runner, and never lock twice.

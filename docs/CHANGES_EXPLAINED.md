@@ -142,3 +142,21 @@ How to check: `pytest tests/test_planner.py` (8 tests, the model ones with a fak
 On dev with no key (v2-rules): 57 of 72 right, 1 wrong answer in 58, and every number in all 58 answers matched its table. The model runs need your key.
 
 How to check: `pytest tests/test_check.py` (9 tests).
+
+## Set 7: API v2 and sessions
+
+**1. New routes for the v2 page.** `kuberis/api/routes.py` adds, under `/api/v2`:
+- `POST /sessions`: upload a file. You get a session id, the load report (what each column was read as) and the drafted metrics layer. `POST /sessions/sample` does the same with the sample file.
+- `GET /sessions/{id}`: the file name, row count, columns, whether the metrics layer is confirmed, and when the session expires.
+- `GET` and `PUT /sessions/{id}/metrics`: read the metrics layer, or confirm or edit it. The page never sends SQL: if a measure keeps its name, column and calculation, it keeps the expression Kuberis wrote; otherwise Kuberis writes a new one from the column and calculation. A column that isn't in the file is refused (422).
+- `POST /sessions/{id}/ask`: the answer, its grade, assumptions, the plan in plain words, the SQL, rows used, the result table, a chart spec (bar or line, picked by rule), tokens and time taken. A refusal comes with three example questions.
+
+The v1 routes stay until Set 8 moves the page over.
+
+**2. Sessions survive a restart.** `kuberis/api/sessions.py` saves each upload as Parquet plus `metrics.yaml`, `profile.json` and `meta.json` in its own folder, `DATA_DIR/<random id>/`. The file name the browser sends is never used as a path. After a restart, a session is rebuilt from its folder the first time it's used, with the same column types. A session unused for 24 hours is deleted (checked at startup and at most once an hour after that). If the files are gone, for example because Render wiped its disk on spin-down, the API answers 409 `{"code": "session_expired"}`, so the Set 8 page can quietly send its own copy of the file again.
+
+**3. Limits.** 30 questions and 10 uploads a minute per visitor address, then 429. The upload size limit (20 MB) covers the new upload route too. Other websites can call the API only if they're listed in `ALLOWED_ORIGINS`; before, any site could.
+
+**4. Data rows stay private by default.** The model sees the metrics layer and the column profile, not rows. With `SEND_SAMPLE_ROWS=true`, or a question sent with `"send_sample_rows": true`, the planner also gets 5 rows. With no key, nothing goes to any model.
+
+How to check: `pytest tests/test_api_v2.py` (11 tests).
