@@ -1,0 +1,159 @@
+{
+ "table": "data",
+ "row_count": 420,
+ "columns": [
+  {
+   "name": "Claim ID",
+   "type": "VARCHAR",
+   "null_count": 0,
+   "distinct_count": 420,
+   "conversion": null,
+   "bad_cells": 0
+  },
+  {
+   "name": "Statement Date",
+   "type": "DATE",
+   "null_count": 0,
+   "distinct_count": 252,
+   "min": "2024-01-01",
+   "max": "2024-12-31",
+   "conversion": "date:ISO",
+   "bad_cells": 0
+  },
+  {
+   "name": "Department",
+   "type": "VARCHAR",
+   "null_count": 0,
+   "distinct_count": 5,
+   "top_values": [
+    [
+     "Marketing",
+     97
+    ],
+    [
+     "Sales",
+     89
+    ],
+    [
+     "Operations",
+     84
+    ],
+    [
+     "Engineering",
+     81
+    ],
+    [
+     "Finance",
+     69
+    ]
+   ],
+   "conversion": null,
+   "bad_cells": 0
+  },
+  {
+   "name": "Expense Category",
+   "type": "VARCHAR",
+   "null_count": 0,
+   "distinct_count": 5,
+   "top_values": [
+    [
+     "Travel",
+     92
+    ],
+    [
+     "Office",
+     86
+    ],
+    [
+     "Software",
+     83
+    ],
+    [
+     "Meals",
+     81
+    ],
+    [
+     "Electricity",
+     78
+    ]
+   ],
+   "conversion": null,
+   "bad_cells": 0
+  },
+  {
+   "name": "Vendor",
+   "type": "VARCHAR",
+   "null_count": 0,
+   "distinct_count": 9,
+   "top_values": [
+    [
+     "Staples",
+     86
+    ],
+    [
+     "JVVNL",
+     78
+    ],
+    [
+     "IndiGo",
+     51
+    ],
+    [
+     "Zomato",
+     43
+    ],
+    [
+     "MakeMyTrip",
+     41
+    ],
+    [
+     "Swiggy",
+     38
+    ],
+    [
+     "AWS",
+     31
+    ],
+    [
+     "Atlassian",
+     30
+    ],
+    [
+     "Figma",
+     22
+    ]
+   ],
+   "conversion": null,
+   "bad_cells": 0
+  },
+  {
+   "name": "Amount",
+   "type": "DOUBLE",
+   "null_count": 0,
+   "distinct_count": 420,
+   "min": 9.05,
+   "max": 2679.77,
+   "conversion": "money",
+   "bad_cells": 0
+  },
+  {
+   "name": "Approved",
+   "type": "VARCHAR",
+   "null_count": 0,
+   "distinct_count": 2,
+   "top_values": [
+    [
+     "Yes",
+     362
+    ],
+    [
+     "No",
+     58
+    ]
+   ],
+   "conversion": null,
+   "bad_cells": 0
+  }
+ ],
+ "source": "company_expenses.csv"
+}

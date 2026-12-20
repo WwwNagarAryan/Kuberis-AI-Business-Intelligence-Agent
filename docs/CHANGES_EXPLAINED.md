@@ -49,3 +49,20 @@ pytest -q
 **5. The audit's 16 questions as a regression test.** `eval/questions/audit16.jsonl` gives them gold answers. The test confirms v1 still scores 2 right, 8 wrong and 6 refused, the same as the audit.
 
 How to check: `pytest -q` (14 new tests) and `python -m eval.run --system v1 --split dev`.
+
+## Set 2: typed loader and profile
+
+**1. Files are read the way a person reads them.**
+- Before: v1 read a CSV with pandas defaults. "$1,200" stayed text, so a Revenue column written that way gave no metrics and no warning. A Latin-1 file failed with a raw UTF-8 error, and .xls files failed because xlrd wasn't installed.
+- Now: `kuberis/data/loader.py` reads every column as text first, then converts it only when at least 95% of its cells parse the same way: plain numbers with thousands separators (Indian grouping too), money ("$1,200", "₹2,500.50", "($300)" as -300), percents ("15%" becomes 0.15), "2.5k" style suffixes, and dates in ISO, DD-MM-YYYY or MM/DD/YYYY form. The result is a DuckDB table with real types.
+- Nothing is hidden: a cell that doesn't parse, and any inf, nan or 1e400, becomes empty and is counted in the LoadReport for that column.
+- Two cautious rules: dates that fit both day-first and month-first stay text with a note, and number-looking codes with leading zeros ("007") stay text.
+- Encoding: UTF-8 first, then Windows-1252 (what Excel on Windows writes), then charset-normalizer's guess. charset-normalizer alone read a short Latin-1 file as Central European and turned "São" into "Săo".
+
+**2. A profile of every column.** `kuberis/data/profile.py` records each column's type, empty count, distinct count, min and max, and the top 10 values of small text columns. Profiles for the 7 evaluation datasets are in `eval/datasets/profiles/`. Later sets read these profiles instead of guessing from column names.
+
+**3. Twelve messy test files** in `tests/fixtures/messy/`, one per case above, each with a test.
+
+v1's routes don't use the new loader yet; that switch comes with the v2 API in Set 7.
+
+How to check: `pytest tests/test_loader.py` (18 tests).

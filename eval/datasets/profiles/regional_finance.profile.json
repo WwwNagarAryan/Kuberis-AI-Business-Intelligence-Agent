@@ -1,0 +1,119 @@
+{
+ "table": "data",
+ "row_count": 40,
+ "columns": [
+  {
+   "name": "Quarter",
+   "type": "VARCHAR",
+   "null_count": 0,
+   "distinct_count": 8,
+   "top_values": [
+    [
+     "2023-Q1",
+     5
+    ],
+    [
+     "2023-Q2",
+     5
+    ],
+    [
+     "2023-Q3",
+     5
+    ],
+    [
+     "2023-Q4",
+     5
+    ],
+    [
+     "2024-Q1",
+     5
+    ],
+    [
+     "2024-Q2",
+     5
+    ],
+    [
+     "2024-Q3",
+     5
+    ],
+    [
+     "2024-Q4",
+     5
+    ]
+   ],
+   "conversion": null,
+   "bad_cells": 0
+  },
+  {
+   "name": "State",
+   "type": "VARCHAR",
+   "null_count": 0,
+   "distinct_count": 5,
+   "top_values": [
+    [
+     "Gujarat",
+     8
+    ],
+    [
+     "Karnataka",
+     8
+    ],
+    [
+     "Maharashtra",
+     8
+    ],
+    [
+     "Rajasthan",
+     8
+    ],
+    [
+     "Tamil Nadu",
+     8
+    ]
+   ],
+   "conversion": null,
+   "bad_cells": 0
+  },
+  {
+   "name": "Revenue",
+   "type": "DOUBLE",
+   "null_count": 0,
+   "distinct_count": 40,
+   "min": 1005151.28,
+   "max": 2801786.88,
+   "conversion": "number",
+   "bad_cells": 0
+  },
+  {
+   "name": "Cost",
+   "type": "DOUBLE",
+   "null_count": 0,
+   "distinct_count": 40,
+   "min": 703688.94,
+   "max": 2226175.36,
+   "conversion": "number",
+   "bad_cells": 0
+  },
+  {
+   "name": "Profit",
+   "type": "DOUBLE",
+   "null_count": 0,
+   "distinct_count": 40,
+   "min": 205395.28,
+   "max": 835700.96,
+   "conversion": "number",
+   "bad_cells": 0
+  },
+  {
+   "name": "Headcount",
+   "type": "BIGINT",
+   "null_count": 0,
+   "distinct_count": 22,
+   "min": 37,
+   "max": 87,
+   "conversion": "number",
+   "bad_cells": 0
+  }
+ ],
+ "source": "regional_finance.csv"
+}
