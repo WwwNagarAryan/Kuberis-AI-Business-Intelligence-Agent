@@ -105,3 +105,20 @@ DuckDB's own security guide says these settings don't replace an operating-syste
 **4. Checked on 30 hand-written plans.** `eval/questions/dev_plans.jsonl` holds plans for 30 dev questions. All 30 give the gold answer.
 
 How to check: `pytest tests/test_plan.py` (14 tests).
+
+## Set 5: planner (rules and model)
+
+**1. A no-key planner that fixes v1's router.** `kuberis/plan/rule_planner.py` rebuilds v1's keyword routes so they fill in the plan form from Set 4, and adds what v1 missed:
+- "lowest", "least", "fewest" and "worst" sort ascending, and "top 3" sets a limit.
+- Month names, quarters and years become date filters. A text period column (Month, Quarter) is used when the file has one.
+- Any known value of a column ("North", "Dessert", "India and the USA") becomes a filter. Yes/no columns ("Approved", "Returned") are filtered by their own word, and "not approved" picks No.
+- Everyday words map to the right measure: "sold" means sales, "units" means quantity, "spent" means expenses, "uses" means consumption.
+- It refuses instead of guessing: a column the file doesn't have, a period outside the data, a share or a difference between two periods, or "average X" when only the total of X is defined.
+
+On the 16 audit questions, all 8 that v1 answered with the wrong number are now right. On the 90 dev questions, it gets 57 of 72 answerable questions right (v1: 5) and gives a wrong number once in 58 answers (v1: 28 in 33).
+
+**2. A model planner with a safety net.** `kuberis/plan/llm_planner.py` asks Groq's openai/gpt-oss-120b to fill in the same form. It sends the metrics layer and the column profile, never data rows. If the model's plan names something that doesn't exist, the error goes back once for a correction; a second failure becomes a refusal. It records prompt tokens, output tokens and time. The system prompt, with 6 worked examples taken only from dev questions, is in `kuberis/prompts/planner.md`.
+
+**3. Both plug into the evaluation.** `python -m eval.run --system v2-rules --split dev` runs here for free. `--system v2-llm` needs your Groq key, so it runs on your laptop; without a key it stops with a clear message instead of making calls.
+
+How to check: `pytest tests/test_planner.py` (8 tests, the model ones with a fake client).
