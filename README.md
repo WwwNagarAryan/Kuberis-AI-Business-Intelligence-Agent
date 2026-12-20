@@ -105,7 +105,7 @@ flowchart LR
 
 ```
 kuberis/
-├── main.py                  # FastAPI app — routes, in-memory session store, summarise-or-fallback
+├── main.py                  # FastAPI app — mounts the /api/v2 routes (kuberis/api), upload limits, the page
 ├── config.py                # Settings and the Groq client factory
 ├── data_loader.py           # Parsing, classification, metric calculation, statistics
 ├── analyzer.py              # Structured-output retry, Pandas-only fallback, intent routing
@@ -157,11 +157,13 @@ pytest -q
 | Method | Endpoint | Description |
 |---|---|---|
 | `GET` | `/api/health` | Confirms the server is running and the API key is set |
-| `POST` | `/api/upload` | Upload a CSV/Excel file; returns metrics, summary, preview and `ai_available`. Files up to 20 MB, kept in memory only |
-| `POST` | `/api/sample` | Load the bundled sample dataset |
-| `POST` | `/api/ask` | Ask a question against an active session |
+| `POST` | `/api/v2/sessions` | Upload a CSV/Excel file (up to 20 MB); returns a session id, the load report and the drafted metrics layer |
+| `POST` | `/api/v2/sessions/sample` | Same, with the bundled sample dataset |
+| `GET` | `/api/v2/sessions/{id}` | File name, columns, whether the metrics are confirmed, expiry |
+| `GET`/`PUT` | `/api/v2/sessions/{id}/metrics` | Read, or confirm and edit, the metrics layer |
+| `POST` | `/api/v2/sessions/{id}/ask` | Answer, grade, assumptions, plan in plain words, SQL, rows used, result table, chart spec |
 
-`/api/ask` returns **503** with a readable message if the model cannot answer, rather than a bare 500.
+Sessions are kept as Parquet for 24 hours of no use; a gone session returns **409** `session_expired` and the page re-sends its own copy of the file.
 
 <br>
 
@@ -191,10 +193,8 @@ The same instinct runs through the backend. A business intelligence tool that in
 
 ## Roadmap
 
-- [ ] Persistent session storage (currently in-memory, resets on restart)
 - [ ] Multi-file comparison — analyse two datasets side by side
 - [ ] Exportable PDF/Word reports of a Q&A session
-- [ ] Chart generation for trend-based questions
 - [ ] Pin dependency versions, so a rebuild cannot pull a breaking `langchain-groq`
 
 <br>

@@ -160,3 +160,21 @@ The v1 routes stay until Set 8 moves the page over.
 **4. Data rows stay private by default.** The model sees the metrics layer and the column profile, not rows. With `SEND_SAMPLE_ROWS=true`, or a question sent with `"send_sample_rows": true`, the planner also gets 5 rows. With no key, nothing goes to any model.
 
 How to check: `pytest tests/test_api_v2.py` (11 tests).
+
+## Set 8: the new page
+
+**1. The page now uses v2.** `static/app.js` talks only to `/api/v2`. The v1 routes (`/api/upload`, `/api/sample`, `/api/ask`) are removed from `main.py`; the v1 code in `analyzer.py` and `data_loader.py` stays only so the evaluation can still score v1 as the baseline. The Set 0 upload tests now run against the v2 upload route.
+
+**2. You check the columns first.** After an upload, the page shows what Kuberis decided: the measures (what gets added up or averaged, and how), the groupings, the date column, the assumptions and how each column was read. You can untick a wrong measure or grouping, add other words people use for a measure ("takings" for revenue) and pick the date column, then press Confirm. The page sends no SQL; the server writes it.
+
+**3. Each answer shows how much to trust it.** A grade badge (Exact, With assumptions, Partial, Refused), the answer, the assumptions it rests on, and a "How I got this" section with the plan in plain words, the SQL, how many rows were used, whether rules or the AI planned it, and the result table. A refused question shows why and offers three questions it can answer, as buttons.
+
+**4. One chart per answer.** A bar or line chart when the answer is a list (by region, by month). Chart.js 4.6.3 is copied into `static/vendor/`, checked against npm's published hash, so the page loads no script from another site.
+
+**5. No re-upload after Render sleeps.** The browser keeps a copy of your file. If the server says the session is gone, the page sends the copy again, puts back your confirmed columns and asks your question again, without you noticing.
+
+**6. A switch for sample rows.** "Send 5 sample rows to the AI to improve answers" is off by default, and the page remembers your choice.
+
+**7. Safe by construction.** Every piece of text from the server is put on the page as plain text, never as HTML, so a cell like `<img onerror=...>` in your file can't run code. A test fails if `app.js` ever assigns to `innerHTML`.
+
+How to check: `pytest tests/test_static.py tests/test_upload.py` (6 and 8 tests), then the browser checklist in the pull request.

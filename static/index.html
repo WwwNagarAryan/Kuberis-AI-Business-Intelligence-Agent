@@ -29,7 +29,7 @@
     <div class="upload-hero">
       <p class="eyebrow">01 — New entry</p>
       <h1>Open the books.</h1>
-      <p class="lede">Drop in a spreadsheet. Kuberis reads it, tallies the numbers that matter, and sits ready to answer whatever you ask about it — in plain English.</p>
+      <p class="lede">Drop in a spreadsheet. Kuberis reads it, writes down what each column means for you to check, then answers questions in plain English, shows how it got each answer, and says when it can't.</p>
     </div>
 
     <div class="upload-panel">
@@ -50,63 +50,75 @@
     <div id="upload-status" class="upload-status" hidden></div>
   </section>
 
-  <!-- ============ DASHBOARD STAGE ============ -->
-  <section id="stage-dashboard" class="stage stage-dashboard" hidden>
-
+  <!-- ============ CONFIRM STAGE ============ -->
+  <section id="stage-confirm" class="stage stage-confirm" hidden>
     <div class="dash-header">
       <div>
-        <p class="eyebrow" id="dataset-type-label">02 — Dataset read</p>
-        <h2 id="dataset-name">Dataset</h2>
+        <p class="eyebrow">02 — Check the columns</p>
+        <h2 id="confirm-name">Dataset</h2>
       </div>
-      <button id="btn-reset" class="btn-text">Start over</button>
+      <button id="btn-reset-confirm" class="btn-text" type="button">Start over</button>
     </div>
-
+    <p class="lede">Before answering, Kuberis wrote down what each column means. Check it, untick anything that's wrong, add other words people use, then confirm.</p>
+    <div id="load-notes" class="quality-notes"></div>
     <div class="dash-grid">
-
-      <!-- Metrics -->
-      <div class="panel panel-metrics">
-        <h3 class="panel-title">Headline figures</h3>
-        <div id="metrics-grid" class="metrics-grid"></div>
+      <div class="panel">
+        <h3 class="panel-title">Measures (what can be added up or averaged)</h3>
+        <div id="measure-list" class="layer-list"></div>
       </div>
-
-      <!-- Summary -->
-      <div class="panel panel-summary">
-        <h3 class="panel-title">What this dataset holds</h3>
-        <p id="dataset-summary" class="summary-text"></p>
-        <div id="quality-notes" class="quality-notes"></div>
+      <div class="panel">
+        <h3 class="panel-title">Groupings and time</h3>
+        <div id="dimension-list" class="layer-list"></div>
+        <label class="field">Date column for "by month", "in March" and so on
+          <select id="time-column"></select>
+        </label>
+        <p id="grain-line" class="stats-line"></p>
       </div>
-
-      <!-- Preview -->
       <div class="panel panel-preview">
-        <h3 class="panel-title">First rows</h3>
-        <div class="table-wrap">
-          <table id="preview-table"></table>
-        </div>
+        <h3 class="panel-title">Assumptions</h3>
+        <div id="assumption-list" class="quality-notes"></div>
+        <p id="confirm-error" class="chat-error" hidden></p>
+        <button id="btn-confirm" class="btn-primary" type="button">Confirm and start asking</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ASK STAGE ============ -->
+  <section id="stage-dashboard" class="stage stage-dashboard" hidden>
+    <div class="dash-header">
+      <div>
+        <p class="eyebrow">03 — Ask</p>
+        <h2 id="dataset-name">Dataset</h2>
         <p id="stats-line" class="stats-line"></p>
       </div>
-
-      <!-- Ask -->
-      <div class="panel panel-ask">
-        <h3 class="panel-title">Ask Kuberis</h3>
-        <div id="suggestions" class="suggestions"></div>
-
-        <form id="ask-form" class="ask-form">
-          <input id="question-input" type="text" placeholder="e.g. which region had the highest sales?" autocomplete="off">
-          <button type="submit" id="ask-submit">Ask</button>
-        </form>
-
-        <div id="chat-log" class="chat-log"></div>
+      <div class="header-actions">
+        <button id="btn-edit-metrics" class="btn-text" type="button">Edit columns</button>
+        <button id="btn-reset" class="btn-text" type="button">Start over</button>
       </div>
+    </div>
 
+    <div class="panel panel-ask">
+      <h3 class="panel-title">Ask Kuberis</h3>
+      <div id="suggestions" class="suggestions"></div>
+      <form id="ask-form" class="ask-form">
+        <input id="question-input" type="text" maxlength="500" placeholder="e.g. which region had the highest revenue in March?" autocomplete="off">
+        <button type="submit" id="ask-submit">Ask</button>
+      </form>
+      <label class="switch">
+        <input id="sample-rows" type="checkbox">
+        <span>Send 5 sample rows to the AI to improve answers. Off by default: without it, the AI sees only column names, types and the list of measures, never your rows.</span>
+      </label>
+      <div id="chat-log" class="chat-log"></div>
     </div>
   </section>
 
 </main>
 
 <footer class="footer">
-  <span>Kuberis reads what you give it. Figures are calculated directly from your data.</span>
+  <span>Every figure is calculated from your file by code, and every number in an answer is checked against the result. Files are kept on the server for 24 hours of no use, then deleted.</span>
 </footer>
 
+<script src="/static/vendor/chart.umd.min.js"></script>
 <script src="/static/app.js"></script>
 </body>
 </html>

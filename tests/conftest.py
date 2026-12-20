@@ -20,6 +20,5 @@ def client():
 
     import main
 
-    main.SESSIONS.clear()
     with TestClient(main.app) as c:
         yield c
