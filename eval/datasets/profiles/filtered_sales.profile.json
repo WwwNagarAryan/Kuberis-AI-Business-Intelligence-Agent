@@ -1,0 +1,173 @@
+{
+ "table": "data",
+ "row_count": 500,
+ "columns": [
+  {
+   "name": "Date",
+   "type": "TIMESTAMP",
+   "null_count": 0,
+   "distinct_count": 300,
+   "min": "2023-01-01 17:30:25.250501",
+   "max": "2023-12-31",
+   "conversion": "date:ISO",
+   "bad_cells": 0
+  },
+  {
+   "name": "Category",
+   "type": "VARCHAR",
+   "null_count": 0,
+   "distinct_count": 5,
+   "top_values": [
+    [
+     "Sports",
+     113
+    ],
+    [
+     "Clothing",
+     108
+    ],
+    [
+     "Electronics",
+     102
+    ],
+    [
+     "Furniture",
+     93
+    ],
+    [
+     "Groceries",
+     84
+    ]
+   ],
+   "conversion": null,
+   "bad_cells": 0
+  },
+  {
+   "name": "Region",
+   "type": "VARCHAR",
+   "null_count": 0,
+   "distinct_count": 4,
+   "top_values": [
+    [
+     "East",
+     132
+    ],
+    [
+     "North",
+     125
+    ],
+    [
+     "South",
+     125
+    ],
+    [
+     "West",
+     118
+    ]
+   ],
+   "conversion": null,
+   "bad_cells": 0
+  },
+  {
+   "name": "Units",
+   "type": "BIGINT",
+   "null_count": 0,
+   "distinct_count": 49,
+   "min": 1,
+   "max": 49,
+   "conversion": "number",
+   "bad_cells": 0
+  },
+  {
+   "name": "Price",
+   "type": "DOUBLE",
+   "null_count": 0,
+   "distinct_count": 481,
+   "min": 10.16,
+   "max": 497.79,
+   "conversion": "number",
+   "bad_cells": 0
+  },
+  {
+   "name": "Discount",
+   "type": "BIGINT",
+   "null_count": 0,
+   "distinct_count": 5,
+   "min": 0,
+   "max": 20,
+   "conversion": "number",
+   "bad_cells": 0
+  },
+  {
+   "name": "Revenue",
+   "type": "DOUBLE",
+   "null_count": 0,
+   "distinct_count": 498,
+   "min": 42.826,
+   "max": 21942.0,
+   "conversion": "number",
+   "bad_cells": 0
+  },
+  {
+   "name": "Month",
+   "type": "VARCHAR",
+   "null_count": 0,
+   "distinct_count": 12,
+   "top_values": [
+    [
+     "Apr",
+     51
+    ],
+    [
+     "Jul",
+     48
+    ],
+    [
+     "May",
+     45
+    ],
+    [
+     "Dec",
+     44
+    ],
+    [
+     "Sep",
+     44
+    ],
+    [
+     "Oct",
+     42
+    ],
+    [
+     "Mar",
+     41
+    ],
+    [
+     "Jun",
+     40
+    ],
+    [
+     "Nov",
+     38
+    ],
+    [
+     "Aug",
+     37
+    ]
+   ],
+   "conversion": null,
+   "bad_cells": 0
+  },
+  {
+   "name": "MonthNum",
+   "type": "BIGINT",
+   "null_count": 0,
+   "distinct_count": 12,
+   "min": 1,
+   "max": 12,
+   "conversion": "number",
+   "bad_cells": 0
+  }
+ ],
+ "source": "filtered_sales.csv"
+}

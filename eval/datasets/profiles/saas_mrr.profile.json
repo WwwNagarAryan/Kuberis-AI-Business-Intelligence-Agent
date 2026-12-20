@@ -1,0 +1,109 @@
+{
+ "table": "data",
+ "row_count": 180,
+ "columns": [
+  {
+   "name": "Month",
+   "type": "DATE",
+   "null_count": 0,
+   "distinct_count": 12,
+   "min": "2024-01-01",
+   "max": "2024-12-01",
+   "conversion": "date:ISO",
+   "bad_cells": 0
+  },
+  {
+   "name": "Plan",
+   "type": "VARCHAR",
+   "null_count": 0,
+   "distinct_count": 3,
+   "top_values": [
+    [
+     "Enterprise",
+     60
+    ],
+    [
+     "Pro",
+     60
+    ],
+    [
+     "Starter",
+     60
+    ]
+   ],
+   "conversion": null,
+   "bad_cells": 0
+  },
+  {
+   "name": "Country",
+   "type": "VARCHAR",
+   "null_count": 0,
+   "distinct_count": 5,
+   "top_values": [
+    [
+     "Brazil",
+     36
+    ],
+    [
+     "Germany",
+     36
+    ],
+    [
+     "India",
+     36
+    ],
+    [
+     "UK",
+     36
+    ],
+    [
+     "USA",
+     36
+    ]
+   ],
+   "conversion": null,
+   "bad_cells": 0
+  },
+  {
+   "name": "MRR",
+   "type": "DOUBLE",
+   "null_count": 0,
+   "distinct_count": 180,
+   "min": 1845.19,
+   "max": 13881.7,
+   "conversion": "number",
+   "bad_cells": 0
+  },
+  {
+   "name": "Active Customers",
+   "type": "BIGINT",
+   "null_count": 0,
+   "distinct_count": 107,
+   "min": 8,
+   "max": 253,
+   "conversion": "number",
+   "bad_cells": 0
+  },
+  {
+   "name": "New Customers",
+   "type": "BIGINT",
+   "null_count": 0,
+   "distinct_count": 23,
+   "min": 1,
+   "max": 37,
+   "conversion": "number",
+   "bad_cells": 0
+  },
+  {
+   "name": "Churned Customers",
+   "type": "BIGINT",
+   "null_count": 0,
+   "distinct_count": 14,
+   "min": 0,
+   "max": 13,
+   "conversion": "number",
+   "bad_cells": 0
+  }
+ ],
+ "source": "saas_mrr.csv"
+}

@@ -1,0 +1,197 @@
+{
+ "table": "data",
+ "row_count": 700,
+ "columns": [
+  {
+   "name": "Order ID",
+   "type": "VARCHAR",
+   "null_count": 0,
+   "distinct_count": 700,
+   "conversion": null,
+   "bad_cells": 0
+  },
+  {
+   "name": "Order Date",
+   "type": "TIMESTAMP",
+   "null_count": 0,
+   "distinct_count": 700,
+   "min": "2024-01-01 02:05:00",
+   "max": "2024-12-31 00:32:00",
+   "conversion": "date:ISO",
+   "bad_cells": 0
+  },
+  {
+   "name": "Region",
+   "type": "VARCHAR",
+   "null_count": 0,
+   "distinct_count": 5,
+   "top_values": [
+    [
+     "North",
+     147
+    ],
+    [
+     "Central",
+     143
+    ],
+    [
+     "East",
+     140
+    ],
+    [
+     "West",
+     140
+    ],
+    [
+     "South",
+     130
+    ]
+   ],
+   "conversion": null,
+   "bad_cells": 0
+  },
+  {
+   "name": "Product",
+   "type": "VARCHAR",
+   "null_count": 0,
+   "distinct_count": 8,
+   "top_values": [
+    [
+     "Running Shoes",
+     98
+    ],
+    [
+     "Desk Lamp",
+     97
+    ],
+    [
+     "Water Bottle",
+     97
+    ],
+    [
+     "Rain Jacket",
+     94
+    ],
+    [
+     "Notebook Pack",
+     86
+    ],
+    [
+     "Wireless Mouse",
+     84
+    ],
+    [
+     "Gel Pens",
+     77
+    ],
+    [
+     "USB-C Hub",
+     67
+    ]
+   ],
+   "conversion": null,
+   "bad_cells": 0
+  },
+  {
+   "name": "Category",
+   "type": "VARCHAR",
+   "null_count": 0,
+   "distinct_count": 4,
+   "top_values": [
+    [
+     "Home",
+     194
+    ],
+    [
+     "Apparel",
+     192
+    ],
+    [
+     "Stationery",
+     163
+    ],
+    [
+     "Electronics",
+     151
+    ]
+   ],
+   "conversion": null,
+   "bad_cells": 0
+  },
+  {
+   "name": "Sales Rep",
+   "type": "VARCHAR",
+   "null_count": 0,
+   "distinct_count": 4,
+   "top_values": [
+    [
+     "Rohan Mehta",
+     196
+    ],
+    [
+     "Neha Iyer",
+     179
+    ],
+    [
+     "Kabir Singh",
+     171
+    ],
+    [
+     "Asha Verma",
+     154
+    ]
+   ],
+   "conversion": null,
+   "bad_cells": 0
+  },
+  {
+   "name": "Units",
+   "type": "BIGINT",
+   "null_count": 0,
+   "distinct_count": 5,
+   "min": 1,
+   "max": 5,
+   "conversion": "number",
+   "bad_cells": 0
+  },
+  {
+   "name": "Revenue",
+   "type": "DOUBLE",
+   "null_count": 0,
+   "distinct_count": 700,
+   "min": 179.43,
+   "max": 19855.54,
+   "conversion": "number",
+   "bad_cells": 0
+  },
+  {
+   "name": "Profit Margin %",
+   "type": "DOUBLE",
+   "null_count": 0,
+   "distinct_count": 350,
+   "min": 10.1,
+   "max": 62.6,
+   "conversion": "number",
+   "bad_cells": 0
+  },
+  {
+   "name": "Returned",
+   "type": "VARCHAR",
+   "null_count": 0,
+   "distinct_count": 2,
+   "top_values": [
+    [
+     "No",
+     625
+    ],
+    [
+     "Yes",
+     75
+    ]
+   ],
+   "conversion": null,
+   "bad_cells": 0
+  }
+ ],
+ "source": "ecommerce_sales.csv"
+}

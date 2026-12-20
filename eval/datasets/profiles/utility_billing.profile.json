@@ -1,0 +1,99 @@
+{
+ "table": "data",
+ "row_count": 360,
+ "columns": [
+  {
+   "name": "Statement Date",
+   "type": "DATE",
+   "null_count": 0,
+   "distinct_count": 6,
+   "min": "2025-01-28",
+   "max": "2025-06-28",
+   "conversion": "date:%m/%d/%Y",
+   "bad_cells": 0
+  },
+  {
+   "name": "Customer ID",
+   "type": "VARCHAR",
+   "null_count": 0,
+   "distinct_count": 60,
+   "conversion": null,
+   "bad_cells": 0
+  },
+  {
+   "name": "City",
+   "type": "VARCHAR",
+   "null_count": 0,
+   "distinct_count": 4,
+   "top_values": [
+    [
+     "Jaipur",
+     90
+    ],
+    [
+     "Jodhpur",
+     90
+    ],
+    [
+     "Kota",
+     90
+    ],
+    [
+     "Udaipur",
+     90
+    ]
+   ],
+   "conversion": null,
+   "bad_cells": 0
+  },
+  {
+   "name": "Plan Type",
+   "type": "VARCHAR",
+   "null_count": 0,
+   "distinct_count": 2,
+   "top_values": [
+    [
+     "Residential",
+     288
+    ],
+    [
+     "Commercial",
+     72
+    ]
+   ],
+   "conversion": null,
+   "bad_cells": 0
+  },
+  {
+   "name": "Units kWh",
+   "type": "DOUBLE",
+   "null_count": 0,
+   "distinct_count": 338,
+   "min": 136.0,
+   "max": 1538.6,
+   "conversion": "number",
+   "bad_cells": 0
+  },
+  {
+   "name": "Electricity Cost",
+   "type": "DOUBLE",
+   "null_count": 0,
+   "distinct_count": 338,
+   "min": 843.2,
+   "max": 9539.32,
+   "conversion": "number",
+   "bad_cells": 0
+  },
+  {
+   "name": "Customer Cost",
+   "type": "DOUBLE",
+   "null_count": 0,
+   "distinct_count": 338,
+   "min": 1020.0,
+   "max": 15386.0,
+   "conversion": "number",
+   "bad_cells": 0
+  }
+ ],
+ "source": "utility_billing.csv"
+}
