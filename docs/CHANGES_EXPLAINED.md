@@ -31,3 +31,21 @@ Run them with:
 pip install -r requirements-dev.txt
 pytest -q
 ```
+
+## Set 1: question set, scorer, v1 baseline, targets
+
+**1. A fixed exam for every version of Kuberis.**
+- Before: there was no way to measure whether an answer was right, so "zero hallucination" was a claim, not a number.
+- Now: `eval/questions/` holds 150 questions on 7 datasets, each with a gold SQL query and its stored result. 28 questions are unanswerable on purpose (for example "total profit" on a file with no profit column), so a system gets credit for refusing.
+- The datasets: the bundled sample plus 6 made by `eval/datasets/generate.py` with a fixed seed: SaaS revenue, restaurant orders (one order spans several rows), company expenses (money stored as text like "$1,234.50"), online store orders (a "Sales Rep" column and a "Profit Margin %"), electricity bills (month-first dates, "Electricity Cost" and "Customer Cost") and quarterly results by state. They carry the traps the audit found.
+- The questions are split 90 dev and 60 held-out with a fixed seed. The held-out file is locked: its SHA-256 is in `eval/TARGETS.md`, and `eval.run` refuses to touch it without `--final-heldout-run` and a matching hash.
+
+**2. A scorer that checks tables, not prose.** `eval/score.py` compares the result table with the gold table: same number of rows, every gold cell present, numbers within 0.5%. Row order and extra columns don't matter. It also has the 95% Wilson interval and the exact McNemar test for comparing two systems on the same questions.
+
+**3. v1's honest baseline, free.** `python -m eval.run --system v1 --split dev` runs v1's own router and Pandas code, no model, so it costs nothing. On dev, v1 got 5 of 72 answerable questions right and gave a wrong number on 28 of the 33 questions where it answered at all. The full numbers are in `eval/results/v1_dev.json`.
+
+**4. Targets written down first.** `eval/TARGETS.md` holds the v2 targets from the spec (wrong answers at most 5%, accuracy at least 80%, refusal recall at least 90%, p95 under 6 s) before any v2 code exists.
+
+**5. The audit's 16 questions as a regression test.** `eval/questions/audit16.jsonl` gives them gold answers. The test confirms v1 still scores 2 right, 8 wrong and 6 refused, the same as the audit.
+
+How to check: `pytest -q` (14 new tests) and `python -m eval.run --system v1 --split dev`.
