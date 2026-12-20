@@ -1,10 +1,11 @@
 import os
 import uuid
+from contextlib import asynccontextmanager
 from typing import Dict
 
-from fastapi import FastAPI, File, HTTPException, UploadFile
+from fastapi import FastAPI, File, HTTPException, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
@@ -15,7 +16,7 @@ from analyzer import (
     generate_initial_insights,
     summarize_without_llm,
 )
-from config import APP_TITLE, UPLOAD_DIR, get_llm
+from config import APP_TITLE, MAX_UPLOAD_BYTES, MAX_UPLOAD_MB, get_llm
 from data_loader import (
     calculate_business_metrics,
     detect_dataset_type,
@@ -25,7 +26,34 @@ from data_loader import (
     validate_dataset,
 )
 
-app = FastAPI(title=APP_TITLE)
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    if not os.environ.get("GROQ_API_KEY"):
+        # Don't crash the whole app -- let /api/health report it instead.
+        print("WARNING: GROQ_API_KEY is not set.")
+    yield
+
+
+app = FastAPI(title=APP_TITLE, lifespan=lifespan)
+
+# Multipart adds a little around the file itself (boundaries, headers).
+UPLOAD_ENVELOPE_BYTES = 64 * 1024
+TOO_LARGE_DETAIL = f"File is too large. The limit is {MAX_UPLOAD_MB} MB."
+
+
+@app.middleware("http")
+async def reject_oversized_uploads(request: Request, call_next):
+    """Refuse an oversized upload from its Content-Length, before the body is parsed."""
+    if request.url.path == "/api/upload":
+        length = request.headers.get("content-length")
+        if length is not None:
+            try:
+                too_big = int(length) > MAX_UPLOAD_BYTES + UPLOAD_ENVELOPE_BYTES
+            except ValueError:
+                return JSONResponse(status_code=400, content={"detail": "Bad Content-Length header."})
+            if too_big:
+                return JSONResponse(status_code=413, content={"detail": TOO_LARGE_DETAIL})
+    return await call_next(request)
 
 app.add_middleware(
     CORSMiddleware,
@@ -51,16 +79,24 @@ def summarize(df, metrics) -> tuple:
         return summarize_without_llm(df), False
 
 
+async def read_capped(file: UploadFile, limit: int, chunk_size: int = 1024 * 1024) -> bytes:
+    """Read an upload in chunks and stop with 413 as soon as it passes the limit."""
+    chunks = []
+    total = 0
+    while True:
+        chunk = await file.read(chunk_size)
+        if not chunk:
+            break
+        total += len(chunk)
+        if total > limit:
+            raise HTTPException(status_code=413, detail=TOO_LARGE_DETAIL)
+        chunks.append(chunk)
+    return b"".join(chunks)
+
+
 class AskRequest(BaseModel):
     session_id: str
     question: str
-
-
-@app.on_event("startup")
-def check_api_key() -> None:
-    if not os.environ.get("GROQ_API_KEY"):
-        # Don't crash the whole app -- let /api/health report it instead.
-        print("WARNING: GROQ_API_KEY is not set.")
 
 
 @app.get("/api/health")
@@ -70,19 +106,17 @@ def health() -> dict:
 
 @app.post("/api/upload")
 async def upload(file: UploadFile = File(...)) -> dict:
-    file_bytes = await file.read()
+    # The upload stays in memory only. It is never written to disk, so the
+    # filename the browser sends can't be used to write a file on the server.
+    file_bytes = await read_capped(file, MAX_UPLOAD_BYTES)
     try:
-        df = load_dataset(file_bytes, file.filename)
+        df = load_dataset(file_bytes, os.path.basename(file.filename or ""))
     except Exception as exc:  # noqa: BLE001
         raise HTTPException(status_code=400, detail=f"Could not read this file: {exc}") from exc
 
     warnings = validate_dataset(df)
     if warnings:
         raise HTTPException(status_code=400, detail="; ".join(warnings))
-
-    save_path = os.path.join(UPLOAD_DIR, file.filename)
-    with open(save_path, "wb") as f:
-        f.write(file_bytes)
 
     metrics = calculate_business_metrics(df)
     dataset_summary, ai_available = summarize(df, metrics)
@@ -192,9 +226,10 @@ def ask(req: AskRequest) -> dict:
 
 
 # Serve the frontend
-app.mount("/static", StaticFiles(directory="static"), name="static")
+STATIC_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "static")
+app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
 
 
 @app.get("/")
 def index() -> FileResponse:
-    return FileResponse("static/index.html")
+    return FileResponse(os.path.join(STATIC_DIR, "index.html"))
