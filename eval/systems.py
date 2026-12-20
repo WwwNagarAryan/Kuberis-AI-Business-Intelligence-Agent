@@ -71,37 +71,41 @@ def _v2_session(dataset: str):
     return LockedRunner(con), layer, prof, types
 
 
-def _run_plan(plan, dataset: str):
-    from kuberis.plan.compiler import compile_plan
-    from kuberis.plan.schema import PlanError
+def _answer(dataset: str, planner_kind: str, check: bool):
+    from kuberis.pipeline import Pipeline, llm_planner, rule_planner
 
-    if not plan.answerable:
-        return None
-    runner, layer, _, types = _v2_session(dataset)
-    try:
-        return runner.run_compiled(compile_plan(plan, layer, types)).table()
-    except PlanError:
-        return None
+    runner, layer, prof, types = _v2_session(dataset)
+    if planner_kind == "rules":
+        return Pipeline(runner, layer, types, rule_planner(layer, prof), check=check)
+    from config import get_llm
+
+    llm = get_llm()
+    return Pipeline(runner, layer, types, llm_planner(layer, prof, llm), explainer_llm=llm, check=check)
+
+
+def _run(question: str, dataset: str, planner_kind: str, check: bool):
+    a = _answer(dataset, planner_kind, check).ask(question)
+    meta = {"plan": a.plan.model_dump(exclude_none=True), "grade": a.grade, "plan_words": a.plan_words,
+            "answer_text": a.text.text(), "tokens_in": a.tokens_in, "tokens_out": a.tokens_out,
+            "replanned": a.replanned}
+    if a.table is not None:
+        meta["numbers_ok"] = a.numbers_ok
+    return (a.table if a.grade != "Refused" else None), meta
 
 
 def run_v2_rules(question: str, dataset: str):
-    from kuberis.plan.rule_planner import RulePlanner
-
-    _, layer, prof, _ = _v2_session(dataset)
-    plan = RulePlanner(layer, prof).plan(question)
-    return _run_plan(plan, dataset), {"plan": plan.model_dump(exclude_none=True)}
+    return _run(question, dataset, "rules", check=True)
 
 
 def run_v2_llm(question: str, dataset: str):
-    from kuberis.plan.llm_planner import plan_question
+    return _run(question, dataset, "llm", check=True)
 
-    _, layer, prof, _ = _v2_session(dataset)
-    result = plan_question(question, layer, prof)
-    meta = {"plan": result.plan.model_dump(exclude_none=True), "tokens_in": result.tokens_in,
-            "tokens_out": result.tokens_out, "model_ms": result.latency_ms, "attempts": result.attempts}
-    return _run_plan(result.plan, dataset), meta
+
+def run_v2_llm_nocheck(question: str, dataset: str):
+    return _run(question, dataset, "llm", check=False)
 
 
 SYSTEMS["v2-rules"] = run_v2_rules
 SYSTEMS["v2-llm"] = run_v2_llm
+SYSTEMS["v2-llm-nocheck"] = run_v2_llm_nocheck
 NOT_BUILT.clear()
