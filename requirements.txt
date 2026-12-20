@@ -12,3 +12,4 @@ duckdb==2.0.1
 xlrd==2.0.2
 charset-normalizer==3.5.3
 PyYAML==6.0.5
+sqlglot==30.41.0
