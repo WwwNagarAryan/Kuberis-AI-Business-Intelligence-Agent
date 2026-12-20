@@ -35,16 +35,21 @@ def system_prompt() -> str:
         return f.read()
 
 
-def build_context(layer: MetricsLayer, profile: dict[str, Any]) -> str:
-    """Everything the model sees about the table: the layer and the profile. No rows."""
+def build_context(layer: MetricsLayer, profile: dict[str, Any], sample_rows: dict[str, Any] | None = None) -> str:
+    """Everything the model sees about the table: the layer and the profile.
+
+    No rows, unless the user turned on sample rows (SEND_SAMPLE_ROWS); then at most 5.
+    """
     measures = [{"name": m.name, "agg": m.agg, "unit": m.unit, "column": m.column, "synonyms": m.synonyms}
                 for m in layer.measures]
     dimensions = [{"name": d.name, "column": d.column, "kind": d.kind, "values": d.values} for d in layer.dimensions]
     columns = [{k: c.get(k) for k in ("name", "type", "min", "max", "top_values") if c.get(k) is not None}
                for c in profile["columns"]]
-    return json.dumps({"time_column": layer.time_column, "grain": layer.grain, "measures": measures,
-                       "dimensions": dimensions, "columns": columns, "row_count": profile["row_count"]},
-                      ensure_ascii=False, default=str)
+    ctx = {"time_column": layer.time_column, "grain": layer.grain, "measures": measures,
+           "dimensions": dimensions, "columns": columns, "row_count": profile["row_count"]}
+    if sample_rows:
+        ctx["sample_rows"] = {"columns": sample_rows["columns"], "rows": sample_rows["rows"][:5]}
+    return json.dumps(ctx, ensure_ascii=False, default=str)
 
 
 def _usage(raw: Any) -> tuple[int, int]:
@@ -60,7 +65,7 @@ def _raw_text(raw: Any) -> str:
 
 
 def plan_question(question: str, layer: MetricsLayer, profile: dict[str, Any], llm=None,
-                  feedback: list[str] | None = None) -> PlanResult:
+                  feedback: list[str] | None = None, sample_rows: dict[str, Any] | None = None) -> PlanResult:
     if llm is None:
         from config import get_llm  # needs GROQ_API_KEY
 
@@ -68,7 +73,7 @@ def plan_question(question: str, layer: MetricsLayer, profile: dict[str, Any], l
     structured = llm.with_structured_output(QueryPlan, method="function_calling", include_raw=True)
     messages: list[tuple[str, str]] = [
         ("system", system_prompt()),
-        ("human", f"Table:\n{build_context(layer, profile)}\n\nQuestion: {question}"),
+        ("human", f"Table:\n{build_context(layer, profile, sample_rows)}\n\nQuestion: {question}"),
     ]
     if feedback:
         # A check rejected the first plan (Set 6): say why, once.

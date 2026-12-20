@@ -1,4 +1,5 @@
 import os
+import tempfile
 
 from dotenv import load_dotenv
 from langchain_groq import ChatGroq
@@ -6,9 +7,14 @@ from langchain_groq import ChatGroq
 load_dotenv()
 
 APP_TITLE = "AI Business Intelligence Agent"
-# Uploads are kept in memory only and refused above this size (HTTP 413).
+# Uploads are refused above this size (HTTP 413). v1 keeps them in memory; v2 saves the
+# typed table as Parquet under DATA_DIR/<random session id>/, never under the sent name.
 MAX_UPLOAD_MB = int(os.environ.get("MAX_UPLOAD_MB", "20"))
 MAX_UPLOAD_BYTES = MAX_UPLOAD_MB * 1024 * 1024
+# v2 sessions: each table is kept here as Parquet for 24 hours of no use.
+DATA_DIR = os.environ.get("DATA_DIR") or os.path.join(tempfile.gettempdir(), "kuberis-sessions")
+# Comma-separated origins allowed to call the API from another site. Empty: same site only.
+ALLOWED_ORIGINS = [o.strip() for o in os.environ.get("ALLOWED_ORIGINS", "").split(",") if o.strip()]
 MODEL_NAME = "openai/gpt-oss-120b"
 TEMPERATURE = 0
 # Groq's free tier rate-limits per minute; let the client ride out a 429

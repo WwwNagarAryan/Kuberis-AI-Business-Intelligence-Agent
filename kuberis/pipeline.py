@@ -55,11 +55,11 @@ def rule_planner(layer: MetricsLayer, profile: dict) -> Planner:
     return lambda q, feedback=None: (rp.plan(q), 0, 0)
 
 
-def llm_planner(layer: MetricsLayer, profile: dict, llm=None) -> Planner:
+def llm_planner(layer: MetricsLayer, profile: dict, llm=None, sample_rows: dict | None = None) -> Planner:
     from kuberis.plan.llm_planner import plan_question
 
     def plan(q: str, feedback: list[str] | None = None):
-        r = plan_question(q, layer, profile, llm=llm, feedback=feedback)
+        r = plan_question(q, layer, profile, llm=llm, feedback=feedback, sample_rows=sample_rows)
         return r.plan, r.tokens_in, r.tokens_out
     return plan
 

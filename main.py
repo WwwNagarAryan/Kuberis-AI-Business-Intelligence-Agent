@@ -16,7 +16,7 @@ from analyzer import (
     generate_initial_insights,
     summarize_without_llm,
 )
-from config import APP_TITLE, MAX_UPLOAD_BYTES, MAX_UPLOAD_MB, get_llm
+from config import ALLOWED_ORIGINS, APP_TITLE, DATA_DIR, MAX_UPLOAD_BYTES, MAX_UPLOAD_MB, get_llm
 from data_loader import (
     calculate_business_metrics,
     detect_dataset_type,
@@ -26,11 +26,18 @@ from data_loader import (
     validate_dataset,
 )
 
+from kuberis.api.routes import build_router
+from kuberis.api.sessions import SessionStore
+
+STORE = SessionStore(DATA_DIR)
+
+
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
     if not os.environ.get("GROQ_API_KEY"):
         # Don't crash the whole app -- let /api/health report it instead.
         print("WARNING: GROQ_API_KEY is not set.")
+    STORE.cleanup()  # sessions unused for 24 hours; again at most hourly on requests
     yield
 
 
@@ -38,13 +45,14 @@ app = FastAPI(title=APP_TITLE, lifespan=lifespan)
 
 # Multipart adds a little around the file itself (boundaries, headers).
 UPLOAD_ENVELOPE_BYTES = 64 * 1024
+UPLOAD_PATHS = {"/api/upload", "/api/v2/sessions"}
 TOO_LARGE_DETAIL = f"File is too large. The limit is {MAX_UPLOAD_MB} MB."
 
 
 @app.middleware("http")
 async def reject_oversized_uploads(request: Request, call_next):
     """Refuse an oversized upload from its Content-Length, before the body is parsed."""
-    if request.url.path == "/api/upload":
+    if request.url.path in UPLOAD_PATHS:
         length = request.headers.get("content-length")
         if length is not None:
             try:
@@ -55,11 +63,12 @@ async def reject_oversized_uploads(request: Request, call_next):
                 return JSONResponse(status_code=413, content={"detail": TOO_LARGE_DETAIL})
     return await call_next(request)
 
+# Cross-site callers only from ALLOWED_ORIGINS; the page itself is same-site.
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
-    allow_methods=["*"],
-    allow_headers=["*"],
+    allow_origins=ALLOWED_ORIGINS,
+    allow_methods=["GET", "POST", "PUT"],
+    allow_headers=["Content-Type"],
 )
 
 # In-memory session store: {session_id: {"df": ..., "metrics": ..., "summary": ...}}
@@ -223,6 +232,9 @@ def ask(req: AskRequest) -> dict:
         "explanation": response.explanation,
         "recommendation": response.recommendation,
     }
+
+
+app.include_router(build_router(STORE, read_capped, MAX_UPLOAD_BYTES, get_llm=get_llm, sample_file=SAMPLE_FILE))
 
 
 # Serve the frontend
