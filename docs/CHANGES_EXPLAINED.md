@@ -178,3 +178,31 @@ How to check: `pytest tests/test_api_v2.py` (11 tests).
 **7. Safe by construction.** Every piece of text from the server is put on the page as plain text, never as HTML, so a cell like `<img onerror=...>` in your file can't run code. A test fails if `app.js` ever assigns to `innerHTML`.
 
 How to check: `pytest tests/test_static.py tests/test_upload.py` (6 and 8 tests), then the browser checklist in the pull request.
+
+## Eval runs that carry over to the next day
+
+Groq's free tier allows a limited number of requests a day, so one run can't finish all the questions.
+
+**1. You can carry on where you stopped.**
+- Before: every run started from the first question and wrote the result file only at the end.
+- Now: the file is written after each question, and `--resume` keeps every finished question and asks only the ones still waiting: those that hit the rate limit and those not reached yet.
+
+**2. A rate limit ends the run.** At the first "too many requests" error (HTTP 429) the run stops, saves, and says how many questions are still pending.
+
+**3. Errors are scored differently.**
+- A rate-limit error is "pending". It is not right, wrong or refused, and no score includes it. The run is marked "incomplete" while anything is pending.
+- A bad request from the model (HTTP 400), or a tool call that can't be read, is "wrong", even on a question that should have been refused. Before, it counted as a refusal, which could earn credit.
+- Other errors (for example a network failure) still count as a refusal, and `--resume` does not retry them.
+
+**Commands.** Run these on your own laptop, with your Groq key for the first one:
+
+```
+python -m eval.run --system v2-llm --split dev --resume
+python -m eval.run --system v2-llm --split dev --rescore
+```
+
+`--rescore` only reads the saved file and prints the scores. It calls no model and needs no key.
+
+**Take care:** running without `--resume` starts over and replaces the saved file from the first question on.
+
+How to check: `pytest tests/test_eval_resume.py` (7 tests, with a fake model).

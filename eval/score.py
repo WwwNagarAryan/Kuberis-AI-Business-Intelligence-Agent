@@ -13,7 +13,10 @@ Tables are compared by content, never by the model's prose:
 from __future__ import annotations
 
 import math
+import re
 from typing import Any, Iterable
+
+from kuberis.plan.llm_planner import UNPARSEABLE
 
 REL_TOL = 0.005
 ABS_TOL = 1e-9
@@ -22,6 +25,7 @@ CORRECT = "correct"
 WRONG = "wrong"
 REFUSED = "refused"  # refused an answerable question
 CORRECT_REFUSAL = "correct_refusal"  # refused an unanswerable question
+PENDING = "pending"  # rate limited (HTTP 429): no answer yet, left out of every score
 
 
 def _is_number(v: Any) -> bool:
@@ -91,6 +95,22 @@ def outcome(question: dict, prediction: dict | None) -> str:
     return CORRECT if tables_match(prediction, question["gold_result"]) else WRONG
 
 
+def final_outcome(record: dict) -> str:
+    """A saved record's outcome once errors are taken into account.
+
+    HTTP 429 is pending. HTTP 400 or an unparseable tool call is wrong.
+    Any other record keeps the outcome it has.
+    """
+    error = record.get("error") or ""
+    if re.match(r"\w+: Error code: 429\b", error):
+        return PENDING
+    reason = (record.get("plan") or {}).get("reason")
+    if (re.match(r"\w+: Error code: 400\b", error) or error.startswith(("OutputParserException:", "ValidationError:"))
+            or reason == UNPARSEABLE):
+        return WRONG
+    return record["outcome"]
+
+
 def wilson(k: int, n: int, z: float = 1.959963984540054) -> tuple[float, float]:
     """95% Wilson score interval for k successes out of n."""
     if n == 0:
@@ -118,7 +138,9 @@ def rate(k: int, n: int) -> dict:
 
 
 def summarize(outcomes: list[str], answerable: list[bool]) -> dict:
-    """Headline metrics from per-question outcomes."""
+    """Headline metrics from per-question outcomes. Pending questions are left out."""
+    pending = outcomes.count(PENDING)
+    answerable = [a for o, a in zip(outcomes, answerable) if o != PENDING]
     n_ans = sum(answerable)
     n_unans = len(answerable) - n_ans
     correct = outcomes.count(CORRECT)
@@ -131,4 +153,5 @@ def summarize(outcomes: list[str], answerable: list[bool]) -> dict:
         "refusal_recall": rate(good_refusals, n_unans),
         "refusal_precision": rate(good_refusals, good_refusals + refused),
         "counts": {CORRECT: correct, WRONG: wrong, REFUSED: refused, CORRECT_REFUSAL: good_refusals},
+        "pending": pending,
     }

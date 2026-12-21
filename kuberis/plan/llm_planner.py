@@ -18,6 +18,7 @@ from kuberis.semantic.model import MetricsLayer
 
 PROMPT_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "prompts", "planner.md")
 MAX_ATTEMPTS = 2  # the first answer, plus one retry with the validation error
+UNPARSEABLE = "the planner's tool call could not be parsed"  # the eval scores this as wrong
 
 
 @dataclass
@@ -98,6 +99,8 @@ def plan_question(question: str, layer: MetricsLayer, profile: dict[str, Any], l
             except PlanError as exc:
                 error = exc
         result.error = str(error)
+        result.plan = QueryPlan(answerable=False, reason=UNPARSEABLE if out.get("parsed") is None
+                                else "the planner did not return a valid plan")
         messages += [("ai", _raw_text(out.get("raw"))),
                      ("human", f"That plan was rejected: {error}. Return a corrected plan using only names "
                                "from the table description, or answerable=false with a reason.")]
